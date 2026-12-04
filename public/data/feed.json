@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:55:05.135Z",
+  "generatedAt": "2026-12-04T19:28:50.874Z",
   "domains": [
     {
       "id": "local",
@@ -118,6 +118,18 @@
       "excerpt": "AP, AFP연합뉴스 미국이 26년 만에 홍역 퇴치국 지위를 상실한 가운데 실내 모임이 잦아지는 계절적 특성과 백신 공백이 맞물려 추가 확산이 계속될 것이라는 우려가 현지에서 커지고 있다. 미국뿐만 아니라 캐나다와 멕시코도 홍역 퇴치국 지위를 잃으면서 북미 전체가 홍역 위험 지대가 된 것 아니냐는 지적도 나온다. 미국 질병통제예방센터(CDC)에 따르면 지난달 25일까지 올해 미국의 홍역 확진자는 6039명으로 1991년 이후 …"
     },
     {
+      "id": "kmib:https://www.kmib.co.kr/article/20261204500750",
+      "sourceId": "kmib",
+      "sourceName": "국민일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“추수할 때 어려운 이웃 위해 ‘밭의 네 귀퉁이’ 남겨요”",
+      "url": "https://www.kmib.co.kr/article/20261204500750",
+      "publishedAt": "2026-12-05T13:58:35.000Z",
+      "excerpt": "위운미 아이디헤어 대표가 2018년 태국 치앙마이 해외봉사에서 현지 어린이의 머리를 감겨 주고 있다. 아이디헤어 제공 &nbsp; “옷 장사 그만두고 미용실 해. 파마 열 명만 해도 20만원이라니까.” 1987년 경기도 고양 원당의 한 미용실에 다녀온 둘째 언니가 셈을 시작했다. “하루 종일 손님 받으면 미용사 한 달 월급이 하루에 나온다니까.” 그때까지만 해도 막내는 커트 가위 한 번 쥐어 본 적이 없었다. 막내의 첫 진로는…"
+    },
+    {
       "id": "kmib:https://www.kmib.co.kr/article/20261204500747",
       "sourceId": "kmib",
       "sourceName": "국민일보",
@@ -202,18 +214,6 @@
       "excerpt": "윤석열(사진) 전 대통령이 12·3 비상계엄 선포의 명분을 만들기 위해 평양에 무인기 투입을 지시한 혐의에 대해 항소심에서 1심보다 감형된 징역 23년을 선고받았다. 서울고법 형사1부(재판장 윤성식)는 4일 일반이적·직권남용권리행사방해 등 혐의로 기소된 윤 전 대통령에게 징역 30년을 선고한 1심을 깨고 징역 23년을 선고했다. 같은 혐의로 기소된 김용현 전 국방부 장관도 징역 30년에서 징역 23년으로 감형됐다. 여인형 전 …"
     },
     {
-      "id": "kmib:https://www.kmib.co.kr/article/20261204500668",
-      "sourceId": "kmib",
-      "sourceName": "국민일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "‘서울시내버스 통상임금 소송’ 기사들 일부 승소",
-      "url": "https://www.kmib.co.kr/article/20261204500668",
-      "publishedAt": "2026-12-05T10:05:43.000Z",
-      "excerpt": "연합뉴스 서울 시내버스 기사들이 회사를 상대로 낸 임금청구 소송 1심에서 일부 승소했다. 다만 법원은 기사들의 연장·야간근로수당 등을 계산할 때 사측이 제시한 월 209시간을 기준으로 통상시급을 산정해야 한다고 판단했다. 앞서 기사들은 월 176시간을 기준으로 주장했다. 서울중앙지법 민사42부(재판장 최누림)는 4일 삼성여객·우신버스 전현직 기사 439명이 각 회사를 상대로 낸 200억원 규모의 임금청구 소송 2건에서 원고 일…"
-    },
-    {
       "id": "hani:https://www.hani.co.kr/arti/society/society_general/1290628.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
@@ -222,7 +222,7 @@
       "kind": "article",
       "title": "‘150억 규모 입찰방해’ 혐의 선거물품 업체 대표들 구속영장 기각",
       "url": "https://www.hani.co.kr/arti/society/society_general/1290628.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -234,7 +234,7 @@
       "kind": "article",
       "title": "프로 데뷔전 치른 1순위 신인 이동근 “아직도 꿈같아…득점 보탬되겠다”",
       "url": "https://www.hani.co.kr/arti/sports/basketball/1290627.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -246,7 +246,7 @@
       "kind": "article",
       "title": "‘새 얼굴’ 아히·보이 40점…KB손보, 삼성화재 연승 행진에 제동",
       "url": "https://www.hani.co.kr/arti/sports/volleyball/1290626.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -258,7 +258,7 @@
       "kind": "article",
       "title": "‘정윤회 문건’ 박관천 경호처 정책관 사직서 제출",
       "url": "https://www.hani.co.kr/arti/politics/bluehouse/1290625.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -270,7 +270,7 @@
       "kind": "article",
       "title": "러 ‘핵무기 심장부’ 사로프 핵센터서 화재…직원 5명 사망",
       "url": "https://www.hani.co.kr/arti/international/international_general/1290624.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -282,7 +282,7 @@
       "kind": "article",
       "title": "8개 국립대병원·41개 지역 공공병원 육성…“주민 체감 대책 부족”",
       "url": "https://www.hani.co.kr/arti/society/health/1290623.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -294,7 +294,7 @@
       "kind": "article",
       "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
       "url": "https://www.hani.co.kr/arti/economy/economy_general/1290622.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -306,7 +306,7 @@
       "kind": "article",
       "title": "강경화 “북-미 대화 가능성 여전…한미 안보 협의도 재개 기대”",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1290621.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -318,7 +318,7 @@
       "kind": "article",
       "title": "이 대통령, 내란특수본 방문…“다시는 내란 꿈꿀 수 없도록 수사하라”",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1290620.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
     },
     {
@@ -330,8 +330,285 @@
       "kind": "article",
       "title": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나”",
       "url": "https://www.hani.co.kr/arti/politics/assembly/1290619.html",
-      "publishedAt": "2026-12-04T17:55:03.200Z",
+      "publishedAt": "2026-12-04T19:28:49.165Z",
       "excerpt": ""
+    },
+    {
+      "id": "inc:https://www.inc.com/dan-schawbel/jack-dorsey-says-dont-force-new-technology-on-reluctant-employees-start-with-this-1-minute-technique-instead/91447289",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Jack Dorsey Says Don’t Force New Technology on Reluctant Employees. Start With This 1-Minute Technique Instead",
+      "url": "https://www.inc.com/dan-schawbel/jack-dorsey-says-dont-force-new-technology-on-reluctant-employees-start-with-this-1-minute-technique-instead/91447289",
+      "publishedAt": "2026-12-04T19:12:39.000Z",
+      "excerpt": "Block’s chairman says you show people what AI can do instead of ordering them to use it, and he gives a small first step."
+    },
+    {
+      "id": "franchisetimes:https://www.franchisetimes.com/franchise_news/private-equity-franchise-backers-weigh-economic-realities-with-multi-unit-development/article_50044a40-5c88-42e7-b94b-43d7f1c4fc51.html",
+      "sourceId": "franchisetimes",
+      "sourceName": "Franchise Times",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Private Equity Franchise Backers Weigh Economic Realities With Multi-Unit Development",
+      "url": "https://www.franchisetimes.com/franchise_news/private-equity-franchise-backers-weigh-economic-realities-with-multi-unit-development/article_50044a40-5c88-42e7-b94b-43d7f1c4fc51.html",
+      "publishedAt": "2026-12-04T19:00:00.000Z",
+      "excerpt": "Story HighlightsConsumer trends and higher costs have led to more caution on the part of investment firms active in the franchise space.Diversification and due diligence are even more important today, executives say, as some firms are looki…"
+    },
+    {
+      "id": "entrepreneur:https://www.entrepreneur.com/entrepreneurs/exhaustion-shouldnt-define-success-for-women-entrepreneurs-heres-how-to-build-a-business-that-doesnt-require-it",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Exhaustion Shouldn’t Define Success for Women Entrepreneurs. Here’s How to Build a Business That Doesn’t Require It.",
+      "url": "https://www.entrepreneur.com/entrepreneurs/exhaustion-shouldnt-define-success-for-women-entrepreneurs-heres-how-to-build-a-business-that-doesnt-require-it",
+      "publishedAt": "2026-12-04T19:00:00.000Z",
+      "excerpt": "We’ve normalized being busy as a sign of success. But if your business requires you to be exhausted all the time, it may be time to redefine what success actually looks like."
+    },
+    {
+      "id": "axios:https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Trump critic John Bolton gets six months behind bars",
+      "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+      "publishedAt": "2026-12-04T18:59:21.000Z",
+      "excerpt": "President Trump's former national security adviser John Bolton was sentenced to six months in prison Friday for mishandling classified information, according to multiple reports . Why it matters: Bolton became a top critic of the president …"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Inter/article/all/20261205/135147293/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "美민주당, 중간선거 하원 260석 확보…1990년 이후 최다",
+      "url": "https://www.donga.com/news/Inter/article/all/20261205/135147293/1",
+      "publishedAt": "2026-12-04T18:55:09.000Z",
+      "excerpt": "미국 민주당이 중간선거에서 하원 260석을 확보하며 1990년 이후 최대 의석을 달성했다.4일(현지 시간) AP통신에 따르면 제이크 존슨 민주당 후보가 미네소타 제1선거구에서 3선 공화당 브래드 핀스타드 후보를 득표율 0.1%포인트(317표) 미만 격차로 근소하게 꺾었다.미네소타 제1선거구는 핀스타드 후보가 재검표를 요청함에 따라 지난달 3일 중간선거 이후 4주여 만에 승자가 결정되게 됐다. 이번 승리로 민주당은 1990년 2…"
+    },
+    {
+      "id": "semafor:https://www.semafor.com/article/12/04/2026/chinas-most-discussed-film-of-the-year",
+      "sourceId": "semafor",
+      "sourceName": "Semafor",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "One of China's 'most discussed' films of the year",
+      "url": "https://www.semafor.com/article/12/04/2026/chinas-most-discussed-film-of-the-year",
+      "publishedAt": "2026-12-04T18:52:58.000Z",
+      "excerpt": "A multi-generation family tale shot on a shoestring budget."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205004300091",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "젠슨황, 美핵기밀 취급 최고수준 인가 수년간 유지…최근 박탈",
+      "url": "https://www.yna.co.kr/view/AKR20261205004300091",
+      "publishedAt": "2026-12-04T18:47:36.000Z",
+      "excerpt": "(샌프란시스코=연합뉴스) 권영전 특파원 = 젠슨 황 엔비디아 최고경영자(CEO)가 미국의 핵 기밀에 접근할 수 있는 최고 수준 보안 인가를 수년..."
+    },
+    {
+      "id": "inc:https://www.inc.com/michael-tasner/taylor-swift-vintage-chiefs-sweater-westside-storey-small-business-preparation/91447268",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Taylor Swift Wore a Vintage Sweater From a Tiny Kansas City Shop. The Lesson Isn’t Luck, It’s Preparation",
+      "url": "https://www.inc.com/michael-tasner/taylor-swift-vintage-chiefs-sweater-westside-storey-small-business-preparation/91447268",
+      "publishedAt": "2026-12-04T18:45:08.000Z",
+      "excerpt": "A Kansas City vintage shop just landed massive game-day visibility—showing founders why readiness, inventory systems, and repeat relationships turn attention into revenue."
+    },
+    {
+      "id": "inc:https://www.inc.com/kit-eaton/elon-musk-says-80-percent-of-teslas-future-revenue-hinges-on-this-1-risky-bet/91447240",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Elon Musk Says 80 Percent of Tesla’s Future Revenue Hinges on This 1 Risky Bet",
+      "url": "https://www.inc.com/kit-eaton/elon-musk-says-80-percent-of-teslas-future-revenue-hinges-on-this-1-risky-bet/91447240",
+      "publishedAt": "2026-12-04T18:42:50.000Z",
+      "excerpt": "Most of Tesla’s revenue comes from selling cars. Is Musk being too optimistic about the future of its Optimus robots?"
+    },
+    {
+      "id": "inc:https://www.inc.com/amaya-nichole/mackenzie-scott-26-billion-dollars-giving-1-key-area-could-continue-december-2026/91446747",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "MacKenzie Scott’s $26 Billion in Giving Has Centered on 1 Area. That Pattern Could Continue This December",
+      "url": "https://www.inc.com/amaya-nichole/mackenzie-scott-26-billion-dollars-giving-1-key-area-could-continue-december-2026/91446747",
+      "publishedAt": "2026-12-04T18:42:24.000Z",
+      "excerpt": "Her biggest gifts have been directed toward one key area. Recipients report stronger finances and an easier fundraising experience."
+    },
+    {
+      "id": "inc:https://www.inc.com/annabel-burba/skims-new-advent-calendar-takes-aim-at-backlash/91447183",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Skims Wants Off the Naughty List. Its New $148 Advent Calendar Takes Aim at Its Own Flop",
+      "url": "https://www.inc.com/annabel-burba/skims-new-advent-calendar-takes-aim-at-backlash/91447183",
+      "publishedAt": "2026-12-04T18:32:36.000Z",
+      "excerpt": "After facing backlash over its first $148 holiday calendar, Skims leaned into self-deprecation with a new underwear edition and a fresh CMO hire."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=38381&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Got PQC? - TLS 엔드포인트의 양자 내성 키 교환 협상 여부 확인 도구",
+      "url": "https://news.hada.io/topic?id=38381&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-04T18:31:48.000Z",
+      "excerpt": "Got PQC? 는 TLS 엔드포인트가 양자 내성 키 교환을 협상하는지 확인하는 도구임 사용자의 도메인 을 대상으로 검사함 확인하는 항목은 양자 내성 키 교환 협상 여부 임 PQC를 지원하지 않는 경우 HAProxy로 활성화하는 방법 을 안내함 연결된 가이드는 양자 내성 암호화 활성화 와 TLS 종료 를 다룸 도메인의 PQC 지원 확인 Got PQC? 에서 도메인의 TLS 엔드포인트가 양자 내성 키 교환을 협상하는지 확인할 수…"
+    },
+    {
+      "id": "axios:https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+      "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+      "publishedAt": "2026-12-04T18:30:04.000Z",
+      "excerpt": "Vice President JD Vance met at the White House Thursday with senior Qatari and Emirati officials to coordinate communication channels with Iran, according to two U.S. officials with knowledge of the meeting. Why it matters: While no signifi…"
+    },
+    {
+      "id": "semafor:https://www.semafor.com/article/12/04/2026/cryptography-breakthroughs-pose-another-china-threat",
+      "sourceId": "semafor",
+      "sourceName": "Semafor",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Cryptography breakthroughs pose another China threat",
+      "url": "https://www.semafor.com/article/12/04/2026/cryptography-breakthroughs-pose-another-china-threat",
+      "publishedAt": "2026-12-04T18:20:39.000Z",
+      "excerpt": "If China were to develop an AI-powered cheat code for breaking encryption, it would outweigh the spectre of a fully independent chip industry."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205004000082",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "라가르드, ECB 떠나 다보스로…프랑스 대선 출마설 여전",
+      "url": "https://www.yna.co.kr/view/AKR20261205004000082",
+      "publishedAt": "2026-12-04T18:16:45.000Z",
+      "excerpt": "(베를린=연합뉴스) 김계연 특파원 = 프랑스 대선 출마설이 끊이지 않는 크리스틴 라가르드(70) 유럽중앙은행(ECB) 총재가 다보스포럼을 여는 ..."
+    },
+    {
+      "id": "axios:https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
+      "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+      "publishedAt": "2026-12-04T18:09:53.000Z",
+      "excerpt": "A federal judge on Friday cleared the way for President Trump 's temporary planned closure of the Kennedy Center's main building. Why it matters: The ruling allows the iconic D.C. landmark and performing arts venue to remain closed for a pl…"
+    },
+    {
+      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s",
+      "sourceId": "bbg-econ",
+      "sourceName": "Bloomberg Economics",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s",
+      "publishedAt": "2026-12-04T18:09:15.000Z",
+      "excerpt": "Leisure and hospitality jobs are on track to post their first annual decline since the 1940s outside of recessions, after November saw a large drop in restaurant payrolls."
+    },
+    {
+      "id": "entrepreneur:https://www.entrepreneur.com/entrepreneurs/not-every-business-problem-needs-another-hire-heres-what-to-consider-first",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Not Every Business Problem Needs Another Hire. Here’s What to Consider First.",
+      "url": "https://www.entrepreneur.com/entrepreneurs/not-every-business-problem-needs-another-hire-heres-what-to-consider-first",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "excerpt": "Before you make your next hire, map the work. AI made execution cheap. The edge now is judgement."
+    },
+    {
+      "id": "fastco:https://www.fastcompany.com/91653221/bill-gates-wants-congress-to-give-employers-a-reason-to-keep-hiring-people",
+      "sourceId": "fastco",
+      "sourceName": "Fast Company",
+      "domain": "career",
+      "lang": "en",
+      "kind": "article",
+      "title": "Bill Gates wants Congress to give employers a reason to keep hiring people",
+      "url": "https://www.fastcompany.com/91653221/bill-gates-wants-congress-to-give-employers-a-reason-to-keep-hiring-people",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "excerpt": "Bill Gates wants Congress to prepare for AI -related job displacement using one of its most powerful tools: the tax code. In an open letter to the incoming Congress , the Microsoft cofounder called for “adjusting tax laws to incentivize emp…"
+    },
+    {
+      "id": "stratechery:https://stratechery.com/2026/agent-questions/",
+      "sourceId": "stratechery",
+      "sourceName": "Stratechery",
+      "domain": "tech",
+      "deep": true,
+      "lang": "en",
+      "kind": "article",
+      "title": "2026.49: Agent Questions",
+      "url": "https://stratechery.com/2026/agent-questions/",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "excerpt": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics."
+    },
+    {
+      "id": "inc:https://www.inc.com/marcel-schwantes/57-of-workers-are-languishing-new-research-points-to-3-things-their-managers-arent-doing/91446754",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "57 Percent of Workers Are Languishing. New Research Points to 3 Things Their Managers Aren’t Doing",
+      "url": "https://www.inc.com/marcel-schwantes/57-of-workers-are-languishing-new-research-points-to-3-things-their-managers-arent-doing/91446754",
+      "publishedAt": "2026-12-04T17:58:52.000Z",
+      "excerpt": "What employees need most from their leaders requires a different approach to managing people."
+    },
+    {
+      "id": "semafor:https://www.semafor.com/article/12/03/2026/i-dont-pull-a-lot-of-punches-john-stankey-on-getting-att-fit-to-fight-elon-musk",
+      "sourceId": "semafor",
+      "sourceName": "Semafor",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "‘I don't pull a lot of punches’: John Stankey on getting AT&T fit to fight Elon Musk",
+      "url": "https://www.semafor.com/article/12/03/2026/i-dont-pull-a-lot-of-punches-john-stankey-on-getting-att-fit-to-fight-elon-musk",
+      "publishedAt": "2026-12-04T17:57:37.000Z",
+      "excerpt": "The company veteran says that even a 150-year-old business can’t trade on its legacy if it wants to avoid irrelevance."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205003700071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "\"美중간선거 직전 3주간 '검은돈' 난무…선거자금 불투명 심각\"",
+      "url": "https://www.yna.co.kr/view/AKR20261205003700071",
+      "publishedAt": "2026-12-04T17:53:28.000Z",
+      "excerpt": "(워싱턴=연합뉴스) 박성민 특파원 = 지난달 3일 치러진 올해 미국 중간선거에서도 선거 막판 은밀한 '검은돈'(dark money)이 쏟아진 것..."
     },
     {
       "id": "semafor:https://www.semafor.com/article/12/04/2026/hugging-faces-ceo-on-jensen-huang-china-and-the-future-of-open-source-ai",
@@ -346,16 +623,16 @@
       "excerpt": "Hugging Face CEO Clem Delangue spoke to Semafor on the sidelines of Nvidia’s GTC DC conference about what the Jensen Huang scandal means for Nvidia’s purchase of the open-source AI platform."
     },
     {
-      "id": "semafor:https://www.semafor.com/article/12/03/2026/i-dont-pull-a-lot-of-punches-john-stankey-on-getting-att-fit-to-fight-elon-musk",
-      "sourceId": "semafor",
-      "sourceName": "Semafor",
-      "domain": "global",
-      "lang": "en",
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205003800098",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
       "kind": "article",
-      "title": "‘I don't pull a lot of punches’: John Stankey on getting AT&T fit to fight Elon Musk",
-      "url": "https://www.semafor.com/article/12/03/2026/i-dont-pull-a-lot-of-punches-john-stankey-on-getting-att-fit-to-fight-elon-musk",
-      "publishedAt": "2026-12-04T17:50:30.000Z",
-      "excerpt": "The company veteran says that even a 150-year-old business can’t trade on its legacy if it wants to avoid irrelevance."
+      "title": "\"기업엔 푼돈\"…EU집행위 2인자, '빅테크 디지털세' 강력 지지",
+      "url": "https://www.yna.co.kr/view/AKR20261205003800098",
+      "publishedAt": "2026-12-04T17:52:41.000Z",
+      "excerpt": "(브뤼셀=연합뉴스) 현윤경 특파원 = 안토니우 코스타 유럽연합(EU) 정상회의 상임의장이 제안한 '빅테크 디지털세'를 놓고 EU 회원국 사이에 ..."
     },
     {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205003500075",
@@ -382,16 +659,28 @@
       "excerpt": "(로마·카이로=연합뉴스) 민경락 김상훈 특파원 = 러시아 핵무기 연구·개발의 핵심 거점인 사로프에서 \"중대 사고\"가 발생했다고 러시아 관영 타스..."
     },
     {
-      "id": "axios:https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
+      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/i-let-an-ai-voice-recorder-listen-to-my-conversations-for-3-months-the-results-surprised-me",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
       "lang": "en",
       "kind": "article",
-      "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
-      "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
-      "publishedAt": "2026-12-04T17:41:12.000Z",
-      "excerpt": "A federal judge on Friday cleared the way for President Trump 's temporary planned closure of the Kennedy Center's main building. Why it matters: The ruling allows the iconic D.C. landmark and performing arts venue to remain closed for a pl…"
+      "title": "I Let an AI Voice Recorder Listen to My Conversations for 3 Months. The Results Surprised Me.",
+      "url": "https://www.entrepreneur.com/building-a-business/i-let-an-ai-voice-recorder-listen-to-my-conversations-for-3-months-the-results-surprised-me",
+      "publishedAt": "2026-12-04T17:40:16.000Z",
+      "excerpt": "I brought it to meetings and interviews to see if its features held up."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=38380&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했을까?",
+      "url": "https://news.hada.io/topic?id=38380&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-04T17:38:22.000Z",
+      "excerpt": "NSA의 타원곡선 암호 보안 경고를 두고, LLM이 기존 비밀 공격을 재발견했을 가능성 이 있음. NSA가 늦어도 2015년부터 256비트 곡선의 약점을 알고 있었다는 가설이며, 확인된 사실은 아님 가설의 주요 근거는 2015년 CNSA 1.0 에서 P-256이 빠지고 P-384가 남은 반면, RSA와 모듈러 지수승 DH에는 더 낮은 보안 수준이 허용됐다는 차이임 같은 해 NSA는 RSA를 쓰던 공급업체에 ECC 전환에 큰 비…"
     },
     {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205002800087",
@@ -404,6 +693,18 @@
       "url": "https://www.yna.co.kr/view/AKR20261205002800087",
       "publishedAt": "2026-12-04T17:37:20.000Z",
       "excerpt": "(멕시코시티=연합뉴스) 송광호 특파원 = 중남미 최대 경제국인 브라질에서 전체 인구의 4분의 1에 해당하는 5천만명 이상이 하루 6천원 미만의 ..."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=38379&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "미국 최상위 부유층 0.01%, 미국 역사상 가장 높은 부의 점유율 기록",
+      "url": "https://news.hada.io/topic?id=38379&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-04T17:35:22.000Z",
+      "excerpt": "미국의 최상위 부유층 0.01% 가 보유한 부의 비중이 역사상 최고 수준에 도달함 이 집단에 속하는 미국인은 현재 약 2만 6,000명 임 최고 기록의 기준은 보유 자산의 절대 금액이 아니라 전체 부에서 차지하는 비중 임 게시물 본문에는 구체적인 점유율 수치 가 나와 있지 않음 Steve Rattner가 자신의 Morning Joe 차트 를 소개하며 이 수치를 공유함 미국 최상위 부유층의 부 점유율 미국인 가운데 가장 부유한 …"
     },
     {
       "id": "fastco:https://www.fastcompany.com/91653296/new-covid-variant-pj-is-spreading-ahead-of-the-holidays-heres-where-infections-are-rising",
@@ -428,6 +729,18 @@
       "url": "https://www.inc.com/elisa-miller-out/holiday-gift-guide-startups-founders-stocking-stuffers/91447080",
       "publishedAt": "2026-12-04T17:33:18.000Z",
       "excerpt": "Here’s how to support the innovation community this holiday season."
+    },
+    {
+      "id": "entrepreneur:https://www.entrepreneur.com/business-news/tight-cash-flow-uncover-the-profit-hiding-in-your-inventory",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Tight Cash Flow? Uncover the Profit Hiding in Your Inventory.",
+      "url": "https://www.entrepreneur.com/business-news/tight-cash-flow-uncover-the-profit-hiding-in-your-inventory",
+      "publishedAt": "2026-12-04T17:30:00.000Z",
+      "excerpt": "A lack of understanding of the true cost of inventory and gaps in inventory tracking can hide real profit and constrain working capital."
     },
     {
       "id": "inc:https://www.inc.com/brian-contreras/jensen-huang-nvidia-singapore-revenue-23-billion-megaspeed-china-chips/91447141",
@@ -476,6 +789,18 @@
       "url": "https://www.yna.co.kr/view/AKR20261205002700085",
       "publishedAt": "2026-12-04T17:07:16.000Z",
       "excerpt": "(런던=연합뉴스) 김지연 특파원 = 찰스 3세 영국 국왕이 4일(현지시간) 책임감 있는 인공지능(AI) 개발을 위한 원칙을 발표하는 자리에 구글..."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=38377&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "터미널 에뮬레이터에 힌두스탄어를 입력할 수 없어 너무 슬프다",
+      "url": "https://news.hada.io/topic?id=38377&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-04T17:02:33.000Z",
+      "excerpt": "터미널의 복잡 문자 체계 지원 부족 은 힌두스탄어 등 여러 언어를 읽고 쓰는 데 장애가 됨. 입력 중 커서가 어긋나거나 문자를 지울 수 없고, 세션이 사용 불능 상태에 빠지기도 함 문자 하나를 화면의 한 칸에 대응시키는 2차원 격자 모델 은 주변 문자에 따라 모양과 위치가 달라지는 문자 체계를 제대로 처리하기 어려움 셸과 터미널이 문자 폭 계산에 wcwidth 를 사용하기 때문에, 터미널만 자소 군집을 올바르게 처리해도 기존 …"
     },
     {
       "id": "inc:https://www.inc.com/sarah-bregel/how-warren-buffetts-first-big-bet-helped-shape-an-iconic-maryland-brand/91446634",
@@ -706,18 +1031,6 @@
       "excerpt": "3일(현지 시간) 미국 워싱턴의 ‘하트’ 상원의원회관 216호. 미국의 인공지능(AI) 패권을 이끌어 온 젠슨 황 엔비디아 최고경영자(CEO)가 역설적으로 미국의 국가안보를 위태롭게 한 것 아니냐는 여야 의원들의 거센 추궁에 직면했다. 이날 미 상원 은행위원회 공개 청문회 현장에서 기자가 지켜본 황 CEO는 평소 자신감 넘치는 태도로 세계의 이목을 사로잡았던 모습과는 사뭇 달랐다. 증인석에 앉은 그의 말 한마디 한마디가 의원들…"
     },
     {
-      "id": "donga:https://www.donga.com/news/Economy/article/all/20261204/135146464/2",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“남성의 가임 능력, 혼자 검사하고 결과도 바로 알게 만들었죠”[허진석의 톡톡 스타트업]",
-      "url": "https://www.donga.com/news/Economy/article/all/20261204/135146464/2",
-      "publishedAt": "2026-12-04T16:40:00.000Z",
-      "excerpt": "몸이 보내는 신호를 제대로 읽기는 어렵다. 아이가 생기지 않는 30대 부부의 남편은 ‘혹시 나 때문일까’ 걱정하면서도 비뇨기과 문턱을 쉽게 넘지 못한다. 탄수화물을 끊고 다이어트하는 사람은 체중계 숫자만 볼 뿐 몸속 대사 상태는 알 길이 없다. 이유식을 시작한 아기의 부모는 울음과 변 상태로 아기의 건강을 짐작만 할 뿐이다. 병원에 가기엔 애매하지만 확인은 하고 싶은 이런 궁금증은 대개 1년에 한 번 하는 건강검진 날까지 미뤄…"
-    },
-    {
       "id": "nrn:https://www.nrn.com/restaurant-labor/the-restaurant-industry-lost-more-than-21-000-jobs-in-november",
       "sourceId": "nrn",
       "sourceName": "Nation's Restaurant News",
@@ -730,18 +1043,6 @@
       "excerpt": "The foodservice sector fared much worse than most other industries last month, as the labor market unexpectedly slowed down."
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205002200079",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "중재국 파키스탄 총리, 美·이란에 '이슬라마바드 회담' 제안",
-      "url": "https://www.yna.co.kr/view/AKR20261205002200079",
-      "publishedAt": "2026-12-04T16:34:08.000Z",
-      "excerpt": "(카이로=연합뉴스) 김상훈 특파원 = 미국과 이란 간 평화 협상을 중재했던 셰바즈 샤리프 파키스탄 총리가 양국 간 긴장 완화를 위해 자국 수도 ..."
-    },
-    {
       "id": "inc:https://www.inc.com/suzanne-lucas/jensens-return-got-a-standing-ovation-the-nvidia-vp-linked-to-him-has-gone-dark-raising-hr-red-flags/91446691",
       "sourceId": "inc",
       "sourceName": "Inc.",
@@ -751,19 +1052,7 @@
       "title": "Jensen’s Return Got a Standing Ovation. The Nvidia VP Linked to Him Has Gone Dark—Raising HR Red Flags",
       "url": "https://www.inc.com/suzanne-lucas/jensens-return-got-a-standing-ovation-the-nvidia-vp-linked-to-him-has-gone-dark-raising-hr-red-flags/91446691",
       "publishedAt": "2026-12-04T16:33:13.000Z",
-      "excerpt": "When two coworkers face different consequences for the same alleged conduct, company policy can quickly become evidence of discrimination."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205002000072",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "美 소비자심리 10개월 만에 최고…\"생활비 불만은 지속\"",
-      "url": "https://www.yna.co.kr/view/AKR20261205002000072",
-      "publishedAt": "2026-12-04T16:32:04.000Z",
-      "excerpt": "(뉴욕=연합뉴스) 임수정 특파원 = 미국의 소비자심리가 고물가에 따른 생활비 부담에도 향후 경제 상황에 대한 기대 개선에 힘입어 10개월 만에 ..."
+      "excerpt": "When co-workers face different consequences for the same alleged conduct, company policy can quickly become evidence of discrimination."
     },
     {
       "id": "fastco:https://www.fastcompany.com/91653164/i-dont-believe-single-word-you-say-nvidia-faces-only-more-scrutiny-after-ceos-congressional-testimony",
@@ -838,30 +1127,6 @@
       "excerpt": "J.B. Hewetson is head of restaurant and franchise concepts at Intrepid Investment Banking."
     },
     {
-      "id": "inc:https://www.inc.com/chris-morris/fastest-growing-job-next-5-years-isnt-tech-predates-modern-economy/91447111",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "The Fastest-Growing Job of the Next 5 Years Isn’t in Tech. It Predates the Modern Economy",
-      "url": "https://www.inc.com/chris-morris/fastest-growing-job-next-5-years-isnt-tech-predates-modern-economy/91447111",
-      "publishedAt": "2026-12-04T16:14:10.000Z",
-      "excerpt": "The World Economic Forum says there will be 89 million new jobs by 2032. However, it warns that 14 percent of workers risk being left behind."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205001700082",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "에스토니아 \"러시아와 전쟁 나면 제2 호르무즈 봉쇄\"",
-      "url": "https://www.yna.co.kr/view/AKR20261205001700082",
-      "publishedAt": "2026-12-04T16:14:06.000Z",
-      "excerpt": "(베를린=연합뉴스) 김계연 특파원 = 에스토니아 정부가 러시아와 유럽 사이에 전쟁이 날 경우 발트해를 차단해 러시아 선박 운항을 막을 수 있다고..."
-    },
-    {
       "id": "franchisetimes:https://www.franchisetimes.com/ali-dhanani---haza-group/image_3111213b-be8d-406b-a1f9-b1d9819ec2a0.html",
       "sourceId": "franchisetimes",
       "sourceName": "Franchise Times",
@@ -910,16 +1175,16 @@
       "excerpt": "Bojangles is one of several restaurant brands in Eyas Capital's portfolio. Tim Foley, CEO of Eyas, joined other multi-unit, multi-brand operators at November's Restaurant Finance & Development Conference."
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205001500071",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
+      "id": "hn-show:https://github.com/weavon/weavon",
+      "sourceId": "hn-show",
+      "sourceName": "Show HN (100점 이상)",
+      "domain": "tech",
+      "lang": "en",
       "kind": "article",
-      "title": "트럼프 \"푸틴 G20 안 올 듯\"…미중러 정상회담 재개최 불발",
-      "url": "https://www.yna.co.kr/view/AKR20261205001500071",
-      "publishedAt": "2026-12-04T16:02:28.000Z",
-      "excerpt": "(워싱턴=연합뉴스) 박성민 특파원 = 도널드 트럼프 미국 대통령은 오는 14∼15일 미 플로리다주 마이애미에서 열리는 주요 20개국(G20) 정..."
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "publishedAt": "2026-12-04T16:03:19.000Z",
+      "excerpt": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 w…"
     },
     {
       "id": "sifted:https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
@@ -943,19 +1208,19 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 261 # Comments: 170"
+      "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 420 # Comments: 274"
     },
     {
-      "id": "inc:https://www.inc.com/sarah-bregel/fake-christmas-trees-are-getting-better-thats-bad-news-for-maryland-farmers/91444013",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
+      "id": "hn:https://hnjobs.mathieularose.com/",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
       "lang": "en",
       "kind": "article",
-      "title": "Fake Christmas Trees Are Getting Better. That’s Bad News for Maryland Farmers",
-      "url": "https://www.inc.com/sarah-bregel/fake-christmas-trees-are-getting-better-thats-bad-news-for-maryland-farmers/91444013",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "excerpt": "Rising prices and convincing artificial alternatives are challenging a business built on a holiday tradition."
+      "title": "HN Jobs Trends",
+      "url": "https://hnjobs.mathieularose.com/",
+      "publishedAt": "2026-12-04T15:57:57.000Z",
+      "excerpt": "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 203 # Comments: 122"
     },
     {
       "id": "nrn:https://www.nrn.com/restaurant-delivery/doordash-says-hackers-used-ai-to-access-customer-data",
@@ -970,16 +1235,16 @@
       "excerpt": "The attack exposed contact information such as names and addresses, but payment info and passwords are safe, the company said."
     },
     {
-      "id": "inc:https://www.inc.com/nikita-osadchiy/after-14-years-a-beloved-massachusetts-craft-brewery-is-shutting-down-its-taproom/91446363",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
+      "id": "byline:https://byline.network/2026/12/3-499/",
+      "sourceId": "byline",
+      "sourceName": "바이라인네트워크",
+      "domain": "startup",
+      "lang": "ko",
       "kind": "article",
-      "title": "After 14 Years, a Beloved Massachusetts Craft Brewery Is Shutting Down Its Taproom",
-      "url": "https://www.inc.com/nikita-osadchiy/after-14-years-a-beloved-massachusetts-craft-brewery-is-shutting-down-its-taproom/91446363",
-      "publishedAt": "2026-12-04T15:49:32.000Z",
-      "excerpt": "Night Shift Brewing’s original taproom in Everett, Massachusetts, is closing after 14 years, but the beer will continue to flow at other locations."
+      "title": "[플레이BN] 풍성하게 차린 판타지 서브컬처, 넥슨 ‘아주르 프로밀리아’",
+      "url": "https://byline.network/2026/12/3-499/",
+      "publishedAt": "2026-12-04T15:51:29.000Z",
+      "excerpt": "전투가 재미있으면 좋겠고 탐험 요소도 많았으면 좋겠습니다. 수집하는 즐거움과 나만의 공간을 꾸리는 생활 콘텐츠까지 더해지면 금상첨화겠죠. 여기에 각 콘텐츠 완성도까지 높았으면 합니다. 게임을 즐기는 입장에서 욕심이 끝도 없습니다. 게임은 많고 시간은 한정돼 있으니 이왕이면 마음에 드는 작품 하나를 진득하게 즐기고 싶거든요. 지난달 26일 넥슨이 국내 출시한 판타지 월드 RPG ‘아주르 프로밀리아’는 이런 니즈를 꽤나 충족한 게…"
     },
     {
       "id": "nrn:https://www.nrn.com/food-trends/menu-tracker-new-items-from-dunkin-olive-garden-and-starbucks",
@@ -992,30 +1257,6 @@
       "url": "https://www.nrn.com/food-trends/menu-tracker-new-items-from-dunkin-olive-garden-and-starbucks",
       "publishedAt": "2026-12-04T15:43:29.000Z",
       "excerpt": "Plus innovation at Bojangles, Buffalo Wild Wings, Cheesecake Factory, Cousins Subs, Outback Steakhouse, White Castle, and more."
-    },
-    {
-      "id": "inc:https://www.inc.com/james-richardson/hershey-built-2-billion-acquisition-cpg-growth-risks/91446965",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Is Built Hershey’s Smartest Acquisition in Decades—or the Next Krave Jerky?",
-      "url": "https://www.inc.com/james-richardson/hershey-built-2-billion-acquisition-cpg-growth-risks/91446965",
-      "publishedAt": "2026-12-04T15:41:53.000Z",
-      "excerpt": "Hershey’s $2.8 billion deal for BUILT spotlights rare brand-health disclosures, sharp deceleration risks, and what it takes to keep an acquired CPG brand growing."
-    },
-    {
-      "id": "inc:https://www.inc.com/moses-jeanfrancois/victorias-secret-growing-again-shutting-down-brand-bought-4-years-ago/91446894",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Victoria’s Secret Is Growing Again. It’s Still Shutting Down a Brand It Bought Just 4 Years Ago",
-      "url": "https://www.inc.com/moses-jeanfrancois/victorias-secret-growing-again-shutting-down-brand-bought-4-years-ago/91446894",
-      "publishedAt": "2026-12-04T15:41:39.000Z",
-      "excerpt": "The direct-to-consumer brand was supposed to bring digital growth to Victoria’s Secret. Now the retailer is changing course."
     },
     {
       "id": "bbg-econ:https://www.bloomberg.com/news/videos/2026-12-04/consumers-feeling-better-but-frustrated-umich-s-hsu-video",
@@ -1351,7 +1592,7 @@
       "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
       "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
       "publishedAt": "2026-12-04T14:37:23.000Z",
-      "excerpt": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 349 # Comments: 230"
+      "excerpt": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 462 # Comments: 314"
     },
     {
       "id": "geeknews:https://news.hada.io/topic?id=38371&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
@@ -1414,18 +1655,6 @@
       "excerpt": "It’s no secret that 2026 has been a hard year for many people, with prices skyrocketing for everything from groceries to gas. The same can’t be said for U.S. billionaires , who had a combined wealth of $8.6 trillion this year—a whopping 25.…"
     },
     {
-      "id": "geeknews:https://news.hada.io/topic?id=38370&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Show GN: Deskmap - 모든 모니터·데스크탑·전체 화면 앱을 지도 한 장으로 보여 주는 맥 앱",
-      "url": "https://news.hada.io/topic?id=38370&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-04T14:30:06.000Z",
-      "excerpt": "모니터 3대를 쓰면서 창을 자꾸 잃어버려서 직접 만든 맥 창 관리 앱입니다. ⌘ 를 두 번 누르면 지금 보고 있는 모니터에 모든 모니터, 데스크탑(Space), 전체 화면 앱이 지도 한 장으로 뜹니다. 사이트 첫 화면의 지도는 브라우저에서 바로 끌어 볼 수 있습니다. 할 수 있는 것 창을 끌어 다른 모니터로. 가장자리에 놓으면 반 화면, 위쪽에 놓으면 최대화 전체 화면 앱을 다른 모니터로 끌면 전체 화면 그대로 옮겨짐 모니터마…"
-    },
-    {
       "id": "fastco:https://www.fastcompany.com/91653155/new-study-provides-hope-people-like-chris-hemsworth-me-who-may-have-genetic-predisposition-alzheimers",
       "sourceId": "fastco",
       "sourceName": "Fast Company",
@@ -1486,30 +1715,6 @@
       "excerpt": "The new presidential role will be designated as both head of state and head of government after parliament approved constitutional amendments."
     },
     {
-      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/most-small-businesses-are-using-ai-the-smart-ones-know-exactly-where-to-draw-the-line",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Most Small Businesses Are Using AI. The Smart Ones Know Exactly Where to Draw the Line",
-      "url": "https://www.entrepreneur.com/building-a-business/most-small-businesses-are-using-ai-the-smart-ones-know-exactly-where-to-draw-the-line",
-      "publishedAt": "2026-12-04T14:15:00.000Z",
-      "excerpt": "AI can speed up almost any small business task, but handing it the final say is a risk most entrepreneurs can't afford. Here's how to use it as a tool while keeping people in charge."
-    },
-    {
-      "id": "inc:https://www.inc.com/aaron-mok/i-built-a-business-website-in-15-minutes-with-chatgpts-new-tool-heres-how/91438386",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "I Built a Business Website in 15 Minutes With ChatGPT’s New Tool—Here’s How",
-      "url": "https://www.inc.com/aaron-mok/i-built-a-business-website-in-15-minutes-with-chatgpts-new-tool-heres-how/91438386",
-      "publishedAt": "2026-12-04T14:13:55.000Z",
-      "excerpt": "You can create a website simply by articulating your vision in plain English. I made one quickly and easily just by chatting with OpenAI’s dots."
-    },
-    {
       "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-04/bank-of-russia-to-extend-relief-on-corporate-loan-restructuring",
       "sourceId": "bbg-econ",
       "sourceName": "Bloomberg Economics",
@@ -1544,18 +1749,6 @@
       "url": "https://www.khan.co.kr/article/202612042305001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "publishedAt": "2026-12-04T14:05:00.000Z",
       "excerpt": "로이터, 복수의 관계자 인용 ‘철회’ 사실 확인캐시 호컬 뉴욕주지사 대변인도 “회사 결정 존중”이천 SK하이닉스 본사 모습. 연합뉴스SK하이닉스가 미국 뉴욕주에 450억달러(약 59조4000억원) 규모의 낸드플래시 메모리 반도체 공장을 건설하려던 계획을 철회한 것으로 전해졌다.로이터통신은 4일(현지시간) 복수의 관계자를 인용해 SK하이닉스의 미국 자회사 솔···"
-    },
-    {
-      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/your-recyclable-packaging-isnt-really-being-recycled-and-thats-your-problem",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Your ‘Recyclable’ Packaging Isn’t Really Being Recycled — and That’s Your Problem",
-      "url": "https://www.entrepreneur.com/building-a-business/your-recyclable-packaging-isnt-really-being-recycled-and-thats-your-problem",
-      "publishedAt": "2026-12-04T14:00:00.000Z",
-      "excerpt": "There's a wide gap between what's technically considered recyclable and what's actually recycled. This applies to your packaging, too."
     },
     {
       "id": "notboring:https://www.notboring.co/p/weekly-dose-of-optimism-222",
@@ -1664,7 +1857,7 @@
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "publishedAt": "2026-12-04T13:35:38.000Z",
-      "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 405 # Comments: 204"
+      "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 461 # Comments: 268"
     },
     {
       "id": "venturesquare:https://www.venturesquare.net/1134288/",
@@ -1697,34 +1890,10 @@
       "domain": "global",
       "lang": "en",
       "kind": "article",
-      "title": "US Jobs Unexpectedly Decline, Extending Stretch of Choppy Hiring",
+      "title": "US Jobs See Surprise Drop, Extending Run of Uneven Hiring",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-employers-unexpectedly-cut-6-000-jobs-unemployment-falls",
       "publishedAt": "2026-12-04T13:32:46.000Z",
-      "excerpt": "US employers unexpectedly shed jobs in November and prior months were marked down, continuing a stretch of uneven hiring this year despite a strong economic expansion."
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=38369&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "eMudhra의 d=4 개인키를 발견할 뻔한 이야기",
-      "url": "https://news.hada.io/topic?id=38369&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-04T13:32:44.000Z",
-      "excerpt": "인증기관 eMudhra 의 여러 인증서 발급용 개인키가 극도로 작은 정수였으며, 하나는 d=4 , 나머지도 모두 1바이트에 들어가는 값이었음 취약한 공개키 탐지 도구 badkeys 에는 사건 발견 11개월 전부터 작은 타원곡선 개인키를 검사하자는 요청이 있었고, 개발자는 키 생성 스크립트와 검사 대상 인증서까지 확보한 상태였음 단순 차단 목록 등록 대신 알고리듬 기반 탐지 를 검토했지만 구현 난도와 다른 RSA 취약점 연구로 …"
-    },
-    {
-      "id": "fastco:https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says",
-      "sourceId": "fastco",
-      "sourceName": "Fast Company",
-      "domain": "career",
-      "lang": "en",
-      "kind": "article",
-      "title": "Duolingo is facing a lawsuit from investors who say AI made the app worse. Do they have a case?",
-      "url": "https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says",
-      "publishedAt": "2026-12-04T13:31:00.000Z",
-      "excerpt": "Language-learning app Duolingo is facing a proposed class-action lawsuit that may ring familiar to anyone who has experienced the phenomenon of enshittification. In a legal complaint filed in October with the U.S. District Court for the Wes…"
+      "excerpt": "US employers unexpectedly reduced headcount in November and hiring in previous months was revised lower, underscoring a growing disconnect between strong economic growth and tepid job creation."
     },
     {
       "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
@@ -1773,18 +1942,6 @@
       "url": "https://www.venturesquare.net/1134262/",
       "publishedAt": "2026-12-04T13:24:37.000Z",
       "excerpt": "모닥불에너지가 전국 13개 숙박업·목욕업 사업장에 총 난방능력 838kW 규모의 공기열 히트펌프 25대 설치를 완료했다. 한국에너지공단의 소상공인 에너지효율향상 지원사업과 자체 히트펌프 구독서비스를 결합해 사업자의 초기 설비 투자 부담을 낮췄다. 가평 메종드글램은 10... The post 모닥불에너지, 히트펌프 구독으로 소상공인 난방비 부담 낮춘다…전국 13개 사업장 설치 appeared first on 벤처스퀘어 ."
-    },
-    {
-      "id": "hn:https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Why Aren't We Working Less?",
-      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-      "publishedAt": "2026-12-04T13:21:58.000Z",
-      "excerpt": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/ Comments URL: https://news.ycombinator.com/item?id=50760374 Points: 287 # Comments: 398"
     },
     {
       "id": "yna-pol:https://www.yna.co.kr/view/AKR20261204154452001",
@@ -1871,18 +2028,6 @@
       "excerpt": "(서울=연합뉴스) 오규진 기자 = 전직 국회의원 모임인 대한민국헌정회(회장 정대철)는 4일 정치권, 헌법학계, 시민사회 원로들을 초청해 헌법개정..."
     },
     {
-      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/i-never-took-venture-capital-saying-no-to-giant-contracts-is-why-my-company-lasted-20-years",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "I Never Took Venture Capital. Saying No to Giant Contracts Is Why My Company Lasted 20 Years.",
-      "url": "https://www.entrepreneur.com/building-a-business/i-never-took-venture-capital-saying-no-to-giant-contracts-is-why-my-company-lasted-20-years",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "excerpt": "Almost 20 years ago, I learned why saying no has been one of the most important decisions in my business's growth story."
-    },
-    {
       "id": "sonkyung:https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1205.mp3",
       "sourceId": "sonkyung",
       "sourceName": "손에 잡히는 경제 (MBC)",
@@ -1919,7 +2064,7 @@
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
       "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
       "publishedAt": "2026-12-04T12:37:52.000Z",
-      "excerpt": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 397 # Comments: 128"
+      "excerpt": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 490 # Comments: 189"
     },
     {
       "id": "yna-local:https://www.yna.co.kr/view/AKR20261204172651007",
@@ -2030,42 +2175,6 @@
       "excerpt": "인공지능이 몇 분 만에 수능 만점을 맞는 시대에, 대학들은 학생을 어떻게 선발하고 평가할 것인지 고민이 깊습니다. 그래서 단순한 정답을 묻는 대신 문제 해결 과정과 사고력을 평가하는 새로운 방식이 떠오르고 있습니다.정성진 기자가 취재했습니다."
     },
     {
-      "id": "semafor:https://www.semafor.com/article/12/04/2026/a-semafor-guide-to-abu-dhabi",
-      "sourceId": "semafor",
-      "sourceName": "Semafor",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "A Semafor guide to Abu Dhabi",
-      "url": "https://www.semafor.com/article/12/04/2026/a-semafor-guide-to-abu-dhabi",
-      "publishedAt": "2026-12-04T12:31:14.000Z",
-      "excerpt": "Where to eat and what to see in the UAE capital."
-    },
-    {
-      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-04/chile-s-soaring-labor-costs-exacerbate-monetary-policy-dilemma",
-      "sourceId": "bbg-econ",
-      "sourceName": "Bloomberg Economics",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "Chile’s Soaring Labor Costs Deepen Monetary Policy Dilemma",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/chile-s-soaring-labor-costs-exacerbate-monetary-policy-dilemma",
-      "publishedAt": "2026-12-04T12:30:49.000Z",
-      "excerpt": "As Chile’s economy shrinks at the fastest pace in six years, wages and labor costs are defying the slowdown and soaring, creating a dilemma for the already hard-pressed central bank."
-    },
-    {
-      "id": "semafor:https://www.semafor.com/article/12/04/2026/south-africa-nuclear-ambition-puts-foreign-financing-in-focus",
-      "sourceId": "semafor",
-      "sourceName": "Semafor",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "South Africa nuclear ambition puts foreign financing in focus",
-      "url": "https://www.semafor.com/article/12/04/2026/south-africa-nuclear-ambition-puts-foreign-financing-in-focus",
-      "publishedAt": "2026-12-04T12:30:15.000Z",
-      "excerpt": "The government is studying Egypt’s funding model as it advances a 5,200 MW program."
-    },
-    {
       "id": "yna-local:https://www.yna.co.kr/view/AKR20261203196251007",
       "sourceId": "yna-local",
       "sourceName": "연합뉴스 전국",
@@ -2126,18 +2235,6 @@
       "excerpt": "Salesforce said its study found fewer than a quarter of ASEAN workers reported that their leaders use AI agents."
     },
     {
-      "id": "geeknews:https://news.hada.io/topic?id=38368&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Show GN: molcajete - Rust와 WebGL2로 다시 만든 Apache Guacamole 호환 웹 원격 데스크톱",
-      "url": "https://news.hada.io/topic?id=38368&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-04T11:53:59.000Z",
-      "excerpt": "브라우저 탭에서 RDP, VNC, SSH에 바로 붙는 Apache Guacamole 호환 원격 데스크톱 게이트웨이 molcajete를 직접 만들어 Apache 2.0으로 공개합니다. 게이트웨이와 데몬은 Rust로, 브라우저 클라이언트는 Rust/WebAssembly로 작성했습니다. Docker Compose(저장소 deploy/compose.yml), Homebrew(macOS·Linux), Scoop(Windows) 및 네이…"
-    },
-    {
       "id": "hn:https://www.gotpqc.com",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -2147,19 +2244,7 @@
       "title": "Got PQC?",
       "url": "https://www.gotpqc.com",
       "publishedAt": "2026-12-04T11:50:20.000Z",
-      "excerpt": "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 223 # Comments: 104"
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=38366&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Show GN: RSeekLite – Rust로 만든 저메모리 파일 검색기, 문서 본문 검색 및 MCP 지원",
-      "url": "https://news.hada.io/topic?id=38366&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-04T11:44:08.000Z",
-      "excerpt": "Everything처럼 빠르게 파일을 검색하면서도, 사용하지 않을 때는 메모리를 최대한 적게 점유하는 Windows용 파일 검색기를 만들었습니다. Rust와 Slint 기반이며, 파일명뿐 아니라 다양한 문서의 본문 검색과 AI 에이전트 연동을 지원합니다. 주요 기능 실시간 인덱스 갱신 및 NTFS MFT·USN Journal 지원(선택적 서비스) 메모리 매핑(mmap) 기반 검색 캐시 및 SQLite 인덱스 트레이 대기 시 검…"
+      "excerpt": "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 247 # Comments: 125"
     },
     {
       "id": "yna-pol:https://www.yna.co.kr/view/AKR20261204166800001",
@@ -2299,6 +2384,18 @@
       "audioUrl": "https://pdst.fm/e/traffic.megaphone.fm/HS8031010004.mp3",
       "durationSec": 5018,
       "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/39846662-79ea-11eb-9b06-a75ddc4bddcc/image/39f8195a6d8978d0a7bd9c7d7b3fba2d.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/300293?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=startups-story-551-%25ea%25b7%25bc%25eb%25ac%25b4-%25ec%25a1%25b0%25ea%25b1%25b4%25ec%259d%2584-%25ec%2599%259c-%25ec%25b1%2584%25ec%259a%25a9-%25ec%25a0%2584%25ec%2597%2590-%25ec%2595%258c-%25ec%2588%2598-%25ec%2597%2586%25ec%259d%2584%25ea%25b9%258c%25ed%2598%2584",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[Startup’s Story #551] “근무 조건을 왜 채용 전에 알 수 없을까”…현직 원어민 강사가 창업한 이유",
+      "url": "https://platum.kr/archives/300293?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=startups-story-551-%25ea%25b7%25bc%25eb%25ac%25b4-%25ec%25a1%25b0%25ea%25b1%25b4%25ec%259d%2584-%25ec%2599%259c-%25ec%25b1%2584%25ec%259a%25a9-%25ec%25a0%2584%25ec%2597%2590-%25ec%2595%258c-%25ec%2588%2598-%25ec%2597%2586%25ec%259d%2584%25ea%25b9%258c%25ed%2598%2584",
+      "publishedAt": "2026-12-04T10:52:51.000Z",
+      "excerpt": "대학 졸업을 앞두고 한국 학원의 영어 강사 자리를 구하던 자이(Zyairah Yetts)는 170곳이 넘는 학원에 지원서를 냈다. 연락이 온 곳은 10곳이 채 되지 않았고, 그중 8곳 정도는 학원이 아니라 리크루터였다. 그는 리크루터가 요구한 긴 질문지에 희망 지역과 학생 연령대, 근무시간을 적었지만 소개받은 자리는 그 내용과 맞지 않았다. 그는 지금 학원과 원어민 강사가 리크루터 없이 직접 만나는 ... 더 읽기"
     },
     {
       "id": "yna-local:https://www.yna.co.kr/view/AKR20261204170400052",
@@ -2541,7 +2638,7 @@
       "title": "An OS with no threads: The Actor Model",
       "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "publishedAt": "2026-12-04T09:34:13.000Z",
-      "excerpt": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 234 # Comments: 117"
+      "excerpt": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 248 # Comments: 125"
     },
     {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261204159800030",
@@ -2589,7 +2686,7 @@
       "title": "How I almost found the eMudhra d=4 Private Key",
       "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
       "publishedAt": "2026-12-04T09:15:31.000Z",
-      "excerpt": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 296 # Comments: 55"
+      "excerpt": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 314 # Comments: 59"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20123028",
@@ -2697,7 +2794,7 @@
       "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
       "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "publishedAt": "2026-12-04T08:50:43.000Z",
-      "excerpt": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up."
+      "excerpt": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow."
     },
     {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261204035451065",
@@ -2952,19 +3049,7 @@
       "title": "Avoiding embarrassment is getting expensive",
       "url": "https://tornikeo.com/avoiding-embarrassment/",
       "publishedAt": "2026-12-04T07:29:18.000Z",
-      "excerpt": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 341 # Comments: 211"
-    },
-    {
-      "id": "hn:https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "publishedAt": "2026-12-04T07:24:44.000Z",
-      "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 338 # Comments: 275"
+      "excerpt": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 371 # Comments: 226"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20122932",
@@ -3039,6 +3124,18 @@
       "excerpt": "국내 선박 사이버보안 전문기업 싸이터(대표 조용현)가 신조선 인도 전 보안 검증에 이어 운항 중인 선박의 보안 관리로 사업을 확대한다. 싸이터는 2일 서울 글래드 여의도에서 ‘2026 싸이터 연말 라운드테이블 & 2027 해양 사이버보안 전망’을 열고 올해 사업 성과와 내년 사업 계획을 공유했다. 조선소의 보안 검증 수요에 대응하면서 선사와 기자재 업체로 사업을 넓히고, 해외 판매망을 확보하는 것이 핵심이다. 내년 수출 목표는…"
     },
     {
+      "id": "platum:https://platum.kr/archives/300287?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b2%2595%25eb%25ac%25b4%25eb%25b2%2595%25ec%259d%25b8-%25eb%25b9%2584%25ed%258a%25b8-tip-%25ec%2584%25b1%25eb%25aa%2585%25ed%2591%259c%25ec%258b%259c%25ea%25b6%258c-%25ec%25b9%25a8%25ed%2595%25b4-%25ed%258c%2590%25eb%25a1%2580%25eb%25a1%259c-%25ec%2595%258c%25ec%2595%2584%25eb%25b3%25b4%25eb%258a%2594",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[법무법인 비트 TIP] 성명표시권 침해, 판례로 알아보는 저작자 이름 표시 의무",
+      "url": "https://platum.kr/archives/300287?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b2%2595%25eb%25ac%25b4%25eb%25b2%2595%25ec%259d%25b8-%25eb%25b9%2584%25ed%258a%25b8-tip-%25ec%2584%25b1%25eb%25aa%2585%25ed%2591%259c%25ec%258b%259c%25ea%25b6%258c-%25ec%25b9%25a8%25ed%2595%25b4-%25ed%258c%2590%25eb%25a1%2580%25eb%25a1%259c-%25ec%2595%258c%25ec%2595%2584%25eb%25b3%25b4%25eb%258a%2594",
+      "publishedAt": "2026-12-04T06:02:49.000Z",
+      "excerpt": "교육상의 이유로 학생이 쓴 글의 저자 이름을 다른 이름으로 바꾸어 교과서에 실었다면 성명표시권 침해에 해당할까요? 기존 노래의 가사를 바꾸어 책으로 발행하거나 교과서에 수록된 삽화를 다른 출판물에 활용하는 과정에서 원저작자의 성명을 표시하지 않은 경우에도 성명표시권 문제가 제기될 수 있습니다. 기업에서도 기존 저작물을 편집하거나 새로운 콘텐츠에 활용하는 과정에서 이와 유사한 문제가 발생할 수 있습니다. 저작물의 이용 목적이나 …"
+    },
+    {
       "id": "sedaily:https://www.sedaily.com/article/20122882",
       "sourceId": "sedaily",
       "sourceName": "서울경제 경제",
@@ -3049,6 +3146,18 @@
       "url": "https://www.sedaily.com/article/20122882",
       "publishedAt": "2026-12-04T06:01:11.000Z",
       "excerpt": ""
+    },
+    {
+      "id": "platum:https://platum.kr/archives/300277?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=k-%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4%25eb%259e%25a9%25ed%2597%2588%25eb%25b8%258c-%25ec%258b%259c%25eb%25b2%2594%25ec%2582%25ac%25ec%2597%2585-%25ec%25b0%25b8%25ec%2597%25ac-%25ea%25b8%25b0%25ec%2597%2585-81%25ea%25b3%25b3%25ec%259c%25bc%25eb%25a1%259c-%25ed%2599%2595%25eb%258c%2580",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "K-바이오랩허브 시범사업 참여 기업 81곳으로 확대",
+      "url": "https://platum.kr/archives/300277?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=k-%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4%25eb%259e%25a9%25ed%2597%2588%25eb%25b8%258c-%25ec%258b%259c%25eb%25b2%2594%25ec%2582%25ac%25ec%2597%2585-%25ec%25b0%25b8%25ec%2597%25ac-%25ea%25b8%25b0%25ec%2597%2585-81%25ea%25b3%25b3%25ec%259c%25bc%25eb%25a1%259c-%25ed%2599%2595%25eb%258c%2580",
+      "publishedAt": "2026-12-04T05:49:13.000Z",
+      "excerpt": "의약바이오 스타트업 육성 사업인 K-바이오랩허브의 시범사업 멤버십 기업이 81곳으로 늘었다. 기존 50개사에 올해 새로 뽑은 31개사가 더해졌다. K-바이오랩허브는 글로벌 의약바이오 스타트업을 키우기 위해 사무공간과 실험 장비·시설, 지원 프로그램, 멘토링을 제공하는 특화 지원 조직이다. 현재는 2028년 본 사업에 앞선 시범사업 단계로, 연세대학교 국제캠퍼스 SL바이젠 산학협력관 안에 마련한 공간에서 운영되고 있다. 운영은 …"
     },
     {
       "id": "techinasia:https://www.techinasia.com/news/moneyhero-narrows-q3-net-loss-80-revenue-falls-25",
@@ -3109,6 +3218,18 @@
       "url": "https://wowtale.net/2026/12/04/269088/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25ec%25bd%2594%25eb%2594%25a9-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8-%25ec%25bd%2594%25ea%25b7%25b8%25eb%258b%2588%25ec%2585%2598-30%25ec%2596%25b5-%25eb%258b%25ac%25eb%259f%25ac-%25ed%2588%25ac%25ec%259e%2590%25ec%259c%25a0%25ec%25b9%2598%25eb%25b0%25b8%25eb%25a5%2598-780",
       "publishedAt": "2026-12-04T05:21:30.000Z",
       "excerpt": "AI 코딩 에이전트 코그니션이 파운더스펀드 등이 주도한 라운드에서 30억 달러 이상을 투자유치했다. 기업가치는 780억 달러로, 9월 480억 달러에서 석 달 만에 뛰었다."
+    },
+    {
+      "id": "hn:https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "publishedAt": "2026-12-04T05:16:56.000Z",
+      "excerpt": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 469 # Comments: 245"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20122839",
@@ -3195,6 +3316,18 @@
       "excerpt": "But seven incidents occurred, including an August traffic violation involving a Grab AV."
     },
     {
+      "id": "platum:https://platum.kr/archives/300273?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b0%25bd%25ec%2597%2585%25ea%25b8%25b0%25ed%259a%258d%25ec%259e%2590-%25ec%25a0%259c%25eb%258f%2584-10%25eb%2585%2584-%25eb%258b%25a4%25ec%259d%258c-%25ea%25b3%25bc%25ec%25a0%259c%25eb%25a1%259c-%25eb%25b2%25a4%25ec%25b2%2598%25ec%258a%25a4%25ed%258a%259c%25eb%2594%2594%25ec%2598%25a4-%25ec%25a0%259c%25ec%258b%259c",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "창업기획자 제도 10년, 다음 과제로 벤처스튜디오 제시",
+      "url": "https://platum.kr/archives/300273?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b0%25bd%25ec%2597%2585%25ea%25b8%25b0%25ed%259a%258d%25ec%259e%2590-%25ec%25a0%259c%25eb%258f%2584-10%25eb%2585%2584-%25eb%258b%25a4%25ec%259d%258c-%25ea%25b3%25bc%25ec%25a0%259c%25eb%25a1%259c-%25eb%25b2%25a4%25ec%25b2%2598%25ec%258a%25a4%25ed%258a%259c%25eb%2594%2594%25ec%2598%25a4-%25ec%25a0%259c%25ec%258b%259c",
+      "publishedAt": "2026-12-04T03:22:49.000Z",
+      "excerpt": "초기 스타트업에 투자하고 보육을 맡는 창업기획자(액셀러레이터) 제도가 법에 들어온 지 10년이 됐다. 정부와 업계는 3일 서울 광진구 파이팩토리에서 기념행사를 열어 지난 10년의 성과를 돌아보고 앞으로의 과제를 논의했다. ‘창업기획자 제도화 10주년 기념행사’는 중소벤처기업부가 주최하고 초기투자액셀러레이터협회와 창업진흥원이 함께 주관했다. 정부와 유관기관, 액셀러레이터, 스타트업, 벤처캐피털 관계자 200여 명이 참석했으며 ‘…"
+    },
+    {
       "id": "byline:https://byline.network/2026/12/4-508/",
       "sourceId": "byline",
       "sourceName": "바이라인네트워크",
@@ -3243,6 +3376,18 @@
       "excerpt": "Clouted co-founder Adriel Yong shares how a chance meeting led to a US$7 million seed round as well as tips for founders who want to pitch to US VCs."
     },
     {
+      "id": "platum:https://platum.kr/archives/300249?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ed%2594%258c%25eb%25a6%25ac%25ed%2586%25a0-3%25eb%2585%2584-%25ec%2597%25b0%25ec%2586%258d-%25ec%2588%2598%25ec%25b6%259c%25ec%259d%2598-%25ed%2583%2591-%25ea%25b8%25b0%25eb%25a1%259d-%25ea%25b2%25bd%25ec%258b%25a0",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "플리토, 3년 연속 수출의 탑 기록 경신",
+      "url": "https://platum.kr/archives/300249?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ed%2594%258c%25eb%25a6%25ac%25ed%2586%25a0-3%25eb%2585%2584-%25ec%2597%25b0%25ec%2586%258d-%25ec%2588%2598%25ec%25b6%259c%25ec%259d%2598-%25ed%2583%2591-%25ea%25b8%25b0%25eb%25a1%259d-%25ea%25b2%25bd%25ec%258b%25a0",
+      "publishedAt": "2026-12-04T02:34:33.000Z",
+      "excerpt": "AI 데이터·솔루션 기업 플리토가 제63회 무역의 날 기념식에서 ‘1000만불 수출의 탑’을 받았다. 2024년 500만불, 지난해 700만불에 이어 3년 연속으로 수출의 탑 기록을 높였다. 수출의 탑은 한국무역협회가 매년 무역의 날에 해외 시장 개척과 수출 증대에 기여한 기업에 주는 상으로, 100만 달러 이상을 수출한 기업이 자사의 이전 기록을 넘어설 때 받을 수 있다. 플리토의 최근 3년 누적 ... 더 읽기"
+    },
+    {
       "id": "producthunt:https://www.producthunt.com/products/loupe-7",
       "sourceId": "producthunt",
       "sourceName": "Product Hunt",
@@ -3253,6 +3398,18 @@
       "url": "https://www.producthunt.com/products/loupe-7",
       "publishedAt": "2026-12-04T02:31:31.000Z",
       "excerpt": "Point at your Mac app. Your agent fixes it. Discussion | Link"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/300264?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b2%25ad%25ea%25b5%25ac-%25ea%25b8%25b0%25ed%2595%259c-1%25eb%2585%2584-%25ec%2595%2588-%25eb%2582%25a8%25ec%259d%2580-%25eb%25b3%2591%25ec%259b%2590%25eb%25b9%2584-%25ed%2599%2598%25ea%25b8%2589-%25ec%258b%25a0%25ec%25b2%25ad%25ec%2595%25a1%25ec%259d%2598-3%25eb%25b6%2584%25ec%259d%2598-1-%25ec%25b0%25a8",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "청구 기한 1년 안 남은 실손보험 병원비, 환급 신청액의 3분의 1",
+      "url": "https://platum.kr/archives/300264?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b2%25ad%25ea%25b5%25ac-%25ea%25b8%25b0%25ed%2595%259c-1%25eb%2585%2584-%25ec%2595%2588-%25eb%2582%25a8%25ec%259d%2580-%25eb%25b3%2591%25ec%259b%2590%25eb%25b9%2584-%25ed%2599%2598%25ea%25b8%2589-%25ec%258b%25a0%25ec%25b2%25ad%25ec%2595%25a1%25ec%259d%2598-3%25eb%25b6%2584%25ec%259d%2598-1-%25ec%25b0%25a8",
+      "publishedAt": "2026-12-04T02:13:35.000Z",
+      "excerpt": "실손보험금을 청구할 수 있는 기한이 1년도 남지 않은 병원비가 병원비 환급 서비스 신청액의 3분의 1가량을 차지하는 것으로 나타났다. 이용자 다섯 명 가운데 세 명은 이런 병원비를 한 건 이상 갖고 있었다. 세금 환급 플랫폼 삼쩜삼을 운영하는 자비스앤빌런즈가 3일 발간한 ‘생활정산 리포트’ 첫 호에 따르면, 지난해 10월부터 올해 9월까지 삼쩜삼 병원비 환급 서비스로 실손보험 환급을 신청한 ... 더 읽기"
     },
     {
       "id": "byline:https://byline.network/2026/12/3-498/",
@@ -3277,6 +3434,42 @@
       "url": "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks",
       "publishedAt": "2026-12-04T02:04:25.000Z",
       "excerpt": "Microsoft co-founder Bill Gates expects significant cyberattacks to make headlines every week in the coming years, he said Thursday during Axios' AI+ Summit in San Francisco. The big picture: Gates, long one of technology's leading optimist…"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/300261?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2595%2584%25eb%25a7%2588%25ec%25a1%25b4-%25ec%25b4%2588%25ea%25b1%25b0%25eb%258c%2580-ai-%25ec%2597%2590%25eb%25a5%25b4%25ea%25b3%25a0-%25ea%25b5%25ac%25eb%258f%2599-gpu-%25ec%25a0%2588%25eb%25b0%2598%25ec%259c%25bc%25eb%25a1%259c-%25eb%2585%25b8%25ed%2583%2580-%25ec%259e%2590%25ec%25b2%25b4-%25ec%25b5%259c",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "아마존 초거대 AI ‘에르고’ 구동 GPU 절반으로, 노타 자체 최적화 결과 공개",
+      "url": "https://platum.kr/archives/300261?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2595%2584%25eb%25a7%2588%25ec%25a1%25b4-%25ec%25b4%2588%25ea%25b1%25b0%25eb%258c%2580-ai-%25ec%2597%2590%25eb%25a5%25b4%25ea%25b3%25a0-%25ea%25b5%25ac%25eb%258f%2599-gpu-%25ec%25a0%2588%25eb%25b0%2598%25ec%259c%25bc%25eb%25a1%259c-%25eb%2585%25b8%25ed%2583%2580-%25ec%259e%2590%25ec%25b2%25b4-%25ec%25b5%259c",
+      "publishedAt": "2026-12-04T01:40:03.000Z",
+      "excerpt": "AI 추론 효율화 기업 노타가 아마존의 초거대 AI 모델 ‘에르고(Amazon Ergo)’를 구동하는 데 필요한 GPU를 절반으로 줄였다고 4일 밝혔다. 에르고는 아마존이 지난 1일 공개한 매개변수 1조1000억 개 규모의 모델로, 노타는 공개 사흘 만에 최적화 결과를 내놨다. 노타의 자체 평가에 따르면 엔비디아 B200 GPU 8장이 필요하던 환경에서 4장으로 에르고를 구동했다. 긴 문서나 대규모 코드처럼 최대 100만 ..…"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/300258?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2586%258c%25ec%2585%259c%25eb%25b2%25a4%25ec%25b2%2598-%25eb%25b3%2584%25eb%258f%2584-%25ec%259c%25a1%25ec%2584%25b1%25eb%25b2%2595-%25ec%25a0%259c%25ec%25a0%2595%25c2%25b7%25ec%2582%25ac%25ed%259a%258c%25ec%2584%25b1%25ea%25b3%25bc-%25ec%2583%2581%25ec%259e%25a5-%25ec%258b%25ac%25ec%2582%25ac-%25eb%25b0%2598",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "소셜벤처 별도 육성법 제정·사회성과 상장 심사 반영, 국회 포럼서 제안",
+      "url": "https://platum.kr/archives/300258?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2586%258c%25ec%2585%259c%25eb%25b2%25a4%25ec%25b2%2598-%25eb%25b3%2584%25eb%258f%2584-%25ec%259c%25a1%25ec%2584%25b1%25eb%25b2%2595-%25ec%25a0%259c%25ec%25a0%2595%25c2%25b7%25ec%2582%25ac%25ed%259a%258c%25ec%2584%25b1%25ea%25b3%25bc-%25ec%2583%2581%25ec%259e%25a5-%25ec%258b%25ac%25ec%2582%25ac-%25eb%25b0%2598",
+      "publishedAt": "2026-12-04T01:27:46.000Z",
+      "excerpt": "소셜벤처를 따로 육성하는 법률을 만들고, 검증된 사회적 성과를 상장 심사에 반영하자는 제안이 국회에서 나왔다. 4일 국회의원회관에서 열린 ‘제6회 벤처·스타트업 성장 포럼’은 ‘소셜벤처기업 활성화 및 성장방안’을 주제로 법 제정 필요성과 기업공개(IPO) 활성화, 사회적 가치 측정 방안을 다뤘다. 포럼은 더불어민주당 송재봉 의원이 대표 주최하고 백혜련·김승원·권향엽·정진욱·최혁진 의원이 공동 주최했으며, 벤처기업협회와 코리아스…"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/300246?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ea%25bf%2588%25ea%25be%25b8%25eb%258d%2598-%25ec%259c%25a0%25eb%258b%2588%25ec%25bd%2598%25ec%259d%25b4-%25eb%2590%2598%25ec%2597%2588%25eb%2582%2598%25ec%259a%2594",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "꿈꾸던 유니콘이 되었나요",
+      "url": "https://platum.kr/archives/300246?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ea%25bf%2588%25ea%25be%25b8%25eb%258d%2598-%25ec%259c%25a0%25eb%258b%2588%25ec%25bd%2598%25ec%259d%25b4-%25eb%2590%2598%25ec%2597%2588%25eb%2582%2598%25ec%259a%2594",
+      "publishedAt": "2026-12-04T01:08:29.000Z",
+      "excerpt": "11월 중순 멜론 차트 정상에 오른 노래는 듣는 사람에게 질문을 던진다. 어릴 적 그리던 어른이 되었느냐는 물음이다. 머무르의 ‘꿈꾸던 어른이 되었나요?’는 6월에 발매돼 11월 13일 멜론 톱100 1위에 올랐고, 같은 달 29일에는 지상파 음악방송에서도 1위를 했다. 이 노래는 30대와 40대가 특히 많이 듣는다. 그 나이대는 2010년대 창업 붐을 지나온 세대와 겹친다. 당시 20대, 30대였던 창업자와 ... 더 읽기"
     },
     {
       "id": "producthunt:https://www.producthunt.com/products/minimax",
@@ -3316,6 +3509,18 @@
       "excerpt": "*이 글은 외부 필자인 이복연님의 기고입니다. 우리는 왜 더 많은 유니콘을 만들어내려고 하는가? 지난 11월 11일 중소벤처기업부는 국가인공지능전략위원회와 공동으로 마련한 ‘AI 스타트업 Beyond유니콘 육성 전략’을 발표했습니다. 2030년까지 […]"
     },
     {
+      "id": "tc-startups:https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "sourceId": "tc-startups",
+      "sourceName": "TechCrunch Startups",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "publishedAt": "2026-12-04T00:38:56.000Z",
+      "excerpt": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+    },
+    {
       "id": "platum:https://platum.kr/archives/300245?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b9%25b4%25ec%25b9%25b4%25ec%2598%25a4-%25ec%259d%258c%25ec%2584%25b1-%25ec%2595%258c%25ec%2595%2584%25eb%2593%25a3%25eb%258a%2594-ai-%25eb%25b6%2580%25ed%2592%2588-%25ec%25b9%25b4%25eb%2582%2598%25eb%2582%2598-%25ec%2598%25a4%25eb%2594%2594%25ec%2598%25a4-%25ec%259d%25b8%25ec%25bd%2594%25eb%258d%2594-2",
       "sourceId": "platum",
       "sourceName": "플래텀",
@@ -3326,30 +3531,6 @@
       "url": "https://platum.kr/archives/300245?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b9%25b4%25ec%25b9%25b4%25ec%2598%25a4-%25ec%259d%258c%25ec%2584%25b1-%25ec%2595%258c%25ec%2595%2584%25eb%2593%25a3%25eb%258a%2594-ai-%25eb%25b6%2580%25ed%2592%2588-%25ec%25b9%25b4%25eb%2582%2598%25eb%2582%2598-%25ec%2598%25a4%25eb%2594%2594%25ec%2598%25a4-%25ec%259d%25b8%25ec%25bd%2594%25eb%258d%2594-2",
       "publishedAt": "2026-12-04T00:20:08.000Z",
       "excerpt": "카카오가 자체 개발한 오디오 인코더 ‘카나나-2 오디오 인코더(Kanana-2-audio-encoder)’ 2종을 AI 모델 공유 플랫폼 허깅페이스에 공개했다. 오디오 인코더는 사람의 음성에서 말의 내용과 소리의 특징을 뽑아내 언어모델에 넘겨주는 부품으로, AI가 음성을 알아듣는 데 쓰는 귀에 해당한다. 공개된 모델은 파라미터가 약 6억 개인 ‘Medium Plus’와 약 1억2000만 개인 ‘Tiny’다. 둘 다 카카오가 개…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/300242?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25a6%25ac%25ec%2596%25bc%25ec%259b%2594%25eb%2593%259c-aws-%25eb%25a6%25ac%25ec%259d%25b8%25eb%25b2%25a4%25ed%258a%25b8-%25ea%25b8%25b0%25ec%25a1%25b0%25ec%2597%25b0%25ec%2584%25a4%25ec%2584%259c-%25ec%2586%258c%25ea%25b0%259c%25ec%259b%2590%25ea%25b1%25b0%25eb%25a6%25ac-%25ed%2581%25b4%25eb%259d%25bc",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "리얼월드, AWS 리인벤트 기조연설서 소개…원거리 클라우드로 로봇 손 제어 시연",
-      "url": "https://platum.kr/archives/300242?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25a6%25ac%25ec%2596%25bc%25ec%259b%2594%25eb%2593%259c-aws-%25eb%25a6%25ac%25ec%259d%25b8%25eb%25b2%25a4%25ed%258a%25b8-%25ea%25b8%25b0%25ec%25a1%25b0%25ec%2597%25b0%25ec%2584%25a4%25ec%2584%259c-%25ec%2586%258c%25ea%25b0%259c%25ec%259b%2590%25ea%25b1%25b0%25eb%25a6%25ac-%25ed%2581%25b4%25eb%259d%25bc",
-      "publishedAt": "2026-12-04T00:17:44.000Z",
-      "excerpt": "로봇 AI 스타트업 리얼월드가 아마존웹서비스(AWS)의 연례 행사 ‘리인벤트 2026’ 최고경영자(CEO) 기조연설에서 고객 사례로 소개됐다. 영상에는 류중희 리얼월드 대표의 인터뷰와 이 회사 로봇이 물류 작업을 하는 장면이 담겼다. 리얼월드는 실제 산업 현장의 데이터로 로봇용 파운데이션 모델을 학습시키는 회사로, 영상에서는 사람 수준의 손재주를 구현하는 로봇 파운데이션 모델을 만드는 기업으로 소개됐다. 회사에 따르면 다섯 곳…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/300238?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25ec%25b6%2594%25ec%25b2%259c%25ec%259d%2580-%25ed%2581%25ac%25eb%25a6%25ac%25ec%2597%2590%25ec%259d%25b4%25ed%2584%25b0-%25ed%259b%2584%25ea%25b8%25b0%25eb%25a1%259c-%25eb%258b%25a4%25ec%258b%259c-%25ed%2599%2595%25ec%259d%25b8-2027%25eb%2585%2584-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25eb%25a7%2588",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "AI 추천은 크리에이터 후기로 다시 확인, 2027년 디지털 마케팅 4대 키워드",
-      "url": "https://platum.kr/archives/300238?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25ec%25b6%2594%25ec%25b2%259c%25ec%259d%2580-%25ed%2581%25ac%25eb%25a6%25ac%25ec%2597%2590%25ec%259d%25b4%25ed%2584%25b0-%25ed%259b%2584%25ea%25b8%25b0%25eb%25a1%259c-%25eb%258b%25a4%25ec%258b%259c-%25ed%2599%2595%25ec%259d%25b8-2027%25eb%2585%2584-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25eb%25a7%2588",
-      "publishedAt": "2026-12-04T00:13:40.000Z",
-      "excerpt": "AI가 마케팅 실무와 소비자의 상품 탐색에 깊이 들어올수록 사람의 경험이 콘텐츠와 구매 판단을 가르는 요소가 될 것이라는 전망이 나왔다. 디지털 광고 기업 인크로스가 4일 발표한 ‘디지털 마케팅 트렌드 2027’ 보고서에 따르면, 내년 디지털 마케팅 시장의 키워드는 AI 오퍼레이터, 콘텐츠 오리지널리티, 크리에이터 체크슈머, 온·오프라인 크로스오버 네 가지다. 보고서는 인크로스데이터랩이 국내외 조사기관의 설문과 통계, 플랫폼 …"
     },
     {
       "id": "tldr:https://tldr.tech/tech/2026-12-04",
@@ -3388,54 +3569,6 @@
       "excerpt": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
     },
     {
-      "id": "platum:https://platum.kr/archives/300231?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%2594%25a5%25ed%2595%2591%25ec%2586%258c%25ec%258a%25a4-sk%25ec%2597%2590%25ec%25bd%2594%25ed%2594%258c%25eb%259e%259c%25ed%258a%25b8-%25ec%258b%259c%25ea%25b3%25b5-%25ed%2598%2584%25ec%259e%25a5%25c2%25b7sk%25ec%259d%25b4%25eb%2585%25b8%25eb%25b2%25a0%25ec%259d%25b4%25ec%2585%2598-%25ec%2597%25b0%25ea%25b5%25ac",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "딥핑소스, SK에코플랜트 시공 현장·SK이노베이션 연구소서 안전 관리 AI 실증",
-      "url": "https://platum.kr/archives/300231?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%2594%25a5%25ed%2595%2591%25ec%2586%258c%25ec%258a%25a4-sk%25ec%2597%2590%25ec%25bd%2594%25ed%2594%258c%25eb%259e%259c%25ed%258a%25b8-%25ec%258b%259c%25ea%25b3%25b5-%25ed%2598%2584%25ec%259e%25a5%25c2%25b7sk%25ec%259d%25b4%25eb%2585%25b8%25eb%25b2%25a0%25ec%259d%25b4%25ec%2585%2598-%25ec%2597%25b0%25ea%25b5%25ac",
-      "publishedAt": "2026-12-03T23:49:06.000Z",
-      "excerpt": "공간 분석 AI 스타트업 딥핑소스가 SK에코플랜트의 시공 현장과 SK이노베이션의 연구소에서 산업 안전 관리용 AI 솔루션을 실증한다. 딥핑소스는 두 회사와 실증(PoC) 사업 추진 협약을 맺었다고 4일 밝혔다. 편의점 등 매장 분석에 쓰던 기술을 산업 현장에 적용하는 첫 사례다. 실증 내용은 회사별로 다르다. SK에코플랜트 시공 현장에서는 CCTV 영상을 AI가 실시간으로 살펴 안전 관련 상황을 감지하는 기능을, SK이노베이션…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/300228?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25eb%258b%259d%25ec%25bb%25a4%25ed%2594%25bc-1452%25ed%259a%258c-%25ec%258a%25ac%25eb%25a6%25bd%25ec%259b%25a8%25ec%259d%25b4%25eb%25b8%258c-%25ec%2583%259d%25ec%25b2%25b4%25ec%258b%25a0%25ed%2598%25b8%25ec%2599%2580-%25ec%2586%258c",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[스타트업 모닝커피 1452회] 슬립웨이브, 생체신호와 소리·빛·공간 기기를 연결하는 수면환경 플랫폼",
-      "url": "https://platum.kr/archives/300228?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25eb%258b%259d%25ec%25bb%25a4%25ed%2594%25bc-1452%25ed%259a%258c-%25ec%258a%25ac%25eb%25a6%25bd%25ec%259b%25a8%25ec%259d%25b4%25eb%25b8%258c-%25ec%2583%259d%25ec%25b2%25b4%25ec%258b%25a0%25ed%2598%25b8%25ec%2599%2580-%25ec%2586%258c",
-      "publishedAt": "2026-12-03T23:46:47.000Z",
-      "excerpt": "슬립웨이브, 생체신호와 소리·빛·공간 기기를 연결하는 수면환경 플랫폼 오늘 소개할 기업은 슬립웨이브입니다. 회사는 사용자의 생체신호와 수면환경을 연결하는 플랫폼을 개발하고 있습니다. 측정한 상태에 맞춰 소리와 조명, 공간 기기의 작동을 조절하는 것이 회사가 제시한 방향입니다. 입력 정보에는 심박과 심박변이도, 호흡, 움직임이 포함됩니다. 회사는 웨어러블과 이어버드, 침대센서 등에서 얻은 신호를 분석하는 구조를 설명합니다. 센서…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/300227?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25ac%25b4%25eb%25b9%2588-%25eb%25a1%259c%25eb%25b3%25b4%25ed%258b%25b0%25ec%25a6%2588-%25ed%259c%25b4%25eb%25a8%25b8%25eb%2585%25b8%25ec%259d%25b4%25eb%2593%259c-%25ed%2595%2599%25ec%258a%25b5-%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0-%25eb%259d%25bc%25ec%259d%25b4%25eb%25b8%258c%25eb%259f%25ac%25eb%25a6%25ac",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "무빈, 로보티즈 휴머노이드 학습 데이터 라이브러리에 전신 모션 데이터 공급",
-      "url": "https://platum.kr/archives/300227?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25ac%25b4%25eb%25b9%2588-%25eb%25a1%259c%25eb%25b3%25b4%25ed%258b%25b0%25ec%25a6%2588-%25ed%259c%25b4%25eb%25a8%25b8%25eb%2585%25b8%25ec%259d%25b4%25eb%2593%259c-%25ed%2595%2599%25ec%258a%25b5-%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0-%25eb%259d%25bc%25ec%259d%25b4%25eb%25b8%258c%25eb%259f%25ac%25eb%25a6%25ac",
-      "publishedAt": "2026-12-03T23:43:32.000Z",
-      "excerpt": "모션 데이터 스타트업 무빈이 로봇 기업 로보티즈가 구축 중인 휴머노이드 학습 데이터 라이브러리에 사람의 전신 동작 데이터를 공급하기로 했다. 무빈은 로보티즈와 휴머노이드 학습용 데이터셋 구축을 위한 업무협약을 맺었다고 4일 밝혔다. 로보티즈는 ‘AI 워커’, ‘AI 사피엔스’ 등 자사 휴머노이드에 사람의 시연을 보고 따라 배우는 모방학습 기술을 적용해 왔으며, 휴머노이드 학습에 필요한 데이터를 한곳에서 구할 수 있는 ... 더…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/300222?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25bd%2594%25ec%258a%25a4%25ed%258f%25ac-%25eb%25b0%25a9%25ec%2582%25b0%25ed%2598%2591%25ec%259d%2598%25ed%259a%258c-%25ed%2595%259c%25ea%25b5%25ad%25ed%2598%2595-ai-%25eb%2593%259c%25eb%25a1%25a0-%25eb%25b0%25a9%25ec%2596%25b4%25ec%25b2%25b4%25ea%25b3%2584-3%25eb%258c%2580-%25ea%25b3%25bc%25ec%25a0%259c",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "코스포 방산협의회, 한국형 AI 드론 방어체계 3대 과제 제시",
-      "url": "https://platum.kr/archives/300222?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25bd%2594%25ec%258a%25a4%25ed%258f%25ac-%25eb%25b0%25a9%25ec%2582%25b0%25ed%2598%2591%25ec%259d%2598%25ed%259a%258c-%25ed%2595%259c%25ea%25b5%25ad%25ed%2598%2595-ai-%25eb%2593%259c%25eb%25a1%25a0-%25eb%25b0%25a9%25ec%2596%25b4%25ec%25b2%25b4%25ea%25b3%2584-3%25eb%258c%2580-%25ea%25b3%25bc%25ec%25a0%259c",
-      "publishedAt": "2026-12-03T23:32:06.000Z",
-      "excerpt": "코리아스타트업포럼 방위산업협의회가 AI를 활용한 한국형 드론 방어체계의 구축 방향과 연구개발 과제를 내놨다. 협의회는 한국대드론산업협회(KADIA)와 함께 1일부터 3일까지 충북 청주 오스코에서 열린 ‘2026 대한민국 대드론박람회’의 연구개발(R&D) 세션을 공동 주관하고 이 같은 내용을 발표했다. 대드론(C-UAS)은 위협이 되는 드론을 탐지하고 무력화하는 기술을 가리킨다. 세션의 기조 발표는 미국 팔란티어의 ‘메이븐’, …"
-    },
-    {
       "id": "sonkyung:https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261204.mp3",
       "sourceId": "sonkyung",
       "sourceName": "손에 잡히는 경제 (MBC)",
@@ -3451,42 +3584,6 @@
       "imageUrl": "https://img.imbc.com/adams/Program/20263/134194093443196502.jpg"
     },
     {
-      "id": "platum:https://platum.kr/archives/300220?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%259d%25bc%25ec%259d%25b4%25eb%2593%259c%25ed%2594%258c%25eb%259f%25ad%25ec%258a%25a4-380%25ec%2596%25b5%25ec%259b%2590-%25ea%25b7%259c%25eb%25aa%25a8-%25ec%25b0%25a8%25ec%2584%25b8%25eb%258c%2580-%25ec%259e%2590%25ec%259c%25a8%25ec%25a3%25bc%25ed%2596%2589-ai-%25ea%25b5%25ad%25ec%25b1%2585%25ea%25b3%25bc",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "라이드플럭스, 380억원 규모 차세대 자율주행 AI 국책과제 주관기관 선정",
-      "url": "https://platum.kr/archives/300220?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%259d%25bc%25ec%259d%25b4%25eb%2593%259c%25ed%2594%258c%25eb%259f%25ad%25ec%258a%25a4-380%25ec%2596%25b5%25ec%259b%2590-%25ea%25b7%259c%25eb%25aa%25a8-%25ec%25b0%25a8%25ec%2584%25b8%25eb%258c%2580-%25ec%259e%2590%25ec%259c%25a8%25ec%25a3%25bc%25ed%2596%2589-ai-%25ea%25b5%25ad%25ec%25b1%2585%25ea%25b3%25bc",
-      "publishedAt": "2026-12-03T23:28:58.000Z",
-      "excerpt": "자율주행 스타트업 라이드플럭스가 총사업비 약 380억원 규모의 차세대 자율주행 기술 개발 국책과제를 이끈다. 라이드플럭스는 과학기술정보통신부와 전남광주통합특별시, 정보통신산업진흥원(NIPA), 인공지능산업융합사업단(AICA)이 추진하는 ‘AX실증밸리조성’ 사업에서 ‘딥러닝 기반 차세대 자율주행 아키텍처 개발’ 과제의 주관연구개발기관으로 선정됐다. 이 과제는 올해 AX실증밸리조성 사업의 신규 과제 26개 가운데 정부 연구비 규모…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/300218?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%2586%2580-%25ec%2597%25ac%25ed%2596%2589-%25ec%259d%25bc%25ec%25a0%2595-%25ec%25a7%259c%25ea%25b3%25a0-%25ec%2598%2588%25ec%2595%25bd-%25ed%2599%2594%25eb%25a9%25b4%25ea%25b9%258c%25ec%25a7%2580-%25ec%259e%2587%25eb%258a%2594-ai-%25ec%2584%259c%25eb%25b9%2584%25ec%258a%25a4-ai%25eb%2585%25b8",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "놀, 여행 일정 짜고 예약 화면까지 잇는 AI 서비스 ‘AI노리’ 출시",
-      "url": "https://platum.kr/archives/300218?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%2586%2580-%25ec%2597%25ac%25ed%2596%2589-%25ec%259d%25bc%25ec%25a0%2595-%25ec%25a7%259c%25ea%25b3%25a0-%25ec%2598%2588%25ec%2595%25bd-%25ed%2599%2594%25eb%25a9%25b4%25ea%25b9%258c%25ec%25a7%2580-%25ec%259e%2587%25eb%258a%2594-ai-%25ec%2584%259c%25eb%25b9%2584%25ec%258a%25a4-ai%25eb%2585%25b8",
-      "publishedAt": "2026-12-03T23:27:08.000Z",
-      "excerpt": "놀유니버스가 여행·여가 플랫폼 놀(NOL)에 AI 여행 도우미 서비스 ‘AI노리’를 정식 출시했다고 4일 밝혔다. 이용자가 대화로 여행 일정을 짜면 그 일정에 맞는 항공·숙소·투어 상품을 추천받고 놀의 예약·결제 화면으로 바로 넘어가는 서비스다. AI노리는 대화를 통해 여행지를 추천하고 관광 명소와 맛집, 교통 정보를 찾아 준다. 이용자가 동행인과 여행 스타일을 알려 주면 그에 맞춘 일정을 만들고, 만든 일정은 고치거나 ...…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/300213?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=11%25ec%259b%2594-%25ec%25a3%25bc%25ec%259a%2594-%25ec%2587%25bc%25ed%2595%2591-%25eb%25b8%258c%25eb%259e%259c%25eb%2593%259c-%25ec%25b9%25b4%25eb%2593%259c-%25ea%25b2%25b0%25ec%25a0%259c-%25ec%25b6%2594%25ec%25a0%2595%25ec%2595%25a1-%25ec%2597%25ad%25eb%258c%2580-%25ec%25b5%259c%25eb%258c%2580-%25ec%259c%25a0",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "11월 주요 쇼핑 브랜드 카드 결제 추정액 역대 최대, 유니클로는 1년 새 90% 늘어",
-      "url": "https://platum.kr/archives/300213?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=11%25ec%259b%2594-%25ec%25a3%25bc%25ec%259a%2594-%25ec%2587%25bc%25ed%2595%2591-%25eb%25b8%258c%25eb%259e%259c%25eb%2593%259c-%25ec%25b9%25b4%25eb%2593%259c-%25ea%25b2%25b0%25ec%25a0%259c-%25ec%25b6%2594%25ec%25a0%2595%25ec%2595%25a1-%25ec%2597%25ad%25eb%258c%2580-%25ec%25b5%259c%25eb%258c%2580-%25ec%259c%25a0",
-      "publishedAt": "2026-12-03T23:24:43.000Z",
-      "excerpt": "블랙프라이데이 할인 행사가 몰린 지난 11월 국내 주요 인터넷 쇼핑 브랜드의 카드 결제 추정액이 19조9700억원으로 역대 최대를 기록했다. 앱·결제 데이터 분석 업체 와이즈앱·리테일에 따르면 이는 1년 전 같은 달의 18조8400억원보다 6.0% 많은 규모다. 결제 추정액이 가장 큰 곳은 쿠팡으로 6조3300억원이었다. 1년 전보다 7.4% 늘어난 금액이며 쿠팡의 월간 기록으로도 가장 많다. 네이버·네이버페이가 5조6000억…"
-    },
-    {
       "id": "byline:https://byline.network/2026/12/3-497/",
       "sourceId": "byline",
       "sourceName": "바이라인네트워크",
@@ -3497,18 +3594,6 @@
       "url": "https://byline.network/2026/12/3-497/",
       "publishedAt": "2026-12-03T23:12:14.000Z",
       "excerpt": "“고객 서비스 업계는 오랫동안 고객을 상담원에게 연결하고, 가능한 한 빨리 통화를 끝내거나 다른 곳으로 돌리는 데 집중했다. 이는 좋은 고객 서비스를 제공하는 방법도, 기업에 도움이 되는 방법도 아니다. 고객서비스는 이제 AI를 활용해 더 나은 고객 경험을 훨씬 더 낮은 비용으로 제공할 수 있게 됐다.” -파스칼 드마이오 AWS 아마존 커넥트 커스터머 부사장 겸 총괄"
-    },
-    {
-      "id": "byline:https://byline.network/2026/12/3-496/",
-      "sourceId": "byline",
-      "sourceName": "바이라인네트워크",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "AI에 맞춰 클라우드의 모든 것을 재설계하는 AWS",
-      "url": "https://byline.network/2026/12/3-496/",
-      "publishedAt": "2026-12-03T23:11:31.000Z",
-      "excerpt": "AWS는 AI 에이전트 시대에 맞춰 클라우드 인프라 전반을 재설계하고 있다. 데이터센터 건설에 소프트웨어 엔지니어링 방법론을 적용해 인프라 공급 속도를 높였다. 자체 AI 반도체와 AI 모델의 공동 설계로 연산 성능과 비용 효율을 개선했다. 데이터센터 네트워크와 스토리지의 기본 아키텍처도 바꿨다. AI 에이전트의 행동을 통제하고 소프트웨어 공급망을 보호하는 보안 기술도 강화했다."
     },
     {
       "id": "outstanding:https://outstanding.kr/slotbound20261204/",
@@ -3522,18 +3607,6 @@
       "url": "https://outstanding.kr/slotbound20261204/",
       "publishedAt": "2026-12-03T23:00:28.000Z",
       "excerpt": "99년생이 만든 AI게임, 세계에서 통하다 “원래 코딩을 잘하는 개발자였다는 소문이 돌더라고요” “사실 컴퓨터공학과를 한 학기 만에 중퇴했어요. 지금도 코딩을 아예 할 줄 몰라요” “게임에 들어간 코드는 […]"
-    },
-    {
-      "id": "entrepreneur:https://www.entrepreneur.com/leadership/how-to-build-a-leadership-brand-people-trust-the-5/504471",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Your Leadership Brand Is Built on These 5 Everyday Behaviors",
-      "url": "https://www.entrepreneur.com/leadership/how-to-build-a-leadership-brand-people-trust-the-5/504471",
-      "publishedAt": "2026-12-03T23:00:00.000Z",
-      "excerpt": "Your reputation as a leader comes from small actions you repeat, not big moments. Here's how to shape it on purpose and earn lasting trust."
     },
     {
       "id": "nrn:https://www.nrn.com/fast-casual/sweetgreen-launches-parks-and-recreation-collab-for-nbc-s-centennial",
@@ -3716,30 +3789,6 @@
       "excerpt": "Doherty Enterprises and The Rose Group have acquired 31 units of the fast-casual brand in New Jersey, Pennsylvania, and Delaware. The restaurants were previously operated by a franchisee who filed bankruptcy."
     },
     {
-      "id": "axios:https://www.axios.com/2026/12/03/jensen-huang-hearing",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
-      "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
-      "publishedAt": "2026-12-03T17:40:15.000Z",
-      "excerpt": "Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what he disclosed to Nvidia's company's board, …"
-    },
-    {
-      "id": "axios:https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "The Nvidia scandal is Elizabeth Warren's moment",
-      "url": "https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking",
-      "publishedAt": "2026-12-03T17:36:59.000Z",
-      "excerpt": "The Nvidia scandal is bringing much of Elizabeth Warren's life's work to a head at an opportune moment as she gears up to take the reins of the Senate Banking Committee next year. Why it matters: Nvidia CEO Jensen Huang's affair with a susp…"
-    },
-    {
       "id": "nrn:https://www.nrn.com/restaurant-franchising/american-franchise-act-passes-the-house-will-move-on-to-a-senate-vote",
       "sourceId": "nrn",
       "sourceName": "Nation's Restaurant News",
@@ -3885,7 +3934,7 @@
       "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
       "url": "https://github.com/giovantenne/nixorium",
       "publishedAt": "2026-12-03T14:15:12.000Z",
-      "excerpt": "Article URL: https://github.com/giovantenne/nixorium Comments URL: https://news.ycombinator.com/item?id=50746009 Points: 145 # Comments: 52"
+      "excerpt": "Article URL: https://github.com/giovantenne/nixorium Comments URL: https://news.ycombinator.com/item?id=50746009 Points: 146 # Comments: 52"
     },
     {
       "id": "economist:https://www.economist.com/the-world-this-week/2026/12/03/politics",
@@ -4277,18 +4326,6 @@
       "excerpt": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm."
     },
     {
-      "id": "franchisetimes:https://www.franchisetimes.com/victor-fernandez-black-box-intelligence/image_1b5f805d-2658-4d47-888d-07f69e6810d5.html",
-      "sourceId": "franchisetimes",
-      "sourceName": "Franchise Times",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Victor Fernandez, Black Box Intelligence",
-      "url": "https://www.franchisetimes.com/victor-fernandez-black-box-intelligence/image_1b5f805d-2658-4d47-888d-07f69e6810d5.html",
-      "publishedAt": "2026-12-03T01:03:00.000Z",
-      "excerpt": "Many of the top-performing restaurants of 2026 are setting themselves apart with strong catering and breakfast programs, said Victor Fernandez, chief insights officer and senior restaurant industry analyst at Black Box Intelligence, while a…"
-    },
-    {
       "id": "outstanding:https://outstanding.kr/kindergarten20261203/",
       "sourceId": "outstanding",
       "sourceName": "아웃스탠딩",
@@ -4363,7 +4400,7 @@
       "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
       "url": "https://guitarist.tools",
       "publishedAt": "2026-12-02T20:40:38.000Z",
-      "excerpt": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 182 # Comments: 56"
+      "excerpt": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 183 # Comments: 57"
     },
     {
       "id": "sidehustle:https://shows.acast.com/side-hustle-school/episodes/ep-3623-qa-do-i-stick-to-my-plan-or-accept-other-offers",
@@ -4435,7 +4472,7 @@
       "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
       "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
       "publishedAt": "2026-12-02T15:51:19.000Z",
-      "excerpt": "Article URL: https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/ Comments URL: https://news.ycombinator.com/item?id=50730725 Points: 106 # Comments: 19"
+      "excerpt": "Article URL: https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/ Comments URL: https://news.ycombinator.com/item?id=50730725 Points: 107 # Comments: 19"
     },
     {
       "id": "hn-show:https://pryzmera.com/",
@@ -4659,18 +4696,6 @@
       "url": "https://outstanding.kr/11ipo20261202/",
       "publishedAt": "2026-12-01T23:26:15.000Z",
       "excerpt": "11월 IPO: 상장 후 폭락이 흔해졌다 구다이글로벌이 10조원대 몸값에 도전합니다. 화장품 브랜드 조선미녀로 이름을 알린 뒤 티르티르와 크레이버 등 화장품 기업을 잇달아 인수했는데요. 2025년 매출 1조원을 넘어선 […]"
-    },
-    {
-      "id": "tc-startups:https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-      "sourceId": "tc-startups",
-      "sourceName": "TechCrunch Startups",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "AI data startup Eon raises $250M at $7B valuation",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-      "publishedAt": "2026-12-01T19:38:52.000Z",
-      "excerpt": "Eon has reached a $7 billion valuation a year after it hit $4 billion."
     },
     {
       "id": "pragmatic:https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
@@ -4930,7 +4955,7 @@
       "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
       "url": "https://playground.archlang.uk/",
       "publishedAt": "2026-11-30T21:08:14.000Z",
-      "excerpt": "Article URL: https://playground.archlang.uk/ Comments URL: https://news.ycombinator.com/item?id=50706368 Points: 261 # Comments: 68"
+      "excerpt": "Article URL: https://playground.archlang.uk/ Comments URL: https://news.ycombinator.com/item?id=50706368 Points: 262 # Comments: 68"
     },
     {
       "id": "modernretail:https://www.modernretail.co/operations/retailers-are-counting-on-bopis-to-save-their-holiday-margins/?utm_campaign=modernretaildis&#038;utm_medium=rss&#038;utm_source=general-rss",
@@ -5189,18 +5214,6 @@
       "audioUrl": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261130.mp3",
       "durationSec": 1410,
       "imageUrl": "https://img.imbc.com/adams/Program/20263/134194093443196502.jpg"
-    },
-    {
-      "id": "hn-show:https://varun.ca/gully-cricket/",
-      "sourceId": "hn-show",
-      "sourceName": "Show HN (100점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Show HN: Gully Cricket",
-      "url": "https://varun.ca/gully-cricket/",
-      "publishedAt": "2026-11-29T22:49:09.000Z",
-      "excerpt": "Article URL: https://varun.ca/gully-cricket/ Comments URL: https://news.ycombinator.com/item?id=50693207 Points: 130 # Comments: 41"
     },
     {
       "id": "starterstory:https://episode.flightcast.com/mxvu6jfy4sca37bbrogy2yxa.mp3",
@@ -6453,7 +6466,7 @@
       {
         "id": "tc-startups",
         "count": 10,
-        "parsed": 20
+        "parsed": 19
       },
       {
         "id": "restofworld",
@@ -6558,7 +6571,7 @@
       {
         "id": "semafor",
         "count": 10,
-        "parsed": 228
+        "parsed": 230
       },
       {
         "id": "geeknews",
@@ -6568,7 +6581,7 @@
       {
         "id": "hn",
         "count": 10,
-        "parsed": 17
+        "parsed": 14
       },
       {
         "id": "tldr",
@@ -6577,7 +6590,7 @@
       },
       {
         "id": "stratechery",
-        "count": 5,
+        "count": 6,
         "parsed": 10
       },
       {
@@ -6587,6 +6600,11 @@
       },
       {
         "id": "mk",
+        "count": 10,
+        "parsed": 50
+      },
+      {
+        "id": "sedaily",
         "count": 10,
         "parsed": 50
       },
@@ -6691,13 +6709,6 @@
         "parsed": 774
       }
     ],
-    "failed": [
-      {
-        "id": "sedaily",
-        "name": "서울경제 경제",
-        "url": "https://www.sedaily.com/rss/economy",
-        "error": "HTTP 403"
-      }
-    ]
+    "failed": []
   }
 }
