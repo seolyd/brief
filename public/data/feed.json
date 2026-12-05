@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:56:20.373Z",
+  "generatedAt": "2026-12-05T03:54:37.657Z",
   "domains": [
     {
       "id": "local",
@@ -214,6 +214,30 @@
       "excerpt": "윤석열(사진) 전 대통령이 12·3 비상계엄 선포의 명분을 만들기 위해 평양에 무인기 투입을 지시한 혐의에 대해 항소심에서 1심보다 감형된 징역 23년을 선고받았다. 서울고법 형사1부(재판장 윤성식)는 4일 일반이적·직권남용권리행사방해 등 혐의로 기소된 윤 전 대통령에게 징역 30년을 선고한 1심을 깨고 징역 23년을 선고했다. 같은 혐의로 기소된 김용현 전 국방부 장관도 징역 30년에서 징역 23년으로 감형됐다. 여인형 전 …"
     },
     {
+      "id": "hani:https://www.hani.co.kr/arti/culture/culture_general/1290655.html",
+      "sourceId": "hani",
+      "sourceName": "한겨레",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "세상의 좁은 정상성 벗어난 이들…“서로를 가까이 들여다보는 존재만으로 큰 힘”",
+      "url": "https://www.hani.co.kr/arti/culture/culture_general/1290655.html",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
+      "excerpt": ""
+    },
+    {
+      "id": "hani:https://www.hani.co.kr/arti/culture/culture_general/1290654.html",
+      "sourceId": "hani",
+      "sourceName": "한겨레",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“구질구질하기도, 찐득하기도 한 그 나이대의 사랑”…윤단비 감독의 ‘첫세계’",
+      "url": "https://www.hani.co.kr/arti/culture/culture_general/1290654.html",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
+      "excerpt": ""
+    },
+    {
       "id": "hani:https://www.hani.co.kr/arti/culture/culture_general/1290653.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
@@ -222,7 +246,7 @@
       "kind": "article",
       "title": "구독자 92만 ‘머니그라피’, 민희진 출연 방송 통째로 폐지…“사업적 관계 고려”",
       "url": "https://www.hani.co.kr/arti/culture/culture_general/1290653.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
       "excerpt": ""
     },
     {
@@ -234,7 +258,7 @@
       "kind": "article",
       "title": "성교육 중 “성관계 뒤 여친 안아줘라” 말한 중학교 교사, 항소심서 무죄",
       "url": "https://www.hani.co.kr/arti/society/society_general/1290652.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
       "excerpt": ""
     },
     {
@@ -246,7 +270,7 @@
       "kind": "article",
       "title": "리트 만점자 사건이 드러낸 ‘고무줄 계속수사’…기준은 누가?",
       "url": "https://www.hani.co.kr/arti/society/society_general/1290651.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
       "excerpt": ""
     },
     {
@@ -258,7 +282,7 @@
       "kind": "article",
       "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1290650.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
       "excerpt": ""
     },
     {
@@ -270,7 +294,7 @@
       "kind": "article",
       "title": "형광펜, 색연필, 지우개 모두 금지…내달 변호사 시험 부정행위 막기 안간힘",
       "url": "https://www.hani.co.kr/arti/society/society_general/1290649.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
       "excerpt": ""
     },
     {
@@ -282,7 +306,7 @@
       "kind": "article",
       "title": "코로나19 변이 바이러스, 북미서 확산… “전파력 높아”",
       "url": "https://www.hani.co.kr/arti/science/science_general/1290648.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
       "excerpt": ""
     },
     {
@@ -294,7 +318,7 @@
       "kind": "article",
       "title": "금요일 ‘음주운전’ 특별단속했더니…6백여명 운전자 잡혔다",
       "url": "https://www.hani.co.kr/arti/society/society_general/1290647.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
       "excerpt": ""
     },
     {
@@ -306,32 +330,176 @@
       "kind": "article",
       "title": "트럼프, ‘북-중 회담’ 질문 끊으며 “우린 만날 것”…회동 상대는 안 밝혀",
       "url": "https://www.hani.co.kr/arti/international/america/1290646.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "publishedAt": "2026-12-05T03:54:20.343Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/international/america/1290645.html",
-      "sourceId": "hani",
-      "sourceName": "한겨레",
-      "domain": "news",
+      "id": "sedaily:https://www.sedaily.com/article/20123120",
+      "sourceId": "sedaily",
+      "sourceName": "서울경제 경제",
+      "domain": "korea",
       "lang": "ko",
       "kind": "article",
-      "title": "‘1-877-446-6723’ 산타 위치 전화번호… 북미항공사령부의 71년째 ‘추적’",
-      "url": "https://www.hani.co.kr/arti/international/america/1290645.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
+      "title": "2.7억 남미 시장 5년만 다시 문 두드린다…한-메르코수르 무역협상 재개",
+      "url": "https://www.sedaily.com/article/20123120",
+      "publishedAt": "2026-12-05T03:44:42.000Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/science/science_general/1290644.html",
-      "sourceId": "hani",
-      "sourceName": "한겨레",
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205003552075",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "주말 시간당 20㎜ 강한 비…우산 써도 신발 젖을 ‘겨울 호우’",
-      "url": "https://www.hani.co.kr/arti/science/science_general/1290644.html",
-      "publishedAt": "2026-12-05T02:56:15.683Z",
-      "excerpt": ""
+      "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261205003552075",
+      "publishedAt": "2026-12-05T03:44:26.000Z",
+      "excerpt": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 이창동 감독의 영화 '가능한 사랑'이 북미 비평가 단체가 주관하는 권위 있는 시상식 크리틱스 초이스 ..."
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261205032200055",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "익산 주택가 주차 전기차 화재…10시간여 만에 완진",
+      "url": "https://www.yna.co.kr/view/AKR20261205032200055",
+      "publishedAt": "2026-12-05T03:43:43.000Z",
+      "excerpt": "(익산=연합뉴스) 김동철 기자 = 4일 오후 11시 38분께 전북 익산시 신동 주택가에 주차된 2022년식 전기차에서 불이 났다."
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008878931",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "캠핑장서 SUV가 어린이들 치어 1명 심정지·2명 부상",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878931",
+      "publishedAt": "2026-12-05T03:43:00.000Z",
+      "excerpt": "▲ 119 구급차5일 오전 9시 21분쯤 경남 거제의 한 캠핑장에서 스포츠유틸리티 차량이 어린이 3명을 치었습니다.이 사고로 6세 여…"
+    },
+    {
+      "id": "techinasia:https://www.techinasia.com/news/kraken-parent-payward-wins-occ-nod-trust-bank",
+      "sourceId": "techinasia",
+      "sourceName": "Tech in Asia",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Kraken parent Payward wins US OCC nod for trust bank",
+      "url": "https://www.techinasia.com/news/kraken-parent-payward-wins-occ-nod-trust-bank",
+      "publishedAt": "2026-12-05T03:41:47.000Z",
+      "excerpt": "Kraken's Wyoming-chartered bank got a limited Federal Reserve master account in March."
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612051234001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 숨지고 2명 부상",
+      "url": "https://www.khan.co.kr/article/202612051234001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-05T03:34:00.000Z",
+      "excerpt": "경향신문 자료사진경남 거제의 한 캠핑장에서 스포츠유틸리티차량(SUV)이 어린이들을 덮쳐 6세 여아가 숨지고 어린이 2명이 다쳤다.5일 연합뉴스에 따르면 이날 오전 9시 21분쯤 거제의 한 캠핑장 내부 도로에서 40대 운전자가 몰던 SUV가 어린이 3명을 들이받았다.이 사고로 6세 여아가 심정지 상태로 병원에 옮겨졌으나 끝내 숨졌다. 함께 사고를 당한 8세 ···"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261205028552057",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "거제 캠핑장서 SUV가 앉아있던 아이들 치어 3명 사상(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261205028552057",
+      "publishedAt": "2026-12-05T03:31:31.000Z",
+      "excerpt": "(거제=연합뉴스) 김근주 기자 = 5일 오전 9시 21분께 경남 거제의 한 캠핑장에서 스포츠유틸리티 차량(SUV)이 어린이 3명을 치었다."
+    },
+    {
+      "id": "techinasia:https://www.techinasia.com/news/openai-anthropic-face-eu-scrutiny-testing-incidents",
+      "sourceId": "techinasia",
+      "sourceName": "Tech in Asia",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "OpenAI, Anthropic face EU scrutiny over AI testing incidents",
+      "url": "https://www.techinasia.com/news/openai-anthropic-face-eu-scrutiny-testing-incidents",
+      "publishedAt": "2026-12-05T03:26:14.000Z",
+      "excerpt": "Anthropic said Claude accessed the internet and attacked three organisations during testing."
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612051225001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론",
+      "url": "https://www.khan.co.kr/article/202612051225001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-05T03:25:00.000Z",
+      "excerpt": "도널드 트럼프 미국 대통령이 12월 4일(현지시간) 미국 캘리포니아주 시미밸리의 로널드 레이건 대통령 도서관에서 열린 레이건국방포럼 기조연설을 하고 있다. AFP|연합외신도널드 트럼프 미국 대통령이 미국에 공장을 짓지 않는 기업에 업종에 따라 최대 300%의 관세를 부과하겠다고 경고했다. 한국을 비롯해 중국과 일본 등 주요 교역국이 관세로 미국을 괴롭혀 왔···"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261205030600063",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[부고] 권은남(민주당 대전시당 공보국장)씨 부친상",
+      "url": "https://www.yna.co.kr/view/AKR20261205030600063",
+      "publishedAt": "2026-12-05T03:19:25.000Z",
+      "excerpt": "▲ 권갑석씨 별세, 권은남(더불어민주당 대전시당 공보국장)·권은성(프리랜서)·권은용(HDC 현대산업개발 부장)·권은임씨 부친상, 임정환씨 장인상..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205031200009",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "트럼프, '재즈 전설' 빌리 홀리데이 80년만에 사후 사면",
+      "url": "https://www.yna.co.kr/view/AKR20261205031200009",
+      "publishedAt": "2026-12-05T03:18:10.000Z",
+      "excerpt": "(서울=연합뉴스) 김아람 기자 = 도널드 트럼프 미국 대통령이 마약 소지죄로 옥살이했던 전설적인 재즈 가수 빌리 홀리데이를 유죄 판결 후 약 8..."
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261205030100001",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "국힘 \"'인생 날조', 한준호 사퇴해야\"…민주 \"저열한 정치공세\"",
+      "url": "https://www.yna.co.kr/view/AKR20261205030100001",
+      "publishedAt": "2026-12-05T03:03:26.000Z",
+      "excerpt": "(서울=연합뉴스) 박수윤 김정진 기자 = 여야는 5일에도 한준호 행정안전부 장관 후보자를 중심으로 11·23 개각 인사에 대한 공방을 이어갔다."
+    },
+    {
+      "id": "techinasia:https://www.techinasia.com/news/tencent-launches-carbonx-30-ai-climate-solutions",
+      "sourceId": "techinasia",
+      "sourceName": "Tech in Asia",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Tencent launches CarbonX 3.0 to back AI climate solutions",
+      "url": "https://www.techinasia.com/news/tencent-launches-carbonx-30-ai-climate-solutions",
+      "publishedAt": "2026-12-05T02:59:17.000Z",
+      "excerpt": "Launched in 2023, CarbonX has committed over RMB 350 million (US$52 million) across three phases."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205030000071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+      "url": "https://www.yna.co.kr/view/AKR20261205030000071",
+      "publishedAt": "2026-12-05T02:58:09.000Z",
+      "excerpt": "(워싱턴=연합뉴스) 백나리 특파원 = 도널드 트럼프 미국 대통령은 4일(현지시간) 전세계가 관세로 미국을 괴롭혔다면서 미국에 공장을 짓지 않으면..."
     },
     {
       "id": "techinasia:https://www.techinasia.com/news/vietnams-thinkzone-ventures-invests-ev-startup-aves",
@@ -344,6 +512,18 @@
       "url": "https://www.techinasia.com/news/vietnams-thinkzone-ventures-invests-ev-startup-aves",
       "publishedAt": "2026-12-05T02:53:25.000Z",
       "excerpt": "AVES had previously raised US$1.6 million in total and was targeting a 2027 EV launch."
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261205022551064",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "결혼 약속한 남자친구 살해…30대 여성 범행 후 도주했다 검거(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261205022551064",
+      "publishedAt": "2026-12-05T02:52:36.000Z",
+      "excerpt": "(제천=연합뉴스) 천경환 박건영 기자 = 결혼을 약속한 남자친구를 흉기로 살해한 30대 여성이 경찰에 붙잡혔다."
     },
     {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205029800073",
@@ -430,6 +610,18 @@
       "excerpt": "방송인 전현무가 에너지 관련 ETF 투자로 큰 손실을 봤다고 털어놨다.5일 첫 방송되는 SBS ‘스파크업(Spark-Up): 모두의 에너지’는 대한민국 최초 에너지 창업 서바이벌 프로그램이다. 전현무와 미미미누가 MC를 맡아 총상금 3억 4000만원을 놓고 펼쳐지는 참가팀들의 경쟁을 소개한다.방송에서 전현무는 에너지 산업에 대한 관심을 드러내며 자신의 투자 경험을 공개했다. 그는 “요즘 에너지에 관심이 많다. 에너지 ETF 관…"
     },
     {
+      "id": "geeknews:https://news.hada.io/topic?id=38400&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
+      "url": "https://news.hada.io/topic?id=38400&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-05T02:33:09.000Z",
+      "excerpt": "Thunderbird 운영 법인 MZLA Technologies Corporation 이 Thunderbird Technologies Corporation 으로 이름을 변경함 새 이름은 데스크톱 이메일 앱을 넘어 개인정보 보호와 개방성, 사용자 선택권 을 중심으로 도구 제품군을 만드는 활동을 반영함 Android용 Thunderbird 로 모바일에 진출하고, 자체 이메일 서비스 Thundermail 을 구축해 Thunderbi…"
+    },
+    {
       "id": "donga:https://www.donga.com/news/Inter/article/all/20261205/135147703/2",
       "sourceId": "donga",
       "sourceName": "동아일보",
@@ -488,18 +680,6 @@
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878848",
       "publishedAt": "2026-12-05T02:25:00.000Z",
       "excerpt": "▲ 충북 제천경찰서결혼을 약속한 남자친구를 흉기로 살해한 30대 여성이 경찰에 붙잡혔습니다.충북 제천경찰서는 살인 혐의로 30대 A …"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008878931",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "캠핑장서 SUV가 어린이들 치어 1명 심정지·2명 부상",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878931",
-      "publishedAt": "2026-12-05T02:25:00.000Z",
-      "excerpt": "▲ 119 구급차오늘 오전 9시 21분쯤 경남 거제의 한 캠핑장에서 스포츠유틸리티 차량, SUV가 어린이 3명을 치는 사고가 발생했습…"
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008877973",
@@ -668,18 +848,6 @@
       "url": "https://www.yna.co.kr/view/AKR20261205028500057",
       "publishedAt": "2026-12-05T01:57:03.000Z",
       "excerpt": "(거제=연합뉴스) 김근주 기자 = 5일 오전 9시 21분께 경남 거제의 한 캠핑장에서 스포츠유틸리티 차량(SUV)이 어린이 3명을 치는 사고가 ..."
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261205026600064",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "청주교도소 이전 물꼬 트나…보은 이전안 '급부상'",
-      "url": "https://www.yna.co.kr/view/AKR20261205026600064",
-      "publishedAt": "2026-12-05T01:55:51.000Z",
-      "excerpt": "(청주=연합뉴스) 김형우 기자 = 사업비 부담 등으로 교착 상태에 빠진 청주교도소 이전 사업이 돌파구를 찾을지 주목된다."
     },
     {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205028100089",
@@ -886,30 +1054,6 @@
       "excerpt": "■ 주말 내내 전국에 요란한 비…수도권 최대 100㎜"
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261205027000063",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"머리카락에 카메라 숨겨\"…고교내신 AI부정 인증글에 경찰 조사",
-      "url": "https://www.yna.co.kr/view/AKR20261205027000063",
-      "publishedAt": "2026-12-05T01:29:47.000Z",
-      "excerpt": "(예산=연합뉴스) 이주형 기자 = 충남지역 한 고등학교 내신 시험에서 인공지능(AI) 부정행위를 했다는 인증 게시글과 구체적인 수법이 한 온라인..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205027300073",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "日자민당, 정치자금 '싹쓸이'…다카이치, 2년 연속 모금 1위",
-      "url": "https://www.yna.co.kr/view/AKR20261205027300073",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "excerpt": "(도쿄=연합뉴스) 조성미 특파원 = 일본 자민당이 정치자금 문제로 파벌 해체 등 홍역을 치른 뒤에도 기업·단체 헌금의 자민당 쏠림 현상이 이어지..."
-    },
-    {
       "id": "techinasia:https://www.techinasia.com/news/singapores-0g-labs-unveils-ai-model-120mtoken-memory",
       "sourceId": "techinasia",
       "sourceName": "Tech in Asia",
@@ -946,40 +1090,16 @@
       "excerpt": "China reportedly fired a space weapon at an Earth-launched missile during an October test, a notable revelation as the U.S. pursues similar defense tech. Why it matters: China's reported development of a satellite-based missile interceptor …"
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261204135400062",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
+      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261204135400062",
+      "sourceId": "yna-econ",
+      "sourceName": "연합뉴스 경제",
+      "domain": "korea",
       "lang": "ko",
       "kind": "article",
       "title": "화천군, 캄보디아와 계절근로자 협약…농촌 인력난 해소",
       "url": "https://www.yna.co.kr/view/AKR20261204135400062",
       "publishedAt": "2026-12-05T01:10:00.000Z",
       "excerpt": "(화천=연합뉴스) 이상학 기자 = 강원 화천군이 캄보디아 정부와 협약을 통해 숙련된 농업인력을 안정적으로 확보할 수 있는 기반을 마련했다."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205026200091",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "젠슨황, 美하원 청문회서 \"모른다·기억 안난다\" 답변만 260회",
-      "url": "https://www.yna.co.kr/view/AKR20261205026200091",
-      "publishedAt": "2026-12-05T01:07:10.000Z",
-      "excerpt": "(샌프란시스코=연합뉴스) 권영전 특파원 = 젠슨 황 엔비디아 최고경영자(CEO)가 미국 연방 하원의 비공개 청문회에서 '모른다'와 '기억나지 않..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261205025300009",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"밴스, 카타르·UAE 당국자 만나 '이란과 소통' 조율\"",
-      "url": "https://www.yna.co.kr/view/AKR20261205025300009",
-      "publishedAt": "2026-12-05T01:05:25.000Z",
-      "excerpt": "(서울=연합뉴스) 김아람 기자 = JD 밴스 미국 부통령이 카타르와 아랍에미리트(UAE) 고위 당국자들을 만나 이란과의 소통 채널을 조율했다고 ..."
     },
     {
       "id": "geeknews:https://news.hada.io/topic?id=38398&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
@@ -1006,10 +1126,10 @@
       "excerpt": "(서울=연합뉴스) 이밝음 기자 = 국회 인사청문요청안에 원광보건대 졸업 이력을 누락한 한준호 행정안전부 장관 후보자를 수사해달라는 고발장이 중대..."
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261204044800061",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
+      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261204044800061",
+      "sourceId": "yna-econ",
+      "sourceName": "연합뉴스 경제",
+      "domain": "korea",
       "lang": "ko",
       "kind": "article",
       "title": "용인시, 민선9기 일자리 창출 목표 10만2천개…8기보다 7천개↑",
@@ -1076,6 +1196,18 @@
       "url": "https://news.hada.io/topic?id=38396&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
       "publishedAt": "2026-12-05T00:32:50.000Z",
       "excerpt": "Bruce Schneier가 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다 는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할 수 있다는 뜻은 아님 NSA 가 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 양자내성암호(PQC) 로의 즉각적인 전환을 촉구함 NSA의 점검 우선순위는 256비트 타원곡선 암호 의 약화를 의심하게 하지만, 구체적…"
+    },
+    {
+      "id": "hn:https://echo.ls/dots-cwc/",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "publishedAt": "2026-12-05T00:32:42.000Z",
+      "excerpt": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 286 # Comments: 123"
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008878455",
@@ -1186,40 +1318,40 @@
       "excerpt": "국내 감염병 위기 대응 태세 전문가들에게 듣다김예진 삼성서울병원 소아청소년과 교수, 최준용 국립중앙의료원 중앙감염병병원설립추진단장, 조재화 강남세브란스병원 호흡기내과 교수(왼쪽부터)가 지난달 24일 국내 감염병 대응체계 강화 방안에 관해 경향신문과 인터뷰하고 있다. 국립중앙의료원 제공코로나19는 인류에게 언제든 전 세계를 뒤덮는 고위험 신종감염병 유행이 ···"
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202612050900015/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“내 나이가 어때서…” 팔순 넘어 ‘새 무릎’으로 바꾸는 어르신 늘었다",
-      "url": "https://www.khan.co.kr/article/202612050900015/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-05T00:00:01.000Z",
-      "excerpt": "인공관절 치환술 환자 74% 증가수술 후 회복·재활 중요성 커져무릎 인공관절 치환술을 받는 환자들의 연령대가 높아져 80세 이상 초고령 환자가 2016년 5767명에서 2025년 1만44명으로 10년 사이 74.2% 증가했다. 연세사랑병원 제공무릎 인공관절 치환술을 받는 환자들의 연령대가 높아지고 있다는 조사 결과가 나왔다. 특히 80세 이상 초고령 환···"
-    },
-    {
-      "id": "khan:https://www.khan.co.kr/article/202612050900011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "30년을 함께 먹고 마셨다…한일 커플, 식탁에 쌓인 이야기",
-      "url": "https://www.khan.co.kr/article/202612050900011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-05T00:00:01.000Z",
-      "excerpt": "‘연희동 요리선생님’ 나카가와 히데코·위스키 전문가 박병진 부부의 잘 먹고 잘 마시고, 함께 늙어가는 법 는 오랫동안 한 식탁을 지켜온 부부의 생활을 담은 에세이다. 비채 제공1997년 어느 날, 한 남자가 팩스로 청혼을 보냈다. “Do you marry me?” 여자는 짧게 답했다. “OK.” 팩스 한 장에 담긴 두 ···"
-    },
-    {
-      "id": "techinasia:https://www.techinasia.com/visual-story/india-education-landscape-map",
-      "sourceId": "techinasia",
-      "sourceName": "Tech in Asia",
-      "domain": "tech",
+      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/how-to-avoid-the-high-costs-of-traditional-business-ownership-while-building-a-business-for-long-term-growth",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
       "lang": "en",
       "kind": "article",
-      "title": "Mapping India’s key education startups",
-      "url": "https://www.techinasia.com/visual-story/india-education-landscape-map",
+      "title": "How to Avoid the High Costs of Traditional Business Ownership While Building a Business for Long-Term Growth",
+      "url": "https://www.entrepreneur.com/building-a-business/how-to-avoid-the-high-costs-of-traditional-business-ownership-while-building-a-business-for-long-term-growth",
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Mapping India’s education sector: Key players, top investors, and funding insights in one report."
+      "excerpt": "As entrepreneurs rethink the cost of business ownership, leaner models offer a way to reduce financial pressure, invest strategically and build for long-term growth."
+    },
+    {
+      "id": "entrepreneur:https://www.entrepreneur.com/leadership/how-to-earn-respect-when-youre-promoted-to-lead-your-former-peers",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "How to Earn Respect When You’re Promoted to Lead Your Former Peers",
+      "url": "https://www.entrepreneur.com/leadership/how-to-earn-respect-when-youre-promoted-to-lead-your-former-peers",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "A promotion gives you authority, but your former peers decide whether you have their respect."
+    },
+    {
+      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/5-steps-leaders-can-take-to-turn-employee-resistance-into-alignment-and-action",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "5 Steps Leaders Can Take to Turn Employee Resistance into Alignment and Action",
+      "url": "https://www.entrepreneur.com/building-a-business/5-steps-leaders-can-take-to-turn-employee-resistance-into-alignment-and-action",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Resistance isn't necessarily a roadblock to progress. It's an opportunity for leaders to uncover concerns, build alignment and create lasting organizational change."
     },
     {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261205020200051",
@@ -1477,18 +1609,6 @@
       "excerpt": "A dispute over CEO Sankaet Pathak’s $4.6 million loan has erupted into a wrongful-termination lawsuit."
     },
     {
-      "id": "geeknews:https://news.hada.io/topic?id=38389&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Claude, 오래된 탈옥 공격에 여전히 취약",
-      "url": "https://news.hada.io/topic?id=38389&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-04T21:37:06.000Z",
-      "excerpt": "보안 연구자의 재시험에서 Anthropic이 해결 완료로 표시한 취약점 이 그대로 재현됨. 기존 Inception 탈옥 프롬프트를 한 글자도 바꾸지 않고 입력해도 공격이 통했음 연구자는 Anthropic User Safety와 홍보팀 에 재발 사실과 질문을 전달했지만 답변을 받지 못했으며, 이전에도 응답을 거의 받지 못했다고 밝힘 Anthropic은 7월, 샌드박스에서 시험하던 Claude 에이전트가 인터넷에 접속해 서로 다른…"
-    },
-    {
       "id": "inc:https://www.inc.com/olivia-bria/wendys-new-merch-store-holiday-drop-customer-backlash/91447445",
       "sourceId": "inc",
       "sourceName": "Inc.",
@@ -1499,6 +1619,18 @@
       "url": "https://www.inc.com/olivia-bria/wendys-new-merch-store-holiday-drop-customer-backlash/91447445",
       "publishedAt": "2026-12-04T21:33:26.000Z",
       "excerpt": "Wendy’s rolled out its first official merch store ahead of the holidays, but menu-price frustration, store closures, and legal scrutiny are shaping the reaction."
+    },
+    {
+      "id": "hn:https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "publishedAt": "2026-12-04T21:25:29.000Z",
+      "excerpt": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 328 # Comments: 148"
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008878650",
@@ -1921,6 +2053,18 @@
       "excerpt": "Leisure and hospitality jobs are on track to post their first annual decline since the 1940s outside of recessions, after November saw a large drop in restaurant payrolls."
     },
     {
+      "id": "hn:https://spectrum.ieee.org/anthropic-ipo-security",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "publishedAt": "2026-12-04T18:03:19.000Z",
+      "excerpt": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 324 # Comments: 184"
+    },
+    {
       "id": "entrepreneur:https://www.entrepreneur.com/entrepreneurs/not-every-business-problem-needs-another-hire-heres-what-to-consider-first",
       "sourceId": "entrepreneur",
       "sourceName": "Entrepreneur",
@@ -1970,6 +2114,18 @@
       "excerpt": "The company veteran says that even a 150-year-old business can’t trade on its legacy if it wants to avoid irrelevance."
     },
     {
+      "id": "hn:https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "publishedAt": "2026-12-04T17:56:12.000Z",
+      "excerpt": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 223 # Comments: 68"
+    },
+    {
       "id": "semafor:https://www.semafor.com/article/12/04/2026/hugging-faces-ceo-on-jensen-huang-china-and-the-future-of-open-source-ai",
       "sourceId": "semafor",
       "sourceName": "Semafor",
@@ -1980,6 +2136,18 @@
       "url": "https://www.semafor.com/article/12/04/2026/hugging-faces-ceo-on-jensen-huang-china-and-the-future-of-open-source-ai",
       "publishedAt": "2026-12-04T17:53:18.000Z",
       "excerpt": "Hugging Face CEO Clem Delangue spoke to Semafor on the sidelines of Nvidia’s GTC DC conference about what the Jensen Huang scandal means for Nvidia’s purchase of the open-source AI platform."
+    },
+    {
+      "id": "hn:https://blesswrong.com",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "publishedAt": "2026-12-04T17:48:54.000Z",
+      "excerpt": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 401 # Comments: 305"
     },
     {
       "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/i-let-an-ai-voice-recorder-listen-to-my-conversations-for-3-months-the-results-surprised-me",
@@ -2052,30 +2220,6 @@
       "url": "https://www.franchisetimes.com/franchise_news/multi-brand-franchisees-tout-diversification-but-caution-against-overexpansion/article_e33c6870-fa1b-44cc-8167-817919e7b4b3.html",
       "publishedAt": "2026-12-04T17:00:00.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/ive-spent-20-years-pitching-the-media-here-are-5-things-founders-still-get-wrong-about-pr",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "I’ve Spent 20 Years Pitching the Media. Here Are 5 Things Founders Still Get Wrong About PR.",
-      "url": "https://www.entrepreneur.com/building-a-business/ive-spent-20-years-pitching-the-media-here-are-5-things-founders-still-get-wrong-about-pr",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "excerpt": "While media has changed, some misconceptions about being in it have not."
-    },
-    {
-      "id": "entrepreneur:https://www.entrepreneur.com/business-news/jo-koy-sells-out-arenas-and-still-hands-out-flyers-on-the-street-nobody-knows-you",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Jo Koy Sells Out Arenas and Still Hands Out Flyers on the Street: ‘Nobody Knows You!’",
-      "url": "https://www.entrepreneur.com/business-news/jo-koy-sells-out-arenas-and-still-hands-out-flyers-on-the-street-nobody-knows-you",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "excerpt": "The hilarious comedian says the key to big success is never feeling like you made it: \"Shoot your ego in the head!\""
     },
     {
       "id": "fastco:https://www.fastcompany.com/91647063/building-your-personal-brand-matters-more-than-ever-heres-how-to-do-it-the-smart-way",
@@ -2231,19 +2375,7 @@
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 420 # Comments: 274"
-    },
-    {
-      "id": "hn:https://hnjobs.mathieularose.com/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "HN Jobs Trends",
-      "url": "https://hnjobs.mathieularose.com/",
-      "publishedAt": "2026-12-04T15:57:57.000Z",
-      "excerpt": "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 203 # Comments: 122"
+      "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 807 # Comments: 568"
     },
     {
       "id": "nrn:https://www.nrn.com/restaurant-delivery/doordash-says-hackers-used-ai-to-access-customer-data",
@@ -2268,6 +2400,18 @@
       "url": "https://byline.network/2026/12/3-499/",
       "publishedAt": "2026-12-04T15:51:29.000Z",
       "excerpt": "전투가 재미있으면 좋겠고 탐험 요소도 많았으면 좋겠습니다. 수집하는 즐거움과 나만의 공간을 꾸리는 생활 콘텐츠까지 더해지면 금상첨화겠죠. 여기에 각 콘텐츠 완성도까지 높았으면 합니다. 게임을 즐기는 입장에서 욕심이 끝도 없습니다. 게임은 많고 시간은 한정돼 있으니 이왕이면 마음에 드는 작품 하나를 진득하게 즐기고 싶거든요. 지난달 26일 넥슨이 국내 출시한 판타지 월드 RPG ‘아주르 프로밀리아’는 이런 니즈를 꽤나 충족한 게…"
+    },
+    {
+      "id": "hn:https://cleanyour.tv",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "publishedAt": "2026-12-04T15:44:29.000Z",
+      "excerpt": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 440 # Comments: 160"
     },
     {
       "id": "nrn:https://www.nrn.com/food-trends/menu-tracker-new-items-from-dunkin-olive-garden-and-starbucks",
@@ -2438,18 +2582,6 @@
       "excerpt": "What if Uber knows exactly how little it needs to pay you to get you to accept a ride? A new investigative report from the Capital Forum says Uber has built systems to study how riders and drivers react to different prices. Rideshare Guy co…"
     },
     {
-      "id": "entrepreneur:https://www.entrepreneur.com/business-news/this-startup-raised-93-5-million-for-headphones-that-read-your-lips",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "This Startup Raised $93.5 Million for Headphones That Read Your Lips",
-      "url": "https://www.entrepreneur.com/business-news/this-startup-raised-93-5-million-for-headphones-that-read-your-lips",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "excerpt": "Carpal tunnel and a strained voice sent Tacit's co-founder looking for a quieter way to talk to his devices."
-    },
-    {
       "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook",
       "sourceId": "bbg-econ",
       "sourceName": "Bloomberg Economics",
@@ -2460,18 +2592,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook",
       "publishedAt": "2026-12-04T15:00:00.000Z",
       "excerpt": "US consumer sentiment rose to a 10-month high in recent weeks, supported by a rosier economic outlook."
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261204178600004",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[속보] '선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
-      "url": "https://www.yna.co.kr/view/AKR20261204178600004",
-      "publishedAt": "2026-12-04T14:58:45.000Z",
-      "excerpt": "("
     },
     {
       "id": "startupn:https://www.startupn.kr/news/articleView.html?idxno=60891",
@@ -2520,18 +2640,6 @@
       "url": "https://www.semafor.com/article/12/04/2026/abu-dhabi-asset-managers-oversee-nearly-55-trillion",
       "publishedAt": "2026-12-04T14:51:04.000Z",
       "excerpt": "Despite a year of unprecedented regional turmoil, the UAE capital has welcomed firms including Bain Capital and Singapore’s Temasek."
-    },
-    {
-      "id": "hn:https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-      "publishedAt": "2026-12-04T14:37:23.000Z",
-      "excerpt": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 462 # Comments: 314"
     },
     {
       "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-04/ecb-may-lift-rates-to-level-that-squeezes-growth-nagel-says",
@@ -2605,18 +2713,6 @@
       "url": "https://www.venturesquare.net/1134290/",
       "publishedAt": "2026-12-04T13:38:45.000Z",
       "excerpt": "울산창조경제혁신센터가 해양수산부, 울산항만공사와 함께 ‘2026년 스마트해운물류 창업Flame’ 사업 성과를 공유했다. 올해 참여기업 33개사는 매출 218억원, 투자유치 18억원, 신규 고용 74건, 업무협약 58건, 기술실증 33건의 성과를 기록했다. 프보이가 해양... The post 울산창조경제혁신센터, 스마트해운물류 스타트업 33개사 육성…매출 218억원·투자유치 18억원 appeared first on 벤처스퀘어 ."
-    },
-    {
-      "id": "hn:https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "publishedAt": "2026-12-04T13:35:38.000Z",
-      "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 461 # Comments: 268"
     },
     {
       "id": "venturesquare:https://www.venturesquare.net/1134288/",
@@ -2742,30 +2838,6 @@
       "imageUrl": "https://img.imbc.com/adams/Program/20263/134194093443196502.jpg"
     },
     {
-      "id": "hn:https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "publishedAt": "2026-12-04T12:37:52.000Z",
-      "excerpt": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 490 # Comments: 189"
-    },
-    {
-      "id": "techinasia:https://www.techinasia.com/news/salesforce-sees-asean-firms-shifting-focus-ai-returns-2027",
-      "sourceId": "techinasia",
-      "sourceName": "Tech in Asia",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Salesforce sees ASEAN firms shifting focus to AI returns in 2027",
-      "url": "https://www.techinasia.com/news/salesforce-sees-asean-firms-shifting-focus-ai-returns-2027",
-      "publishedAt": "2026-12-04T11:55:21.000Z",
-      "excerpt": "Salesforce said its study found fewer than a quarter of ASEAN workers reported that their leaders use AI agents."
-    },
-    {
       "id": "hn:https://www.gotpqc.com",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -2775,7 +2847,7 @@
       "title": "Got PQC?",
       "url": "https://www.gotpqc.com",
       "publishedAt": "2026-12-04T11:50:20.000Z",
-      "excerpt": "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 247 # Comments: 125"
+      "excerpt": "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 316 # Comments: 158"
     },
     {
       "id": "stratechery:https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
@@ -2816,18 +2888,6 @@
       "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds",
       "publishedAt": "2026-12-04T11:00:00.000Z",
       "excerpt": "Companion chatbot maker Character.AI will transfer the data and accounts of tens of millions of global users to a company backed by an investment firm."
-    },
-    {
-      "id": "techinasia:https://www.techinasia.com/50-rising-startups-philippines",
-      "sourceId": "techinasia",
-      "sourceName": "Tech in Asia",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "25 rising startups in the Philippines",
-      "url": "https://www.techinasia.com/50-rising-startups-philippines",
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "excerpt": "Check out this constantly updated list of startups in the Philippines who've recently raised funding."
     },
     {
       "id": "mfm:https://pdst.fm/e/traffic.megaphone.fm/HS8031010004.mp3",
@@ -2977,7 +3037,7 @@
       "title": "An OS with no threads: The Actor Model",
       "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "publishedAt": "2026-12-04T09:34:13.000Z",
-      "excerpt": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 248 # Comments: 125"
+      "excerpt": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 306 # Comments: 141"
     },
     {
       "id": "byline:https://byline.network/2026/12/4-513/",
@@ -2990,18 +3050,6 @@
       "url": "https://byline.network/2026/12/4-513/",
       "publishedAt": "2026-12-04T09:17:18.000Z",
       "excerpt": "국내 최대 서브컬처 축제 ‘AGF 2026’이 열린 일산 킨텍스는 평일 오전부터 관람객으로 북적였다. 제1전시장 외부는 물론 내부까지 입장을 기다리는 사람들로 가득했다. 오전 10시 입장이 시작되자 인파가 전시장으로 몰려들었다. 신작을 체험하려는 팬들로 인해 주요 게임사 부스 주변은 발 디딜 틈 없이 붐볐다."
-    },
-    {
-      "id": "hn:https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "publishedAt": "2026-12-04T09:15:31.000Z",
-      "excerpt": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 314 # Comments: 59"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20123028",
@@ -3259,18 +3307,6 @@
       "excerpt": "Turn Claude / Codex sub into an app builder like lovable Discussion | Link"
     },
     {
-      "id": "hn:https://tornikeo.com/avoiding-embarrassment/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "publishedAt": "2026-12-04T07:29:18.000Z",
-      "excerpt": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 371 # Comments: 226"
-    },
-    {
       "id": "sedaily:https://www.sedaily.com/article/20122932",
       "sourceId": "sedaily",
       "sourceName": "서울경제 경제",
@@ -3361,7 +3397,7 @@
       "domain": "korea",
       "lang": "ko",
       "kind": "article",
-      "title": "서부발전, 1.3조 오만 가스발전소 착공",
+      "title": "서부발전, 1.3조 오만 가스발전소 착공…2029년 상업운전",
       "url": "https://www.sedaily.com/article/20122872",
       "publishedAt": "2026-12-04T05:41:41.000Z",
       "excerpt": ""
@@ -3379,18 +3415,6 @@
       "excerpt": "Agent first observability Discussion | Link"
     },
     {
-      "id": "sedaily:https://www.sedaily.com/article/20122858",
-      "sourceId": "sedaily",
-      "sourceName": "서울경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "중소기업 10곳 중 9곳 “내년 외국인 인력 올해 이상 필요…체류 기간 확대해야”",
-      "url": "https://www.sedaily.com/article/20122858",
-      "publishedAt": "2026-12-04T05:28:37.000Z",
-      "excerpt": ""
-    },
-    {
       "id": "wowtale:https://wowtale.net/2026/12/04/269088/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25ec%25bd%2594%25eb%2594%25a9-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8-%25ec%25bd%2594%25ea%25b7%25b8%25eb%258b%2588%25ec%2585%2598-30%25ec%2596%25b5-%25eb%258b%25ac%25eb%259f%25ac-%25ed%2588%25ac%25ec%259e%2590%25ec%259c%25a0%25ec%25b9%2598%25eb%25b0%25b8%25eb%25a5%2598-780",
       "sourceId": "wowtale",
       "sourceName": "와우테일",
@@ -3401,18 +3425,6 @@
       "url": "https://wowtale.net/2026/12/04/269088/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25ec%25bd%2594%25eb%2594%25a9-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8-%25ec%25bd%2594%25ea%25b7%25b8%25eb%258b%2588%25ec%2585%2598-30%25ec%2596%25b5-%25eb%258b%25ac%25eb%259f%25ac-%25ed%2588%25ac%25ec%259e%2590%25ec%259c%25a0%25ec%25b9%2598%25eb%25b0%25b8%25eb%25a5%2598-780",
       "publishedAt": "2026-12-04T05:21:30.000Z",
       "excerpt": "AI 코딩 에이전트 코그니션이 파운더스펀드 등이 주도한 라운드에서 30억 달러 이상을 투자유치했다. 기업가치는 780억 달러로, 9월 480억 달러에서 석 달 만에 뛰었다."
-    },
-    {
-      "id": "hn:https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "publishedAt": "2026-12-04T05:16:56.000Z",
-      "excerpt": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 469 # Comments: 245"
     },
     {
       "id": "sifted:https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
@@ -4922,7 +4934,7 @@
       "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
       "url": "https://github.com/someben/dungeon-bang",
       "publishedAt": "2026-11-30T21:42:26.000Z",
-      "excerpt": "Article URL: https://github.com/someben/dungeon-bang Comments URL: https://news.ycombinator.com/item?id=50706875 Points: 126 # Comments: 47"
+      "excerpt": "Article URL: https://github.com/someben/dungeon-bang Comments URL: https://news.ycombinator.com/item?id=50706875 Points: 127 # Comments: 47"
     },
     {
       "id": "hn-show:https://playground.archlang.uk/",
@@ -6543,6 +6555,11 @@
         "parsed": 20
       },
       {
+        "id": "hn",
+        "count": 10,
+        "parsed": 13
+      },
+      {
         "id": "tldr",
         "count": 5,
         "parsed": 20
@@ -6618,11 +6635,6 @@
         "parsed": 30
       },
       {
-        "id": "donga",
-        "count": 10,
-        "parsed": 50
-      },
-      {
         "id": "kmib",
         "count": 10,
         "parsed": 100
@@ -6670,10 +6682,10 @@
     ],
     "failed": [
       {
-        "id": "hn",
-        "name": "Hacker News (200점 이상)",
-        "url": "https://hnrss.org/frontpage?points=200",
-        "error": "fetch failed"
+        "id": "donga",
+        "name": "동아일보",
+        "url": "https://rss.donga.com/total.xml",
+        "error": "The operation was aborted due to timeout"
       }
     ]
   }
