@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:43:52.555Z",
+  "generatedAt": "2026-12-18T16:31:23.134Z",
   "domains": [
     {
       "id": "local",
@@ -366,7 +366,7 @@
       "kind": "article",
       "title": "독일 연방상원, ‘대안당 해산 검토그룹 구성 촉구’ 결의안 통과",
       "url": "https://www.hani.co.kr/arti/international/europe/1292702.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -378,7 +378,7 @@
       "kind": "article",
       "title": "수녀·신부·스님과 시인·소설가 한데 모여 ‘님의 침묵’ 낭독회",
       "url": "https://www.hani.co.kr/arti/culture/book/1292701.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -390,7 +390,7 @@
       "kind": "article",
       "title": "앤트로픽 공동 창업자, 미 자수성가 여성 부자 1위…순자산 약 44조",
       "url": "https://www.hani.co.kr/arti/international/international_general/1292700.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -402,7 +402,7 @@
       "kind": "article",
       "title": "아이젠코트 “이스라엘군, 가자 오래 주둔할 것…18개월 내 하마스 해체”",
       "url": "https://www.hani.co.kr/arti/international/international_general/1292699.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -414,7 +414,7 @@
       "kind": "article",
       "title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족",
       "url": "https://www.hani.co.kr/arti/society/society_general/1292698.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -426,7 +426,7 @@
       "kind": "article",
       "title": "서대문구청, ‘대학가 화재 빌라’ 불법 개조 확인…“시정 조치 예정”",
       "url": "https://www.hani.co.kr/arti/society/society_general/1292697.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -438,7 +438,7 @@
       "kind": "article",
       "title": "“엔비디아 칩, 대만 거점으로 중 밀반입”…미 국무부, 6개월 전 경고",
       "url": "https://www.hani.co.kr/arti/international/international_general/1292696.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -450,7 +450,7 @@
       "kind": "article",
       "title": "강동윤·신민준·김명훈, 우승 상금 4억 걸린 세계기선전 16강행",
       "url": "https://www.hani.co.kr/arti/sports/baduk/1292695.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -462,7 +462,7 @@
       "kind": "article",
       "title": "선관위 특검, ‘선거장비 납품 비리’ 혐의 직원 2명 구속영장 청구",
       "url": "https://www.hani.co.kr/arti/society/society_general/1292694.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
     },
     {
@@ -474,8 +474,116 @@
       "kind": "article",
       "title": "[사설] 20%대 코앞 지지율, 대통령·여당 이대로는 무너진다",
       "url": "https://www.hani.co.kr/arti/opinion/editorial/1292693.html",
-      "publishedAt": "2026-12-18T15:43:44.480Z",
+      "publishedAt": "2026-12-18T16:31:21.157Z",
       "excerpt": ""
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39235&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Show GN: Tiny ICN : 인천공항의 실시간 모형을 만들었습니다.",
+      "url": "https://news.hada.io/topic?id=39235&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-18T16:15:56.000Z",
+      "excerpt": "20일전 Show HN에 소개되었던 \"TinySFO\" 를 보고 영감을 받아 인천공항의 실시간 모형을 만들게 되었습니다. 한국사람으로서, \"한국의 공항도 이렇게 만들고 싶다!\"라는 생각이 들었는데요. 항공기 운항빈도나 커퓨타임 등을 고려한 결과 (당연하게도) 인천공항을 선택하였습니다. 작업은 클로드로 했는데, 생각보다 아주 잘만들어줬습니다. 그래서, 순수 재미로 만들어놓고 혼자만 보기에는 들인 시간과 토큰이 아까운 기분이 들어서…"
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39234&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Offpunk - 오프라인 우선 커맨드라인 브라우저",
+      "url": "https://news.hada.io/topic?id=39234&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-18T16:01:09.000Z",
+      "excerpt": "터미널을 벗어나지 않고 웹, Gemini, Gopher 를 탐색하고 오프라인에서도 콘텐츠를 읽을 수 있음 오프라인 브라우징 을 위한 기본 동기화와 커맨드라인 동기화를 지원함 북마크를 여러 목록과 아카이브로 관리하고, 목록을 동결 해 콘텐츠 업데이트를 막을 수 있음 RSS 피드, 블로그, 젬로그(gemlog) 구독을 관리할 수 있음 내장 도구인 netcache, ansicat, openk 는 다른 프로젝트에서도 각각 독립적으로 …"
+    },
+    {
+      "id": "inc:https://www.inc.com/dan-schawbel/cant-offer-employees-promotions-heres-another-way-to-keep-them/91456848",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Can’t Offer Employees Promotions? Here’s Another Way to Keep Them",
+      "url": "https://www.inc.com/dan-schawbel/cant-offer-employees-promotions-heres-another-way-to-keep-them/91456848",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "excerpt": "Career ladders are out. Skills development is in."
+    },
+    {
+      "id": "inc:https://www.inc.com/ray-fernandez/employees-ai-agents-it-department-security-risk/91457561",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Your Employees Can Launch Powerful Agents Without IT Knowing. That’s a Bigger Risk Than You Think",
+      "url": "https://www.inc.com/ray-fernandez/employees-ai-agents-it-department-security-risk/91457561",
+      "publishedAt": "2026-12-18T15:56:51.000Z",
+      "excerpt": "AI agents can change their minds after companies approve them."
+    },
+    {
+      "id": "inc:https://www.inc.com/phil-rosen/micron-quadrupled-revenue-quarterly-stock-dropped-20-percent/91457828",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Micron Just Quadrupled Revenue the Same Quarter the Stock Dropped 20 Percent",
+      "url": "https://www.inc.com/phil-rosen/micron-quadrupled-revenue-quarterly-stock-dropped-20-percent/91457828",
+      "publishedAt": "2026-12-18T15:50:36.000Z",
+      "excerpt": "Record revenue and guidance were not enough to prop up the share price."
+    },
+    {
+      "id": "nrn:https://www.nrn.com/food-trends/national-restaurant-association-names-hot-and-emerging-culinary-trends-for-2027",
+      "sourceId": "nrn",
+      "sourceName": "Nation's Restaurant News",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "National Restaurant Association names hot and emerging culinary trends for 2027",
+      "url": "https://www.nrn.com/food-trends/national-restaurant-association-names-hot-and-emerging-culinary-trends-for-2027",
+      "publishedAt": "2026-12-18T15:48:58.000Z",
+      "excerpt": "Reimagined comfort food, smaller desserts, and bespoke beverages are expected on menus in the coming year."
+    },
+    {
+      "id": "fastco:https://www.fastcompany.com/91659880/nearly-half-of-employees-go-to-the-office-and-still-work-like-theyre-at-home",
+      "sourceId": "fastco",
+      "sourceName": "Fast Company",
+      "domain": "career",
+      "lang": "en",
+      "kind": "article",
+      "title": "Nearly half of employees go to the office and still work like they’re at home",
+      "url": "https://www.fastcompany.com/91659880/nearly-half-of-employees-go-to-the-office-and-still-work-like-theyre-at-home",
+      "publishedAt": "2026-12-18T15:45:58.000Z",
+      "excerpt": "Employers have made big efforts over the past year to acclimate staff to increasingly demanding in-person work requirements , then demonstrate their utility in strengthening worker collaboration and productivity . But to truly convince peop…"
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39233&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Show GN: Onttle - 설명하면 AI가 관리자와 REST API를 만들어 주는 헤드리스 CMS",
+      "url": "https://news.hada.io/topic?id=39233&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-18T15:34:33.000Z",
+      "excerpt": "온틀 (Onttle)은 테이블을 정의하면 콘텐츠 입력·발행 화면과 REST API가 함께 만들어지는 헤드리스 CMS입니다. Supabase를 구축하거나 API를 설계하지 않아도 됩니다. 테이블에 컬럼을 추가하면 조회·등록·수정 API와 OpenAPI 명세, 입력 화면이 그 구조에 맞춰 자동으로 만들어집니다. DB 스키마와 권한 정책을 짜고, API 서버를 띄우고, 관리자 화면을 따로 만드는 일이 테이블 정의 하나로 끝납니다. …"
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39232&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "운영이 무기한 중단된 온라인 도서관 Anna's Archive 만세",
+      "url": "https://news.hada.io/topic?id=39232&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-18T15:32:26.000Z",
+      "excerpt": "불법 복제 단속 조치로 운영진의 서버 접근이 차단되면서 Anna's Archive 가 무기한 운영을 중단했다고 전해짐 불법 복제 방지법이 대중의 도서 접근은 제한하면서 Anthropic 처럼 AI 학습을 위해 대규모로 책을 훼손한 기업에는 지나치게 관대하다고 비판함 필자와 주변 창작자들은 AI 기업이 수익을 위해 자신들의 작품을 무단으로 학습에 사용하는 데 반대하지만, 개인의 비영리적 복제 에는 거부감이 없음 필자는 월세나 식…"
     },
     {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20261219000400071",
@@ -488,6 +596,42 @@
       "url": "https://www.yna.co.kr/view/AKR20261219000400071",
       "publishedAt": "2026-12-18T15:29:37.000Z",
       "excerpt": "(워싱턴=연합뉴스) 박성민 특파원 = 도널드 트럼프 미국 행정부가 전 세계에서 들어오는 미국 이민 비자 신청을 더욱 면밀히 심사하기 위해 유럽 ..."
+    },
+    {
+      "id": "nrn:https://www.nrn.com/restaurant-insights/what-chains-can-learn-from-beverage-led-growth",
+      "sourceId": "nrn",
+      "sourceName": "Nation's Restaurant News",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "What chains can learn from beverage-led growth",
+      "url": "https://www.nrn.com/restaurant-insights/what-chains-can-learn-from-beverage-led-growth",
+      "publishedAt": "2026-12-18T15:24:37.000Z",
+      "excerpt": "Beverage-forward chains are not winning on coffee; what they built is a menu that looks wide to the guest and stays narrow on the line, and that part travels."
+    },
+    {
+      "id": "nrn:https://www.nrn.com/quick-service/taco-bell-teams-up-with-calm-to-help-fans-savor-the-quesarito",
+      "sourceId": "nrn",
+      "sourceName": "Nation's Restaurant News",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Taco Bell teams up with Calm app to help fans savor the Quesarito",
+      "url": "https://www.nrn.com/quick-service/taco-bell-teams-up-with-calm-to-help-fans-savor-the-quesarito",
+      "publishedAt": "2026-12-18T15:19:55.000Z",
+      "excerpt": "Loyalty members can access a free 30-day premium trial to the meditation app, while new members can earn a Quesarito welcome reward."
+    },
+    {
+      "id": "nrn:https://www.nrn.com/restaurant-operations/how-restaurants-can-optimize-their-menus-to-protect-margins-and-grow-sales",
+      "sourceId": "nrn",
+      "sourceName": "Nation's Restaurant News",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "How restaurants can optimize their menus to protect margins and grow sales",
+      "url": "https://www.nrn.com/restaurant-operations/how-restaurants-can-optimize-their-menus-to-protect-margins-and-grow-sales",
+      "publishedAt": "2026-12-18T15:17:53.000Z",
+      "excerpt": "Ingredient sourcing flexibility and dietary considerations go a long way."
     },
     {
       "id": "semafor:https://www.semafor.com/article/12/18/2026/africas-infrastructure-future-cant-depend-on-private-capital",
@@ -754,30 +898,6 @@
       "excerpt": "Most drivers try to stay busy. Jeff, a seven-year Uber and Lyft driver in Austin, Texas, does the opposite. He takes 8 to 11 trips a day, spends a lot of that time parked, and still aims for $220 to $230 in about five hours. In this episode…"
     },
     {
-      "id": "entrepreneur:https://www.entrepreneur.com/leadership/rolling-your-eyes-at-new-years-resolutions-a-goal-setting-expert-suggests-an-alternative-roman-god-inspired-way-to-achieve-anything",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Rolling Your Eyes at New Year’s Resolutions? A Goal-Setting Expert Suggests an Alternative, Roman God-Inspired Way to Achieve Anything.",
-      "url": "https://www.entrepreneur.com/leadership/rolling-your-eyes-at-new-years-resolutions-a-goal-setting-expert-suggests-an-alternative-roman-god-inspired-way-to-achieve-anything",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
-      "excerpt": "Jobert E. Abueva did a life audit and mapped a new road to success."
-    },
-    {
-      "id": "entrepreneur:https://www.entrepreneur.com/business-news/ai-isnt-taking-your-job-its-keeping-you-from-getting-one",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "AI Isn’t Taking Your Job. It’s Keeping You From Getting One.",
-      "url": "https://www.entrepreneur.com/business-news/ai-isnt-taking-your-job-its-keeping-you-from-getting-one",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
-      "excerpt": "Companies like ServiceNow and Waste Management reveal that they are quietly skipping thousands of hires."
-    },
-    {
       "id": "inc:https://www.inc.com/kimanzi-constable/coach-found-a-way-to-win-gen-z-many-brands-are-still-getting-it-wrong/91451629",
       "sourceId": "inc",
       "sourceName": "Inc.",
@@ -910,18 +1030,6 @@
       "excerpt": "트레드링스가 북미·중남미 물류 현장 320개 사례를 자체 분석한 결과, AI 기반 선박 도착 예정 시간 관리 시 도착 전 물류 업무의 운영비를 평균 15.5%, 최대 56% 줄일 수 있는 것으로 나타났다. 통관·검사 업무의 절감률은 26.8%, 창고 관련 업무는 24.... The post 트레드링스, 선박 지연 예측이 물류 비용 바꾼다…AI-ETA 적용 시 운영비 평균 15.5% 절감 appeared first on 벤처스퀘…"
     },
     {
-      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/5-silent-threats-that-could-derail-your-long-term-success-as-an-entrepreneur",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "5 Silent Threats That Could Derail Your Long-Term Success as an Entrepreneur",
-      "url": "https://www.entrepreneur.com/building-a-business/5-silent-threats-that-could-derail-your-long-term-success-as-an-entrepreneur",
-      "publishedAt": "2026-12-18T14:45:00.000Z",
-      "excerpt": "Entrepreneurs work tirelessly to achieve success, but sustaining it presents a different challenge. From burnout to professional irrelevance, these five threats can quietly undermine everything you've built."
-    },
-    {
       "id": "venturesquare:https://www.venturesquare.net/1138574/",
       "sourceId": "venturesquare",
       "sourceName": "벤처스퀘어",
@@ -992,18 +1100,6 @@
       "url": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses",
       "publishedAt": "2026-12-18T14:27:45.000Z",
       "excerpt": "Big-name companies are breaking up couples' health insurance plans next year. The big picture: Corporations are grappling with year-after-year spikes in medical costs , which they say have forced coverage cuts — including for spouses. But s…"
-    },
-    {
-      "id": "entrepreneur:https://www.entrepreneur.com/business-news/amazon-is-threatening-to-pull-deliveries-out-of-new-york-city-over-a-new-bill",
-      "sourceId": "entrepreneur",
-      "sourceName": "Entrepreneur",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Amazon Is Threatening to Pull Deliveries Out of New York City Over a New Bill — Here’s What It Could Mean for the Rest of the Country",
-      "url": "https://www.entrepreneur.com/business-news/amazon-is-threatening-to-pull-deliveries-out-of-new-york-city-over-a-new-bill",
-      "publishedAt": "2026-12-18T14:20:00.000Z",
-      "excerpt": "The city wants Amazon to take responsibility for its delivery drivers. Amazon says that would raise costs and make streets less safe."
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008900132",
@@ -1184,7 +1280,7 @@
       "title": "Long Live Anna's Archive",
       "url": "https://murugappan.com/long-live-annas-archive/",
       "publishedAt": "2026-12-18T13:33:32.000Z",
-      "excerpt": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 287 # Comments: 87"
+      "excerpt": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 449 # Comments: 139"
     },
     {
       "id": "geeknews:https://news.hada.io/topic?id=39227&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
@@ -1403,18 +1499,6 @@
       "excerpt": "A little pixie dust won’t fix a culture of fear."
     },
     {
-      "id": "inc:https://www.inc.com/kamya-marwah/gossip-girl-gilmore-girls-intellectual-property-brand-building/91451759",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Blair Waldorf Is Turning 40 in a New Novel. Here’s Why ‘Gossip Girl’ and Nostalgia IP Keeps Paying Off",
-      "url": "https://www.inc.com/kamya-marwah/gossip-girl-gilmore-girls-intellectual-property-brand-building/91451759",
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "excerpt": "From Blair Waldorf’s upcoming novel to Gilmore Girls’ enduring commercial appeal, two franchises show how IP outlives its original story—and what founders can learn."
-    },
-    {
       "id": "fastco:https://www.fastcompany.com/91659747/sports-teams-sold-fans-to-ticketing-companies-at-a-price",
       "sourceId": "fastco",
       "sourceName": "Fast Company",
@@ -1535,7 +1619,7 @@
       "title": "Everything Is Shit Now",
       "url": "https://enshittification.peng.ly/",
       "publishedAt": "2026-12-18T12:24:05.000Z",
-      "excerpt": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 678 # Comments: 369"
+      "excerpt": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 725 # Comments: 404"
     },
     {
       "id": "yna-pol:https://www.yna.co.kr/view/AKR20261218175300504",
@@ -1586,18 +1670,6 @@
       "excerpt": "18일 새벽 서울 성북구 고려대학교에서 열린 조희대 대법원장 국회 탄핵소추 규탄 결의안 논의 관련 학생총회에서 학생들이 각 단과대 깃발을 흔들고 있다. 연합뉴스고려대가 조희대 대법원장 탄핵소추를 규탄하는 입장을 공식 의결한 데 이어 서울대에서도 학생총회 소집을 위한 움직임이 본격화하고 있다. 연세대와 한양대 등에서도 학생총회 소집을 위한 서명 운동이 진행되···"
     },
     {
-      "id": "fastco:https://www.fastcompany.com/91659259/your-holiday-shopping-list-could-be-a-privacy-nightmare",
-      "sourceId": "fastco",
-      "sourceName": "Fast Company",
-      "domain": "career",
-      "lang": "en",
-      "kind": "article",
-      "title": "Your holiday shopping list could be a privacy nightmare",
-      "url": "https://www.fastcompany.com/91659259/your-holiday-shopping-list-could-be-a-privacy-nightmare",
-      "publishedAt": "2026-12-18T12:12:00.000Z",
-      "excerpt": "Selecting the perfect gift for someone can be challenging at any time, but these days, gifts in the form of subscriptions or electronic devices could be loaded with extra fees and act as siphons for personal data. Those fees may kick in aft…"
-    },
-    {
       "id": "semafor:https://www.semafor.com/article/12/18/2026/irans-economy-shrinks-sharply-as-war-impact-hits",
       "sourceId": "semafor",
       "sourceName": "Semafor",
@@ -1646,37 +1718,13 @@
       "excerpt": "◇ 남자부"
     },
     {
-      "id": "inc:https://www.inc.com/scott-hutcheson/employees-can-master-ai-and-still-feel-less-valuable-microsofts-satya-nadella-has-a-solution/91456970",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Employees Can Master AI and Still Feel Less Valuable. Microsoft’s Satya Nadella Has a Solution",
-      "url": "https://www.inc.com/scott-hutcheson/employees-can-master-ai-and-still-feel-less-valuable-microsofts-satya-nadella-has-a-solution/91456970",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "excerpt": "It’s about more than just retraining."
-    },
-    {
-      "id": "inc:https://www.inc.com/kachelle-pratcher/the-nfl-is-getting-a-beauty-makeover-thanks-to-ulta/91451033",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "The NFL Is Getting a Beauty Makeover, Thanks to Ulta",
-      "url": "https://www.inc.com/kachelle-pratcher/the-nfl-is-getting-a-beauty-makeover-thanks-to-ulta/91451033",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "excerpt": "Who says football and beauty don’t mix? Just ask the 47% of NFL fans who are women."
-    },
-    {
       "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
       "sourceId": "bbg-econ",
       "sourceName": "Bloomberg Economics",
       "domain": "global",
       "lang": "en",
       "kind": "article",
-      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose Vote",
+      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
       "publishedAt": "2026-12-18T12:00:00.000Z",
       "excerpt": "The search for a new president of the Federal Reserve Bank of Atlanta hit a fresh setback in recent weeks after a candidate backed by the bank’s board of directors withdrew from consideration over the job’s financial divestment requirements…"
@@ -1766,7 +1814,7 @@
       "title": "IP address retention by ISPs approved in Germany",
       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
       "publishedAt": "2026-12-18T11:30:32.000Z",
-      "excerpt": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 308 # Comments: 229"
+      "excerpt": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 345 # Comments: 253"
     },
     {
       "id": "khan:https://www.khan.co.kr/article/202612182030001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
@@ -2041,18 +2089,6 @@
       "url": "https://www.yna.co.kr/view/AKR20261218162800008",
       "publishedAt": "2026-12-18T10:38:08.000Z",
       "excerpt": "(서울=연합뉴스) 코스피 상장사 DI동일[001530]은 타법인증권취득자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 18일..."
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39223&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "NoModem - 모뎀 칩과 SIM 카드 없이 5달러짜리 ESP32-S3로 LTE 구현",
-      "url": "https://news.hada.io/topic?id=39223&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-18T10:35:15.000Z",
-      "excerpt": "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR) 으로 활용하고, LTE 신호 처리부터 통신 프로토콜까지 마이크로컨트롤러에서 소프트웨어로 실행함 물리적 SIM 카드 대신 SoftSIM 프로필 파일로 가입자 인증을 수행하며, 기존 ESP-IDF 애플리케이션에서 일반 UDP/TCP 소켓을 사용할 수 있음 실제 이동통신사 코어망에 연결된 실험실 기지국에서 24회 모두 접속에 성공 하고, IP 주소를 할당받아 D…"
     },
     {
       "id": "yna-pol:https://www.yna.co.kr/view/AKR20261218008051001",
@@ -2484,7 +2520,7 @@
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 268 # Comments: 104"
+      "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 293 # Comments: 126"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20128590",
@@ -2533,18 +2569,6 @@
       "url": "https://www.sedaily.com/article/20128587",
       "publishedAt": "2026-12-18T08:31:44.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39221&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "우리 도시의 Hacker News 커뮤니티 찾기",
-      "url": "https://news.hada.io/topic?id=39221&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-18T08:31:29.000Z",
-      "excerpt": "meet.hn 은 같은 도시에 있는 Hacker News 사용자를 지도에서 찾을 수 있는 서비스임 지도에서 도시 아이콘 을 클릭하면 해당 도시의 사용자 목록을 볼 수 있음 커뮤니티에 참여하려면 먼저 사이트에서 가입 양식 을 작성해야 함 양식 아래에 표시된 텍스트를 HN 프로필의 ‘about’ 항목 에 붙여 넣어야 함 프로필에 텍스트를 추가한 뒤 ‘ Join ’ 버튼을 눌러 참여할 수 있음 도시별 사용자 찾기와 참여 방법 mee…"
     },
     {
       "id": "outstanding:https://outstanding.kr/arckookil20261218/",
@@ -2596,18 +2620,6 @@
       "excerpt": "LDP, established on 1 December 2026 to consolidate Tasco’s technology activities, will oversee Coc Coc, VTII, and electronic toll payment company VETC."
     },
     {
-      "id": "geeknews:https://news.hada.io/topic?id=39219&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Show GN: G.A.T.E - 비밀·기억 하네스를 갖춘 AI 키퍼 브라우저 TRPG",
-      "url": "https://news.hada.io/topic?id=39219&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-18T08:00:07.000Z",
-      "excerpt": "TRPG를 해 보고 싶어도 키퍼(KP)나 사람 구하기가 어려워 시작조차 못 하는 경우가 많아, 설치 없이 브라우저에서 바로 돌릴 수 있는 온라인 TRPG 테이블 G.A.T.E 를 만들었습니다. 단순 텍스트 챗봇이 아니라 캐릭터 시트·주사위 판정·핸드아웃·보드 지도를 한 화면에 통합해 두고, 서버 하네스로 비밀·기억·트리거·규칙을 분리 통제합니다. 왜 일반 AI 채팅과 다른가요 ? 비밀 잠금과 조건부 해제 : 숨겨야 할 사실은 …"
-    },
-    {
       "id": "sidehustle:https://shows.acast.com/side-hustle-school/episodes/ep-3639-story-engineer-earns-7-figures-from-crowd-purchasing",
       "sourceId": "sidehustle",
       "sourceName": "Side Hustle School",
@@ -2633,18 +2645,6 @@
       "url": "https://www.producthunt.com/products/purrsuit-2",
       "publishedAt": "2026-12-18T07:42:38.000Z",
       "excerpt": "A cozy 3D cat-petting game you can play with friends Discussion | Link"
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39218&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Show GN: RubraSpice: 작고 가벼운 Windows용 네이티브 SPICE 클라이언트",
-      "url": "https://news.hada.io/topic?id=39218&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-18T07:40:49.000Z",
-      "excerpt": "QEMU/KVM, libvirt, TrueNAS에서 가상 머신을 돌린다면 그 화면에 SPICE로 접속하실 겁니다. Windows에서는 보통 GTK·GLib·GStreamer 런타임이 딸린 virt-viewer를 설치하거나 브라우저 콘솔로 버텨야 했습니다. RubraSpice는 ISO C23으로 Win32 API 위에 처음부터 새로 만든 SPICE 클라이언트이고, 1.3 MB 실행 파일 하나로 배포됩니다. 내려받아 실행하면 끝입…"
     },
     {
       "id": "wowtale:https://wowtale.net/2026/12/18/269934/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2599%2580%25ec%259a%25b0%25ed%2588%25ac%25ea%25b2%258c%25eb%258d%2594-%25ed%2581%2590%25eb%259d%25bc%25ed%258e%2584%25ec%258a%25a4-%25eb%2587%258c-%25ec%25b4%2588%25ec%259d%258c%25ed%258c%258c-%25ea%25b8%25b0%25ec%2588%25a0%25ec%259d%2584-%25ed%2594%25bc%25eb%25b6%2580%25eb%25a1%259c-%25ec%2598%25ae%25ea%25b8%25b4",
@@ -2824,7 +2824,7 @@
       "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
       "url": "https://github.com/jonathanmuller/NoModem",
       "publishedAt": "2026-12-18T05:40:48.000Z",
-      "excerpt": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 445 # Comments: 132"
+      "excerpt": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 469 # Comments: 137"
     },
     {
       "id": "hn:https://github.com/web-casa/divemakeup",
@@ -2836,7 +2836,7 @@
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "publishedAt": "2026-12-18T05:30:04.000Z",
-      "excerpt": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 203 # Comments: 94"
+      "excerpt": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 210 # Comments: 96"
     },
     {
       "id": "wowtale:https://wowtale.net/2026/12/18/269926/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8-%25ed%258f%2589%25ea%25b0%2580-%25eb%258f%2584%25ea%25b5%25ac-%25ed%2595%2598%25eb%25b2%2584-%25ea%25b0%259c%25eb%25b0%259c%25ed%258c%2580%25ec%259d%2598-%25eb%25a7%25a4%25eb%258b%2588%25ed%258e%2598%25ec%258a%25a4%25ed%258a%25b8-6",
@@ -2920,7 +2920,7 @@
       "title": "The Hacker News community in your city",
       "url": "https://meet.hn",
       "publishedAt": "2026-12-18T04:55:30.000Z",
-      "excerpt": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 637 # Comments: 226"
+      "excerpt": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 659 # Comments: 235"
     },
     {
       "id": "producthunt:https://www.producthunt.com/products/gamabl",
@@ -2993,6 +2993,18 @@
       "url": "https://www.producthunt.com/products/radiq",
       "publishedAt": "2026-12-18T04:11:10.000Z",
       "excerpt": "Radiq spots the work you repeat and builds the automation Discussion | Link"
+    },
+    {
+      "id": "hn:https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "publishedAt": "2026-12-18T03:26:32.000Z",
+      "excerpt": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 207 # Comments: 84"
     },
     {
       "id": "producthunt:https://www.producthunt.com/products/findmeprofit",
@@ -3324,18 +3336,6 @@
       "excerpt": "AI can make anyone sound knowledgeable. Here's how to find the capability your competitors can't match, and use AI to strengthen it."
     },
     {
-      "id": "hn:https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Pangram Bounty Claimed",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "publishedAt": "2026-12-17T22:46:08.000Z",
-      "excerpt": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 277 # Comments: 220"
-    },
-    {
       "id": "entrepreneur:https://www.entrepreneur.com/business-news/why-most-ai-rollouts-stall-and-how-to-get-your-team-to-actually-use-the-tools",
       "sourceId": "entrepreneur",
       "sourceName": "Entrepreneur",
@@ -3441,7 +3441,7 @@
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "publishedAt": "2026-12-17T20:44:55.000Z",
-      "excerpt": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 427 # Comments: 133"
+      "excerpt": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 436 # Comments: 133"
     },
     {
       "id": "hn:https://blog.magnolia-ca.eu/hello/",
@@ -3453,7 +3453,7 @@
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "url": "https://blog.magnolia-ca.eu/hello/",
       "publishedAt": "2026-12-17T20:30:57.000Z",
-      "excerpt": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 442 # Comments: 63"
+      "excerpt": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 455 # Comments: 65"
     },
     {
       "id": "modernretail:https://www.modernretail.co/sponsored/unpacked-the-cart-abandonment-crisis-and-how-agentic-commerce-helps-solve-it/?utm_campaign=modernretaildis&#038;utm_medium=rss&#038;utm_source=general-rss",
@@ -3540,6 +3540,18 @@
       "excerpt": "Bestselling historian Nathaniel Philbrick explains why the Gold Rush was Silicon Valley's first boom, why the guy selling shovels got rich, and how obsessive focus fuels his work."
     },
     {
+      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/i-review-suspended-google-business-profiles-every-day-here-are-5-problems-i-keep-finding-and-how-to-safeguard-your-visibility",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "I Review Suspended Google Business Profiles Every Day. Here Are 5 Problems I Keep Finding — and How to Safeguard Your Visibility.",
+      "url": "https://www.entrepreneur.com/building-a-business/i-review-suspended-google-business-profiles-every-day-here-are-5-problems-i-keep-finding-and-how-to-safeguard-your-visibility",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "excerpt": "Your Google Business Profile could be putting your company’s visibility at risk without you realizing it. Here are five common mistakes I see and what you can do to avoid them."
+    },
+    {
       "id": "pragmatic:https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
       "sourceId": "pragmatic",
       "sourceName": "The Pragmatic Engineer",
@@ -3565,6 +3577,18 @@
       "excerpt": "Commerce Secretary Howard Lutnick attempted to deflect blame Thursday as senators pressed him over allegations that he delayed action to curb suspected Nvidia chip smuggling to China. Why it matters: Lutnick is fighting for his political li…"
     },
     {
+      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/the-best-sales-leads-are-sitting-in-plain-sight-most-teams-just-arent-looking",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "The Best Sales Leads Are Sitting in Plain Sight — Most Teams Just Aren’t Looking",
+      "url": "https://www.entrepreneur.com/building-a-business/the-best-sales-leads-are-sitting-in-plain-sight-most-teams-just-arent-looking",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "excerpt": "Signal-based selling beats generic cold outreach, but only if every signal is checked against what your company already knows."
+    },
+    {
       "id": "nrn:https://www.nrn.com/quick-service/tae-kim-named-ceo-of-bb-q-chicken-for-the-americas",
       "sourceId": "nrn",
       "sourceName": "Nation's Restaurant News",
@@ -3575,6 +3599,30 @@
       "url": "https://www.nrn.com/quick-service/tae-kim-named-ceo-of-bb-q-chicken-for-the-americas",
       "publishedAt": "2026-12-17T17:57:38.000Z",
       "excerpt": "The Korea-born quick-service chain is growing across the U.S., Canada, Central and South America."
+    },
+    {
+      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/most-marketing-plans-are-built-on-habit-this-3-question-test-fixes-that",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Most Marketing Plans Are Built on Habit. This 3-Question Test Fixes That.",
+      "url": "https://www.entrepreneur.com/building-a-business/most-marketing-plans-are-built-on-habit-this-3-question-test-fixes-that",
+      "publishedAt": "2026-12-17T16:45:00.000Z",
+      "excerpt": "Your marketing plan should start from next year's revenue target. Here's how to stop funding programs out of habit."
+    },
+    {
+      "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/why-do-some-people-become-entrepreneurs-while-others-dont-new-research",
+      "sourceId": "entrepreneur",
+      "sourceName": "Entrepreneur",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Why Do Some People Become Entrepreneurs While Others Don’t? New Research Examines 10 Million Founders: ‘Lost Edisons’",
+      "url": "https://www.entrepreneur.com/building-a-business/why-do-some-people-become-entrepreneurs-while-others-dont-new-research",
+      "publishedAt": "2026-12-17T16:30:30.000Z",
+      "excerpt": "One factor in particular has a large impact on if someone becomes an entrepreneur."
     },
     {
       "id": "nrn:https://www.nrn.com/restaurant-technology/the-10-biggest-restaurant-delivery-stories-of-2026",
@@ -3589,30 +3637,6 @@
       "excerpt": "Between two huge proposed acquisitions, the arrival of several new competitors, and growing federal scrutiny, it was a consequential year for the delivery market."
     },
     {
-      "id": "nrn:https://www.nrn.com/supplier-news/sysco-donatos-and-sweetgreen",
-      "sourceId": "nrn",
-      "sourceName": "Nation's Restaurant News",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Sysco, Donatos, and Sweetgreen",
-      "url": "https://www.nrn.com/supplier-news/sysco-donatos-and-sweetgreen",
-      "publishedAt": "2026-12-17T15:46:07.000Z",
-      "excerpt": "Get all the headlines in today’s Restaurant Daily podcast."
-    },
-    {
-      "id": "nrn:https://www.nrn.com/quick-service/how-dutch-bros-merch-drops-build-fanatical-loyalty-with-chain-s-guests",
-      "sourceId": "nrn",
-      "sourceName": "Nation's Restaurant News",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "How Dutch Bros merch drops build fanatical loyalty with chain’s guests",
-      "url": "https://www.nrn.com/quick-service/how-dutch-bros-merch-drops-build-fanatical-loyalty-with-chain-s-guests",
-      "publishedAt": "2026-12-17T15:38:06.000Z",
-      "excerpt": "The chain’s SVP of brand marketing explains the strategy that builds a fanatical relationship with its guests."
-    },
-    {
       "id": "sifted:https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
       "sourceId": "sifted",
       "sourceName": "Sifted (유럽 스타트업)",
@@ -3623,18 +3647,6 @@
       "url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
       "publishedAt": "2026-12-17T15:26:30.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "nrn:https://www.nrn.com/fast-casual/sweetfin-pok-declares-bankruptcy-blaming-cash-advance-financing",
-      "sourceId": "nrn",
-      "sourceName": "Nation's Restaurant News",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Sweetfin Poké declares bankruptcy, blaming cash advance financing",
-      "url": "https://www.nrn.com/fast-casual/sweetfin-pok-declares-bankruptcy-blaming-cash-advance-financing",
-      "publishedAt": "2026-12-17T15:17:25.000Z",
-      "excerpt": "The 13-unit fast-casual chain said a succession of challenges created financial problems, leading it to use merchant cash advances that pushed it into a Chapter 11 filing."
     },
     {
       "id": "economist:https://www.economist.com/the-world-this-week/2026/12/17/cartoon-putin-continues-to-challenge-reality",
@@ -4152,18 +4164,6 @@
       "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
       "publishedAt": "2026-12-16T21:51:20.000Z",
       "excerpt": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027."
-    },
-    {
-      "id": "nrn:https://www.nrn.com/casual-dining/restaurant-chains-we-lost-in-2026",
-      "sourceId": "nrn",
-      "sourceName": "Nation's Restaurant News",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Restaurant chains we lost in 2026",
-      "url": "https://www.nrn.com/casual-dining/restaurant-chains-we-lost-in-2026",
-      "publishedAt": "2026-12-16T21:33:36.000Z",
-      "excerpt": "RIP Roscoe’s House of Chicken ‘N Waffles, Smokey Bones, Bahama Breeze, and more."
     },
     {
       "id": "tc-startups:https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
@@ -6480,7 +6480,7 @@
       {
         "id": "inc",
         "count": 10,
-        "parsed": 32
+        "parsed": 34
       },
       {
         "id": "fastco",
@@ -6570,7 +6570,7 @@
       {
         "id": "hn",
         "count": 10,
-        "parsed": 18
+        "parsed": 17
       },
       {
         "id": "tldr",
@@ -6589,11 +6589,6 @@
       },
       {
         "id": "mk",
-        "count": 10,
-        "parsed": 50
-      },
-      {
-        "id": "sedaily",
         "count": 10,
         "parsed": 50
       },
@@ -6698,6 +6693,13 @@
         "parsed": 777
       }
     ],
-    "failed": []
+    "failed": [
+      {
+        "id": "sedaily",
+        "name": "서울경제 경제",
+        "url": "https://www.sedaily.com/rss/economy",
+        "error": "HTTP 403"
+      }
+    ]
   }
 }
