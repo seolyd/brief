@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:57:42.790Z",
+  "generatedAt": "2026-12-19T15:37:25.607Z",
   "domains": [
     {
       "id": "local",
@@ -102,7 +102,7 @@
       "kind": "article",
       "title": "조국 “100만원 준다고 민주당 안 찍는다”…‘김민석 국민배당’ 비판",
       "url": "https://www.hani.co.kr/arti/politics/assembly/1292750.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -114,7 +114,7 @@
       "kind": "article",
       "title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비",
       "url": "https://www.hani.co.kr/arti/area/area_general/1292749.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -126,7 +126,7 @@
       "kind": "article",
       "title": "한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안",
       "url": "https://www.hani.co.kr/arti/economy/economy_general/1292748.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -138,7 +138,7 @@
       "kind": "article",
       "title": "트럼프 이번엔 ‘무역적자 해소’ 압박…전문가 “결과 없이 각자 할 얘기만”",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1292747.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -150,7 +150,7 @@
       "kind": "article",
       "title": "부상서 복귀한 현대모비스 베즐리…승리 원천은 ‘소통의 힘’",
       "url": "https://www.hani.co.kr/arti/sports/basketball/1292746.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -162,7 +162,7 @@
       "kind": "article",
       "title": "BTS “무분별 폭력 희생 안 돼”…‘뉴욕 지하철 사망’ 재키 량 추모",
       "url": "https://www.hani.co.kr/arti/culture/culture_general/1292745.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -174,7 +174,7 @@
       "kind": "article",
       "title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
       "url": "https://www.hani.co.kr/arti/international/europe/1292744.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -186,7 +186,7 @@
       "kind": "article",
       "title": "이 대통령, 트럼프에 ‘황금빛 골프채’…멜라니아엔 봉황 비녀",
       "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292743.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -198,7 +198,7 @@
       "kind": "article",
       "title": "연세대 편입시험서도 ‘초소형 카메라’…경찰, 2명 임의동행",
       "url": "https://www.hani.co.kr/arti/society/society_general/1292742.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
     },
     {
@@ -210,8 +210,80 @@
       "kind": "article",
       "title": "골프 대신 ‘라이브러리 바’…한미, 트럼프 사적 공간서 ‘즉흥 회담’",
       "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292741.html",
-      "publishedAt": "2026-12-19T14:57:40.901Z",
+      "publishedAt": "2026-12-19T15:37:23.462Z",
       "excerpt": ""
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261220000300054",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "멧돼지 수색 중 동료에 총격…광양서 엽사 1명 부상",
+      "url": "https://www.yna.co.kr/view/AKR20261220000300054",
+      "publishedAt": "2026-12-19T15:22:09.000Z",
+      "excerpt": "(광양=연합뉴스) 민현기 기자 = 지난 19일 오후 9시 19분께 전남광주 광양시 광양읍 한 골프장에서 엽사 A(60대)씨가 동료 엽사가 쏜 총..."
+    },
+    {
+      "id": "axios:https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "publishedAt": "2026-12-19T15:07:24.000Z",
+      "excerpt": "OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and work. It has also handed security teams a brand new AI nightmare. Rather than showing up at your bank or employer as an …"
+    },
+    {
+      "id": "axios:https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+      "publishedAt": "2026-12-19T15:05:51.000Z",
+      "excerpt": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\" Why it matters: The …"
+    },
+    {
+      "id": "inc:https://www.inc.com/jasmine-browley/brown-sugar-babes-founder-started-with-300-now-her-fragrance-brand-makes-21-million/91451673",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Brown Sugar Babe’s Founder Started With $300. Now Her Fragrance Brand Makes $21 Million",
+      "url": "https://www.inc.com/jasmine-browley/brown-sugar-babes-founder-started-with-300-now-her-fragrance-brand-makes-21-million/91451673",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "excerpt": "Her influencer strategy is simple: Free samples, zero strings, and a long memory."
+    },
+    {
+      "id": "inc:https://www.inc.com/lucia-auerbach/michaels-turned-failing-five-and-dime-into-5-billion-dollar-empire/91447165",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "Michaels Turned a Failing Five-and-Dime Into a $5 Billion Empire. It Spotted What Other Retailers Missed",
+      "url": "https://www.inc.com/lucia-auerbach/michaels-turned-failing-five-and-dime-into-5-billion-dollar-empire/91447165",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "excerpt": "The retailer built a craft empire by spotting trends, acquiring competitors, and turning its stores into destinations. Now it’s adapting that playbook for the next generation of crafters."
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Society/article/all/20261219/135230448/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "새벽 종로 금은방 턴 50대 남성…경찰, 구속영장 신청",
+      "url": "https://www.donga.com/news/Society/article/all/20261219/135230448/1",
+      "publishedAt": "2026-12-19T14:58:51.000Z",
+      "excerpt": "경찰이 서울 종로구에 있는 한 귀금속 상가에서 금팔찌 등을 훔친 남성에 대해 구속영장을 신청했다.19일 경찰에 따르면 서울 종로경찰서는 이날 오후 특수절도와 준강도 혐의로 50대 남성 A씨에 대한 구속영장을 신청했다.A씨는 이날 오전 3시20분께 종로구의 귀금속 상가에 침입해 진열대를 파손하고 금팔찌 등 1억원에 달하는 귀금속을 훔친 혐의를 받는다.그는 범행을 목격하고 이를 제지하려던 행인을 흉기로 위협한 것으로도 전해졌다.신…"
     },
     {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20261219061500009",
@@ -358,6 +430,18 @@
       "excerpt": "Views and followers are the right first read on a branded series, as long as the brand decides in advance what revenue has to follow."
     },
     {
+      "id": "geeknews:https://news.hada.io/topic?id=39307&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "링광, 직접 만든 앱을 ‘위챗 모멘트’처럼 공유하는 피드 선보여… ‘1인 앱’ 시대가 열릴까?",
+      "url": "https://news.hada.io/topic?id=39307&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-19T13:53:51.000Z",
+      "excerpt": "앤트그룹의 링광 (灵光)이 사용자가 직접 만든 앱을 게시하고 다른 사람이 피드에서 바로 실행할 수 있는 소셜 공간 링광취안 (灵光圈)을 출시함 의도 기반 프로그래밍 (Wish Coding)으로 코딩 경험이 없는 사람도 원하는 기능을 자연어로 설명하면 복잡한 배포 과정 없이 실행 가능한 앱을 만들 수 있음 링광에서 만든 플래시 앱 (闪应用)은 3,000만 개 를 넘어섰으며, 감정을 표현하는 미니게임부터 개인의 세세한 요구에 맞춘…"
+    },
+    {
       "id": "yna-pol:https://www.yna.co.kr/view/AKR20261219061400001",
       "sourceId": "yna-pol",
       "sourceName": "연합뉴스 정치",
@@ -368,6 +452,18 @@
       "url": "https://www.yna.co.kr/view/AKR20261219061400001",
       "publishedAt": "2026-12-19T13:52:28.000Z",
       "excerpt": "(서울=연합뉴스) 최주성 기자 = 이재명 대통령은 19일 열린 한미정상회담에 대해 \"한반도 평화를 위한 트럼프 대통령님의 꾸준한 관심과 노력에 ..."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39306&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Reid Hoffman: AI는 어떻게 경제 전반으로 확산될까",
+      "url": "https://news.hada.io/topic?id=39306&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-19T13:52:17.000Z",
+      "excerpt": "Reid Hoffman은 AI가 모든 산업을 한꺼번에 바꾸기보다 소프트웨어로 처리할 수 있는 업무 부터 빠르게 바꾸며, 산업별로 확산 속도에 큰 차이가 날 것으로 전망함 코딩 에이전트는 빠르게 발전했지만, 일반 기업에서는 에이전트 활용 이 팀 전체로 확산되지 못하고 개인 단위에 머무는 경우가 많음 한 배관 서비스 업체는 AI를 활용해 통상 4~5일 걸리던 견적 제공 시간을 1시간 이내 로 줄이겠다는 기준을 세움. 현장 작업을 …"
     },
     {
       "id": "kmib:https://www.kmib.co.kr/article/20261218500620",
@@ -700,10 +796,10 @@
       "domain": "global",
       "lang": "en",
       "kind": "article",
-      "title": "Trump seeks to chart post-Bibi course in first meeting with Eisenkot",
+      "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
       "url": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
       "publishedAt": "2026-12-19T12:00:09.000Z",
-      "excerpt": "President Trump and his national security team have a wide-ranging agenda for his first meeting with new Israeli prime minister Gadi Eisenkot next week — to begin drafting a joint Middle East playbook for the coming months, U.S. and Israeli…"
+      "excerpt": "President Trump and his national security team have a wide-ranging agenda for his first meeting with new Israeli Prime Minister Gadi Eisenkot next week — to begin drafting a joint Middle East playbook for the coming months, U.S. and Israeli…"
     },
     {
       "id": "inc:https://www.inc.com/connor-jewiss/robotaxis-have-a-safety-advantage-that-goes-beyond-just-avoiding-car-crashes-some-people-still-hate-them/91457643",
@@ -886,18 +982,6 @@
       "excerpt": "Mapping China’s ecommerce sector: Key players, top investors, and funding insights in one report."
     },
     {
-      "id": "inc:https://www.inc.com/sneha-saigal/250-million-people-use-strava-its-most-valuable-asset-isnt-the-app/91447424",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "250 Million People Use Strava. Its Most Valuable Asset Isn’t the App",
-      "url": "https://www.inc.com/sneha-saigal/250-million-people-use-strava-its-most-valuable-asset-isnt-the-app/91447424",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "excerpt": "With only 5 percent of consumers trusting traditional ads, Strava grew past 250 million users by turning daily habits into community. But the real growth doesn’t come from runners."
-    },
-    {
       "id": "fastco:https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg",
       "sourceId": "fastco",
       "sourceName": "Fast Company",
@@ -943,10 +1027,10 @@
       "domain": "tech",
       "lang": "ko",
       "kind": "article",
-      "title": "M5 Max 맥북의 Linux 환경에서 Cyberpunk 2077을 70 FPS로 플레이 가능",
+      "title": "M5 Max 맥북 프로에서 리눅스로 사이버펑크 2077을 70 FPS로 구동",
       "url": "https://news.hada.io/topic?id=39299&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
       "publishedAt": "2026-12-19T10:57:12.000Z",
-      "excerpt": "M5 Max 탑재 16인치 MacBook Pro에서 Cyberpunk 2077을 2560×1600 네이티브 해상도, High 설정 으로 실행한 결과, Linux가 70.65 FPS로 macOS의 96.6% 에 도달함 Linux 커널과 Borealis GPU 드라이버 , FEX, vkd3d-proton을 최적화해 약 한 달 만에 초기 17.22 FPS의 4.10배 로 성능을 높임 GPU의 시스템 수준 캐시 활성화, 하드웨어 경계…"
+      "excerpt": "M5 Max 맥북 프로의 리눅스 환경에서 사이버펑크 2077 내장 벤치마크를 실행해 2560×1600 High 설정에서 70.65 FPS 를 기록함 업스케일링과 프레임 생성을 끈 상태에서 같은 기기의 macOS는 73.13 FPS를 기록해, 리눅스가 macOS 성능의 96.6% 에 도달함 70.65 FPS는 리눅스 실험 빌드로 5회 실행한 결과 중 가장 높은 평균 프레임률이며, 5회 평균은 70.50 FPS 였음 리눅스 커널과…"
     },
     {
       "id": "yna-local:https://www.yna.co.kr/view/AKR20261219058900054",
@@ -1033,18 +1117,6 @@
       "excerpt": "기상청 날씨누리 홈페이지 갈무리 (이미지를 크게 보려면 오른쪽 아래 확대보기 버튼을 누르세요.)9일 오후 6시58분 0초 강원 양양군 동남동쪽 17km 해역에서 규모 2.4의 지진이 발생했다고 기상청이 밝혔다.진앙은 북위 38.04도, 동경 128.81도이며 지진 발생 깊이는 12km다.기상청은 “지진피해는 없을 것”이라고 내다봤다."
     },
     {
-      "id": "inc:https://www.inc.com/nick-hobson/the-40-starbucks-blind-box-uses-a-sneaky-brain-hack-theres-1-way-it-could-backfire/91457191",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "The $40 Starbucks Blind Box Uses a Sneaky Brain Hack—There’s 1 Way It Could Backfire",
-      "url": "https://www.inc.com/nick-hobson/the-40-starbucks-blind-box-uses-a-sneaky-brain-hack-theres-1-way-it-could-backfire/91457191",
-      "publishedAt": "2026-12-19T10:30:00.000Z",
-      "excerpt": "Starbucks’s $39.95 Bearista Surprise Box taps into the “motivating-uncertainty effect” to turn a simple holiday cup into an addictive unboxing ritual. Here’s why the psychology works—and the big risk hiding inside."
-    },
-    {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20261219044751009",
       "sourceId": "yna-intl",
       "sourceName": "연합뉴스 국제",
@@ -1099,10 +1171,10 @@
       "domain": "tech",
       "lang": "ko",
       "kind": "article",
-      "title": "Git, 3.0 출시 준비 중",
+      "title": "Git 3.0의 SHA-256 전환, 기존 저장소와의 호환성이 관건",
       "url": "https://news.hada.io/topic?id=39298&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
       "publishedAt": "2026-12-19T10:02:12.000Z",
-      "excerpt": "Git 3.0 은 2027년 4월 출시 예정으로, 새 저장소의 기본 해시 함수를 SHA-1에서 SHA-256 으로 변경할 계획임 현재 SHA-256 저장소와 SHA-1 저장소 간에는 푸시/풀이 불가능 하며, 기존 저장소의 해시 형식을 제자리에서 변환하는 방법도 공식적으로 지원하지 않음 두 해시 형식의 객체 ID를 연결하는 변환 테이블 로 상호운용성을 확보하는 방안을 논의 중이지만, 3.0 출시 전 충분한 테스트 시간을 확보할 …"
+      "excerpt": "Git 프로젝트가 2027년 4월 출시 예정인 Git 3.0 부터 새 저장소의 기본 해시를 SHA-1에서 SHA-256 으로 바꿀 계획임 현재는 로컬과 원격 저장소의 해시 형식이 다르면 푸시와 풀이 불가능 하며, 기존 저장소의 해시 형식을 직접 바꾸는 공식 방법도 없음 두 형식의 객체 ID를 연결하는 대응표 로 전송 시 자동 변환하는 방안을 개발 중이며, 서브모듈 같은 예외까지 출시 전에 충분히 테스트할 수 있을지가 관건임 새…"
     },
     {
       "id": "fastco:https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
@@ -1211,18 +1283,6 @@
       "url": "https://www.yna.co.kr/view/AKR20261203196264007",
       "publishedAt": "2026-12-19T09:35:19.000Z",
       "excerpt": "◇ 남자부"
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39297&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Ask HN: 오픈 모델 개선에 어떻게 기여할 수 있을까요?",
-      "url": "https://news.hada.io/topic?id=39297&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-19T09:32:01.000Z",
-      "excerpt": "Anthropic이 사전학습 연구 에 제한을 둔 것을 계기로, 개인이 오픈 모델 개선 에 어떻게 기여할 수 있을지 궁금함"
     },
     {
       "id": "yna-pol:https://www.yna.co.kr/view/AKR20261219056200504",
@@ -1355,18 +1415,6 @@
       "url": "https://www.yna.co.kr/view/AKR20261219055400527",
       "publishedAt": "2026-12-19T08:59:03.000Z",
       "excerpt": "(제주=연합뉴스) 기상청은 19일 오후 8시를 기해 제주도남동쪽바깥먼바다·제주도남동쪽안쪽먼바다에 풍랑주의보를 발효한다고 밝혔다."
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261219055300527",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "인천 서해 등 3곳 풍랑주의보",
-      "url": "https://www.yna.co.kr/view/AKR20261219055300527",
-      "publishedAt": "2026-12-19T08:58:05.000Z",
-      "excerpt": "(인천=연합뉴스) 기상청은 19일 오후 8시를 기해 서해중부남쪽바깥먼바다·서해중부남쪽안쪽먼바다·서해중부북쪽바깥먼바다에 풍랑주의보를 발효한다고 밝..."
     },
     {
       "id": "donga:https://www.donga.com/news/Entertainment/article/all/20261219/135230344/1",
@@ -1513,18 +1561,6 @@
       "excerpt": "술에 취해 선배 여경을 강제로 추행하고 무차별 폭행한 여자 경찰관이 2심에서도 실형을 선고받았습니다.부산고법 창원재판부 형사1부는 강제추행상해 …"
     },
     {
-      "id": "geeknews:https://news.hada.io/topic?id=39296&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "새 LiteRT 가속기로 데스크톱에서 Gemma 4 더 빠르게 실행하기",
-      "url": "https://news.hada.io/topic?id=39296&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-19T08:40:11.000Z",
-      "excerpt": "Google의 온디바이스 추론 런타임 LiteRT 에 NVIDIA TensorRT RTX, Apple Core AI, Intel OpenVINO 기반의 GPU/NPU 가속 백엔드 3종이 추가됨 GeForce RTX 5080에서 Gemma 4 26B-A4B를 64k 컨텍스트로 실행한 결과, llama.cpp 대비 프리필은 1.6배, 디코딩은 1.4배 빨라졌으며 최대 256k 컨텍스트를 지원함 M4 Pro 탑재 MacBook Pr…"
-    },
-    {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261219054600002",
       "sourceId": "yna-econ",
       "sourceName": "연합뉴스 경제",
@@ -1648,18 +1684,6 @@
       "imageUrl": "https://assets.pippa.io/shows/69ea8529d2febdbec932a7b2/show-cover.jpg"
     },
     {
-      "id": "donga:https://www.donga.com/news/Culture/article/all/20261219/135230284/2",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”",
-      "url": "https://www.donga.com/news/Culture/article/all/20261219/135230284/2",
-      "publishedAt": "2026-12-19T07:41:00.000Z",
-      "excerpt": "걸그룹 리센느 리더 원이가 건강 이상으로 예정된 스케줄에 불참했다. ‘러브어택’으로 올해 역주행 신화를 쓴데 이어 새 앨범 ‘펄스’까지 차트 1위를 찍는 과정에서 일정 상 피로가 쌓인 것으로 보인다. 소속사 더뮤즈엔터테인먼트는 19일 입장문을 내고 “원이가 어제부터 이어진 감기 및 발열 증세로 병원을 방문했고 의료진으로부터 충분한 휴식이 필요하다는 소견을 받았다”며 “이에 원이는 금일 예정된 팬사인회에 불참하게 됐다”고 전했다…"
-    },
-    {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261219050600002",
       "sourceId": "yna-econ",
       "sourceName": "연합뉴스 경제",
@@ -1766,18 +1790,6 @@
       "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
       "publishedAt": "2026-12-19T05:30:00.000Z",
       "excerpt": "Here’s a fact about the way mobile software works that will probably blow your mind: It took 12 years from the PalmPilot’s 1996 launch until Palm launched an app store for it. That news came about in the waning days of 2008 , mere weeks bef…"
-    },
-    {
-      "id": "hn:https://opendingo.com/research/2026-11-popular-websites",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "url": "https://opendingo.com/research/2026-11-popular-websites",
-      "publishedAt": "2026-12-19T05:17:10.000Z",
-      "excerpt": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 330 # Comments: 163"
     },
     {
       "id": "techinasia:https://www.techinasia.com/news/anthropic-tops-2t-market-nasdaq100-entry",
@@ -1912,6 +1924,18 @@
       "excerpt": "Only 19% of surveyed firms had clear security assessment criteria for selecting suppliers."
     },
     {
+      "id": "hn:https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "publishedAt": "2026-12-19T03:32:27.000Z",
+      "excerpt": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 202 # Comments: 32"
+    },
+    {
       "id": "hn:https://news.ycombinator.com/item?id=50960937",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -1921,7 +1945,7 @@
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "publishedAt": "2026-12-19T03:07:18.000Z",
-      "excerpt": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 328 # Comments: 109"
+      "excerpt": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 338 # Comments: 119"
     },
     {
       "id": "entrepreneur:https://www.entrepreneur.com/business-news/tech/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included",
@@ -1969,7 +1993,7 @@
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "publishedAt": "2026-12-19T01:45:19.000Z",
-      "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 609 # Comments: 637"
+      "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 623 # Comments: 655"
     },
     {
       "id": "hn:https://weirdware.io/aurora/cyberpunk-performance.html",
@@ -1981,7 +2005,7 @@
       "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
       "publishedAt": "2026-12-19T01:31:44.000Z",
-      "excerpt": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 323 # Comments: 198"
+      "excerpt": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 341 # Comments: 212"
     },
     {
       "id": "planetmoney:https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning",
@@ -2284,7 +2308,7 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "publishedAt": "2026-12-18T23:17:24.000Z",
-      "excerpt": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 516 # Comments: 131"
+      "excerpt": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 524 # Comments: 137"
     },
     {
       "id": "venturesquare:https://www.venturesquare.net/1138612/",
@@ -2347,7 +2371,7 @@
       "title": "GTA VI Now Playable at 30 FPS on Linux",
       "url": "https://portwatch-vi.xyz/",
       "publishedAt": "2026-12-18T21:47:17.000Z",
-      "excerpt": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 570 # Comments: 488"
+      "excerpt": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 603 # Comments: 530"
     },
     {
       "id": "mk:https://www.mk.co.kr/news/economy/12238243",
@@ -2371,7 +2395,7 @@
       "title": "Muse Glimmer 1.5",
       "url": "https://dev.meta.ai/models/muse-glimmer",
       "publishedAt": "2026-12-18T21:24:54.000Z",
-      "excerpt": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 636 # Comments: 186"
+      "excerpt": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 652 # Comments: 190"
     },
     {
       "id": "nrn:https://www.nrn.com/menumasters-spotlight/inside-candace-nelson-s-journey-from-cupcakes-to-pizza-to-social-media-star",
@@ -2407,7 +2431,7 @@
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "publishedAt": "2026-12-18T20:56:56.000Z",
-      "excerpt": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 316 # Comments: 123"
+      "excerpt": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 324 # Comments: 124"
     },
     {
       "id": "hn:https://www.cockroachlabs.com/blog/source-code-protection/",
@@ -2419,7 +2443,7 @@
       "title": "New versions of CockroachDB are going to be closed source",
       "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
       "publishedAt": "2026-12-18T20:50:26.000Z",
-      "excerpt": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 403 # Comments: 245"
+      "excerpt": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 411 # Comments: 245"
     },
     {
       "id": "axios:https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
@@ -2443,7 +2467,7 @@
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
       "publishedAt": "2026-12-18T19:57:18.000Z",
-      "excerpt": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 360 # Comments: 106"
+      "excerpt": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 369 # Comments: 108"
     },
     {
       "id": "entrepreneur:https://www.entrepreneur.com/business-news/learn-the-simple-mental-hack-successful-people-use-to-boost-their-decision-making-and-leadership-skills",
@@ -3006,18 +3030,6 @@
       "imageUrl": "https://img.imbc.com/adams/Program/20263/134194093443196502.jpg"
     },
     {
-      "id": "axios:https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "The U.S. economy may not be in a recession, but the housing market is",
-      "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
-      "publishedAt": "2026-12-18T12:20:04.000Z",
-      "excerpt": "The housing market is getting even worse, ending the year in far rougher shape than anyone expected back in January. Why it matters: A thriving residential real estate market keeps the economy humming — right now, it's on mute. The latest: …"
-    },
-    {
       "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
       "sourceId": "bbg-econ",
       "sourceName": "Bloomberg Economics",
@@ -3151,18 +3163,6 @@
       "excerpt": "Decades before helming the Bank of Japan’s unprecedented campaign to normalize monetary policy, Kazuo Ueda studied the training regimens of gold-medal runners in the 1964 Tokyo Olympics."
     },
     {
-      "id": "axios:https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "How natural gas is gaining ground among Democrats",
-      "url": "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats",
-      "publishedAt": "2026-12-18T10:15:19.000Z",
-      "excerpt": "Affordability worries, the AI boom and Democrats' electoral gains in fossil fuel-producing states are boosting natural gas's political standing within the party. Why it matters: After years of growing opposition to fossil fuels , some Democ…"
-    },
-    {
       "id": "byline:https://byline.network/2026/12/18_29182773-2/",
       "sourceId": "byline",
       "sourceName": "바이라인네트워크",
@@ -3237,6 +3237,18 @@
       "audioUrl": "https://sphinx.acast.com/p/open/s/69ea8529d2febdbec932a7b2/e/6b136cb04ffd8682d0c38941/media.mp3",
       "durationSec": 487,
       "imageUrl": "https://assets.pippa.io/shows/69ea8529d2febdbec932a7b2/show-cover.jpg"
+    },
+    {
+      "id": "producthunt:https://www.producthunt.com/products/purrsuit-2",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Purrsuit",
+      "url": "https://www.producthunt.com/products/purrsuit-2",
+      "publishedAt": "2026-12-18T07:42:38.000Z",
+      "excerpt": "A cozy 3D cat-petting game you can play with friends Discussion | Link"
     },
     {
       "id": "wowtale:https://wowtale.net/2026/12/18/269934/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2599%2580%25ec%259a%25b0%25ed%2588%25ac%25ea%25b2%258c%25eb%258d%2594-%25ed%2581%2590%25eb%259d%25bc%25ed%258e%2584%25ec%258a%25a4-%25eb%2587%258c-%25ec%25b4%2588%25ec%259d%258c%25ed%258c%258c-%25ea%25b8%25b0%25ec%2588%25a0%25ec%259d%2584-%25ed%2594%25bc%25eb%25b6%2580%25eb%25a1%259c-%25ec%2598%25ae%25ea%25b8%25b4",
@@ -3611,6 +3623,18 @@
       "excerpt": "3대째 이어 온 건어물 가게의 원물을 베이커리와 스낵으로 다시 만든 삼일이 올해 처음 시행된 ‘소상공인 생활문화 혁신지원 사업’ 성과발표회에서 대상(중소벤처기업부 장관상)을 받았다. 지난 16일 충북 청주 오스코(OSCO)에서 열린 통합 성과발표회 IR 피칭 대회에는 전국 9개 권역에서 올라온 우수 소상공인이 참가했고, 삼일이 1위에 올랐다. 분야별 최우수상은 푸드 몽춘원, 뷰티 시카젠, 조향 론노, 홈&리빙 스니프컬쳐, 패션…"
     },
     {
+      "id": "producthunt:https://www.producthunt.com/products/drift-one-life",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Drift: One Life",
+      "url": "https://www.producthunt.com/products/drift-one-life",
+      "publishedAt": "2026-12-18T02:41:46.000Z",
+      "excerpt": "Play a whole life from inside the human body Discussion | Link"
+    },
+    {
       "id": "wowtale:https://wowtale.net/2026/12/18/269915/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=cj%25ed%258f%25ac%25eb%2594%2594%25ed%2594%258c%25eb%25a0%2589%25ec%258a%25a4-1750%25ec%2596%25b5-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598-%25ec%258b%25a0%25ea%25b7%259c-%25ec%2582%25ac%25ec%2597%2585-%25eb%25b0%258f-%25ed%2599%2595%25ec%259e%25a5%25ec%2597%2590-%25ed%2588%25ac%25ec%259e%2585",
       "sourceId": "wowtale",
       "sourceName": "와우테일",
@@ -3683,18 +3707,6 @@
       "excerpt": "투라인클라우드의 멀티클라우드 DaaS 플랫폼 하이퍼덱스가 GS인증 1등급을 받아 주요 솔루션 3종이 인증을 확보하고 공공·금융 시장 확대에 나선다."
     },
     {
-      "id": "producthunt:https://www.producthunt.com/products/revolte",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Revolte 2.0",
-      "url": "https://www.producthunt.com/products/revolte",
-      "publishedAt": "2026-12-18T02:10:14.000Z",
-      "excerpt": "Your always-on software factory. You approve what ships. Discussion | Link"
-    },
-    {
       "id": "wowtale:https://wowtale.net/2026/12/18/269912/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%258a%25a4%25ed%258f%25ac%25ec%25b8%25a0-%25ec%2584%25a0%25ec%25bc%2580%25ec%2596%25b4-%25ec%258d%25b8%25eb%25a8%25b8%25ec%259c%25a0%25eb%258b%2588%25eb%25b2%2584%25ec%258a%25a4-%25ec%2594%25a8%25ec%2597%2594%25ed%258b%25b0%25ed%2585%258c%25ed%2581%25ac%25eb%25a1%259c%25eb%25b6%2580%25ed%2584%25b0-%25ed%2588%25ac",
       "sourceId": "wowtale",
       "sourceName": "와우테일",
@@ -3730,18 +3742,6 @@
       "url": "https://www.platformer.news/7-predictions-for-2027/",
       "publishedAt": "2026-12-18T01:22:44.000Z",
       "excerpt": "PLUS: What I got right and wrong about 2026"
-    },
-    {
-      "id": "producthunt:https://www.producthunt.com/products/suzu-transcribe",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Suzu Transcribe",
-      "url": "https://www.producthunt.com/products/suzu-transcribe",
-      "publishedAt": "2026-12-18T01:10:03.000Z",
-      "excerpt": "Turn a song into sheet music for every instrument Discussion | Link"
     },
     {
       "id": "tc-startups:https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
