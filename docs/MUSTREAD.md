@@ -14,9 +14,16 @@
 
 ## 순서
 
-1. 최신 `main`을 받습니다 (`git pull --rebase origin main`). 06:30·18:30 GitHub Action이 `public/data/feed.json`을 갱신합니다.
-   GitHub 예약 실행은 늦거나 빠질 때가 있습니다. 피드가 갱신되지 않았어도 **기다리지 말고** 바로 쓰세요.
-   그때는 기사 목록이 오래됐으니 웹 검색 비중을 높여 오늘 소식을 직접 찾습니다.
+1. 최신 `main`을 받습니다 (`git pull --rebase origin main`).
+   **피드를 먼저 새로 받습니다.** GitHub 예약 실행은 3~6시간씩 늦어서(2026-12 실측) 06:41·18:41에는 거의 늘
+   7시간 넘게 지난 피드가 남아 있습니다. 직접 실행하면 1~2분이면 끝납니다.
+   - `public/data/feed.json`의 `generatedAt`이 2시간보다 오래됐으면 수집을 직접 실행합니다:
+     `gh api -X POST repos/seolyd/brief/actions/workflows/refresh.yml/dispatches -f ref=main`
+   - 그다음 `gh api "repos/seolyd/brief/actions/workflows/refresh.yml/runs?per_page=1" --jq '.workflow_runs[0].status'`가
+     `completed`가 될 때까지 20초 간격으로 확인하고(최대 5분), `git pull --rebase origin main`으로 새 피드를 받습니다.
+   - 실행이 거절되거나 5분 안에 끝나지 않으면 **더 기다리지 말고** 있는 피드로 쓰고, 웹 검색 비중을 높여
+     오늘 소식을 직접 찾습니다. 완료 보고에 그 사실을 한 줄 남깁니다.
+   - 세션에서 RSS 주소에 직접 접속하는 `npm run feed`는 쓰지 않습니다 — 세션 네트워크에서는 대부분 막혀 있습니다.
 2. **Biz.Brief**
    1. `node scripts/mustread-context.mjs <morning|evening>` — 첫 줄이 ALREADY_DONE이면 Biz는 건너뜁니다.
    2. 기사 목록을 출발점으로 **웹 검색과 웹 페이지 읽기로** 사실과 숫자를 확인합니다.
