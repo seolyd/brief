@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:48:13.890Z",
+  "generatedAt": "2026-12-25T09:02:47.289Z",
   "domains": [
     {
       "id": "local",
@@ -94,42 +94,6 @@
   ],
   "items": [
     {
-      "id": "kmib:https://www.kmib.co.kr/article/20261224501972",
-      "sourceId": "kmib",
-      "sourceName": "국민일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "김혜경 여사, 성탄 전야 환아·가족과 시간",
-      "url": "https://www.kmib.co.kr/article/20261224501972",
-      "publishedAt": "2026-12-25T14:39:02.000Z",
-      "excerpt": "김혜경 여사가 24일 서울대학교어린이병원에서 열린 크리스마스 희망 나눔 행사 ‘우리들의 메리 크리스마스’에 참석해 의료진과 함께 기념촬영을 하고 있다. 청와대 제공 이재명 대통령의 부인 김혜경 여사가 성탄절을 앞둔 24일 서울대학교어린이병원에서 열린 희망 나눔 행사 ‘우리들의 메리 크리스마스‘에 참석해 환아와 가족, 의료진을 격려하고 성탄의 기쁨을 나눴다고 안귀령 청와대 부대변인이 서면브리핑을 통해 밝혔다. 김 여사는 “매일 …"
-    },
-    {
-      "id": "kmib:https://www.kmib.co.kr/article/20261224501969",
-      "sourceId": "kmib",
-      "sourceName": "국민일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "국민연금, 내년 국내주식 비중 26.8% → 24.8%로 축소",
-      "url": "https://www.kmib.co.kr/article/20261224501969",
-      "publishedAt": "2026-12-25T14:37:54.000Z",
-      "excerpt": "국민일보DB 국민연금이 내년부터 국내주식의 전략적 자산배분(SAA) 허용범위를 기존 ±6%포인트에서 ±4%포인트로 축소한다. 내년 국내주식 목표비중이 20.8%인 점을 감안하면 SAA 허용 상단이 26.8%에서 24.8%로 2%포인트 낮아지는 것이다. 보건복지부는 24일 정부서울청사에서 정은경 장관 주재로 제9차 국민연금기금운용위원회(기금위)를 열고 이 같은 내용의 SAA 허용범위 조정안 등을 심의·의결해 내년 1월부터 적용한…"
-    },
-    {
-      "id": "kmib:https://www.kmib.co.kr/article/20261224501966",
-      "sourceId": "kmib",
-      "sourceName": "국민일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "36년 광화문 밝힌 ‘위로’⋯ “이 열두 글자 내거는 데 석달 고심”",
-      "url": "https://www.kmib.co.kr/article/20261224501966",
-      "publishedAt": "2026-12-25T14:37:19.000Z",
-      "excerpt": "주윤종 교보생명 브랜드홍보팀 과장이 지난 21일 서울 종로구 교보생명 본사의 광화문 글판에 적힌 ‘하얀 마음을 가지게 해주세요’를 가리키며 웃고 있다. 광화문글판팀 업무를 하는 주 과장은 “글판의 문장을 끝까지 데려다 주는 건 시민들”이라고 말했다. 권현구 기자 ‘하얀 마음을 가지게 해주세요.’ 올 겨울 서울 종로구 교보생명 본사 외벽에 적힌 글귀다. 조해주 시인의 시 ‘음각’에서 따왔다. 눈발이 흩날리는 숲을 배경으로 한 아…"
-    },
-    {
       "id": "kmib:https://www.kmib.co.kr/article/20261224501926",
       "sourceId": "kmib",
       "sourceName": "국민일보",
@@ -214,196 +178,727 @@
       "excerpt": "선한 청지기가 아닌 청진기이다. 흰 가운을 입고 국경을 넘어 생명의 곁을 지켜온 내과 전문의 박용준 글로벌케어 이사장의 인생 기록이다. 1997년 한국형 국경없는 의사회를 꿈꾸며 국제의료 NGO 글로벌케어를 창립해 30년 넘게 전쟁 재난 가난으로 신음하는 지구촌 이웃들의 곁을 지켰다. 1994년 아프리카 르완다 내전 당시 대규모 난민 사태를 마주하면서 청진기를 들고 붉은 흙먼지 가득한 고통의 현장으로 향하기 시작한 것이 그의 …"
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/economy/consumer/1293674.html",
+      "id": "kmib:https://www.kmib.co.kr/article/20261224501863",
+      "sourceId": "kmib",
+      "sourceName": "국민일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[새로 나온 책] 성서와 권력",
+      "url": "https://www.kmib.co.kr/article/20261224501863",
+      "publishedAt": "2026-12-25T11:27:01.000Z",
+      "excerpt": "‘예언자적 상상력’(1978)으로 널리 알려진 세계적 구약학자 월터 브루그만(1933~2025)은 성서 주해를 렌즈 삼아 현대사회를 분석했다. 원서는 파워(power·권력)의 첫 글자를 소문자로 써서 땅의 권세(power)를, 대문자 P를 써서 하나님의 권능(Power)을 구별했다. 책은 세 부분으로 구성됐다. 먼저 바로가 지배하던 에굽과 솔로몬의 왕정 같은 고대 제국에 비춰 억압하는 권력을 본다. 그리고 권력자에 맞서는 저항…"
+    },
+    {
+      "id": "kmib:https://www.kmib.co.kr/article/20261224501862",
+      "sourceId": "kmib",
+      "sourceName": "국민일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "한국 출판계 묵묵히 지켜 온 주역들 특별상",
+      "url": "https://www.kmib.co.kr/article/20261224501862",
+      "publishedAt": "2026-12-25T11:26:54.000Z",
+      "excerpt": "‘국민일보 올해의 책’은 11주년을 맞아 한국 기독교 출판계를 묵묵히 지탱해 온 주역들을 격려하기 위해 특별상 4개 부문을 신설했다. 출판문화 공헌상은 생명의말씀사에 돌아갔다. 1953년 창립 이래 70여년간 성경과 신학·신앙 분야 양서를 꾸준히 펴내며 한국 기독교 출판의 토대를 다진 공로를 인정받았다. 편집자상은 민경찬 비아 편집장이 가장 많은 추천을 받았다. 서로북스 대표 민대홍 서로교회 목사는 “몇 해 앞을 내다보는 출간…"
+    },
+    {
+      "id": "kmib:https://www.kmib.co.kr/article/20261224501856",
+      "sourceId": "kmib",
+      "sourceName": "국민일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "책들은 세상과의 소통, 영적 성숙을 얘기했다",
+      "url": "https://www.kmib.co.kr/article/20261224501856",
+      "publishedAt": "2026-12-25T11:26:51.000Z",
+      "excerpt": "게티이미지뱅크 ‘2026 제11회 국민일보 올해의 책’ 부문별 선정작 5권에는 탈종교화와 인공지능(AI) 확산의 파고 속에서도 성경 본문을 정직하게 탐구하고 세상과 진솔하게 소통하며 신앙의 내적 씨름을 외면하지 않는 책들이 고루 이름을 올렸다. ‘목회·신학(국내)’ 부문 선정작은 권수경 목사의 ‘ 황금률 ’(야다북스)이다. 예수 그리스도의 황금률을 신학과 인문학의 경계 위에서 밀도 있게 탐구하며 무너진 시대의 윤리를 복원할 대…"
+    },
+    {
+      "id": "hani:https://www.hani.co.kr/arti/opinion/editorial/1293721.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "웨어러블 기기 시장 주춤하는데 스마트 링·안경은 성장",
-      "url": "https://www.hani.co.kr/arti/economy/consumer/1293674.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "[사설] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 활력 살릴 대책 절실",
+      "url": "https://www.hani.co.kr/arti/opinion/editorial/1293721.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/international/international_general/1293673.html",
+      "id": "hani:https://www.hani.co.kr/arti/international/international_general/1293720.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "잘못 걸린 전화 한 통이 만든 71년…올해도 출동한 ‘노라드 산타 추적’",
-      "url": "https://www.hani.co.kr/arti/international/international_general/1293673.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "“계속 엔진을 만듭시다”…‘70년 라이벌’ 도요타-닛산은 왜 손 잡으려하나",
+      "url": "https://www.hani.co.kr/arti/international/international_general/1293720.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/politics/assembly/1293672.html",
+      "id": "hani:https://www.hani.co.kr/arti/society/society_general/1293719.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어”",
-      "url": "https://www.hani.co.kr/arti/politics/assembly/1293672.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "[속보] 서울 송파구 빌라 화재…2명 병원 이송, 20여명 옥상 대피",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1293719.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/sports/soccer/1293671.html",
+      "id": "hani:https://www.hani.co.kr/arti/society/society_general/1293718.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "토트넘 히샤를리송, 새해 첫날 튀르키예 트라브존스포르 합류",
-      "url": "https://www.hani.co.kr/arti/sports/soccer/1293671.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "“극우” “멸공” 대학가 학생총회 돌발 혐오 발언…‘취지 퇴색’ 우려",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1293718.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/international/america/1293670.html",
+      "id": "hani:https://www.hani.co.kr/arti/international/america/1293717.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "트럼프 “쿠바 군사행동, 2주 안에 판단”…계속되는 공습 저울질",
-      "url": "https://www.hani.co.kr/arti/international/america/1293670.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "트럼프 ‘대중 반도체 수출통제법’ 서명 예고…중국 “반드시 반격” 다짐",
+      "url": "https://www.hani.co.kr/arti/international/america/1293717.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/culture/music/1293669.html",
+      "id": "hani:https://www.hani.co.kr/arti/sports/sports_general/1293716.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
-      "url": "https://www.hani.co.kr/arti/culture/music/1293669.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "성탄절 ‘더 식스’서 사발렌카에 패한 오사카 “길거리 떡볶이 먹어보고 싶다”",
+      "url": "https://www.hani.co.kr/arti/sports/sports_general/1293716.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/economy/economy_general/1293668.html",
+      "id": "hani:https://www.hani.co.kr/arti/politics/politics_general/1293715.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
-      "url": "https://www.hani.co.kr/arti/economy/economy_general/1293668.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "민주 “한은 노조, 지키려는 게 독립성인가 소재지인가”…세종 이전 반대 비판",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1293715.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/society/health/1293667.html",
+      "id": "hani:https://www.hani.co.kr/arti/society/ngo/1293714.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "5초에 4m 못 걷는 노인, 장기요양 수급자 될 가능성 4.2배 높다",
-      "url": "https://www.hani.co.kr/arti/society/health/1293667.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "12월26일 알림",
+      "url": "https://www.hani.co.kr/arti/society/ngo/1293714.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/area/gangwon/1293666.html",
+      "id": "hani:https://www.hani.co.kr/arti/society/obituary/1293713.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "성탄절 전날 면허취소 수준 음주운전…중앙선 넘어 오토바이 운전자 숨져",
-      "url": "https://www.hani.co.kr/arti/area/gangwon/1293666.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "12월26일 궂긴 소식",
+      "url": "https://www.hani.co.kr/arti/society/obituary/1293713.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/area/capital/1293665.html",
+      "id": "hani:https://www.hani.co.kr/arti/area/honam/1293712.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "경기북부 대학들도 ‘조희대 탄핵소추’ 학생총회 추진",
-      "url": "https://www.hani.co.kr/arti/area/capital/1293665.html",
-      "publishedAt": "2026-12-25T02:48:12.196Z",
+      "title": "“크게 인사하던 애들인데”…성탄절 화마에 허망하게 떠난 장흥 3남매",
+      "url": "https://www.hani.co.kr/arti/area/honam/1293712.html",
+      "publishedAt": "2026-12-25T09:02:44.419Z",
       "excerpt": ""
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202612251145011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
+      "id": "venturesquare:https://www.venturesquare.net/1140006/",
+      "sourceId": "venturesquare",
+      "sourceName": "벤처스퀘어",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[2026 연말특집] 성장률 3.9%를 내다본 정부, 혁신기업에 거는 기대는… 2027년 경제정책방향으로 읽는 스타트업의 기회",
+      "url": "https://www.venturesquare.net/1140006/",
+      "publishedAt": "2026-12-25T09:00:51.000Z",
+      "excerpt": "정부가 2027년 경제성장률을 3.9%로 전망하고 미래 성장산업 육성과 창업·벤처기업의 성장 지원을 강화한다. 모태펀드 존속기간 10년 연장, 1조8000억원 이상의 벤처 전용펀드 조성, 투자형 R&D 도입 등 장기적인 자본 공급 기반을 마련한다. 규제기관 입증책임제와... The post [2026 연말특집] 성장률 3.9%를 내다본 정부, 혁신기업에 거는 기대는… 2027년 경제정책방향으로 읽는 스타트업의 기회 appear…"
+    },
+    {
+      "id": "techinasia:https://www.techinasia.com/active-investors-koreas-startups",
+      "sourceId": "techinasia",
+      "sourceName": "Tech in Asia",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "These are the most active investors in Korea’s startups",
+      "url": "https://www.techinasia.com/active-investors-koreas-startups",
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "excerpt": "Which investors are writing the most checks to Korea-based startups?"
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909860",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "포켓몬 카드 840장 4000만원어치 훔친 20대 2명 집유",
-      "url": "https://www.khan.co.kr/article/202612251145011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:45:01.000Z",
-      "excerpt": "포켓몬 카드. 연합뉴스매장으로 운반될 예정이던 4000만원 상당의 포켓몬스터 카드를 훔친 20대 아르바이트생 2명이 징역형 집행유예를 선고받았다.25일 법조계에 따르면 부산지법 형사 13단독 김부성 판사는 특수절도 혐의로 기소된 20대 남성 A씨와 B씨에게 각각 징역 6개월에 집행유예 2년을 선고하고 사회봉사 80시간을 명령했다.A씨 등은 지난 7월 13일···"
+      "title": "[속보] 송파구 다세대주택서 불…\"다량 연기 발생\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909860",
+      "publishedAt": "2026-12-25T08:59:00.000Z",
+      "excerpt": "▲ 옥상으로 대피한 주민들오늘 오후 4시 30분쯤 서울 송파구의 한 빌라에서 불이 났습니다.소방 당국은 대응 1단계를 발령하고 화재를…"
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202612251145001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
+      "id": "donga:https://www.donga.com/news/Culture/article/all/20261225/135267504/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "대구, 내년 하수도 정비에 1736억원 투입···빗물·생활하수 분리에 958억원",
-      "url": "https://www.khan.co.kr/article/202612251145001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:45:00.000Z",
-      "excerpt": "대구시 산격청사 전경. 대구시 제공대구시는 내년도 1736억원을 투입해 하수도 기반시설 확충 및 정비 사업을 대대적으로 추진한다고 25일 밝혔다.빗물(우수)과 생활하수(오수)를 나누는 ‘우·오수 분류화 사업’에는 958억원이 쓰인다. 이는 민선 9기 공약으로 하수도정비기본계획에 따라 단계적으로 추진된다.시는 내년에 간선관로 9곳과 지선관로 24곳을 대상으로···"
+      "title": "‘지능을 구독하는’ 시대 부와 권력은 어디로 가나",
+      "url": "https://www.donga.com/news/Culture/article/all/20261225/135267504/1",
+      "publishedAt": "2026-12-25T08:58:52.000Z",
+      "excerpt": "월요일 아침, AI가 몇 분 만에 만든 보고서가 책상에 올라온다. 겉보기엔 흠잡을 데가 없다. 그런데 숫자의 기준이 페이지마다 다르고, 고객 앞에서 이 보고서를 설명하고 책임질 사람이 없다. 회사는 AI로 생산성을 높이라고 다그친다. 막상 직원이 AI 덕에 일을 빨리 끝내면 목표량을 늘리거나 감원을 검토한다. 구독료 청구서는 달마다 늘어나지만, 이게 이득인지, 한번 발을 들이면 빠져나올 수는 있는지 판단이 서지 않는다.전호겸의…"
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225029300051",
+      "id": "donga:https://www.donga.com/news/People/article/all/20261225/135267536/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[부고]임형욱 교촌에프앤비 상무 빙모상",
+      "url": "https://www.donga.com/news/People/article/all/20261225/135267536/1",
+      "publishedAt": "2026-12-25T08:55:57.000Z",
+      "excerpt": "▲오효님씨 별세(향년 89세). 변승호·용철·윤하·희·준영씨 모친상, 이점숙씨 시모상, 김영대·김광열·임형욱(교촌에프앤비 커뮤니케이션본부장 상무)씨 빙모상, 변지은씨 조모상, 김원형·김혜련·김하영·김인·김진·임지우씨 외조모상=24일(목), 스카이장례식장(광주 광산구 북문대로 603) 203호실, 발인 26일(토) 오전 8시 30분, 장지 전라남도 장성군 북일면 선영."
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Inter/article/all/20261225/135267529/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "안성탕면에 죽순 넣는 조리법 유행…대만 마트서 죽순 ‘품절 사태’",
+      "url": "https://www.donga.com/news/Inter/article/all/20261225/135267529/1",
+      "publishedAt": "2026-12-25T08:54:39.000Z",
+      "excerpt": "한국 라면 안성탕면에 어린 죽순 통조림을 넣어 끓이는 조리법이 대만 사회관계망서비스(SNS)에서 화제를 모으고 있다. 최근 대만 매체 이티투데이에 따르면, 대만 네티즌들 사이에서는 안성탕면을 끓일 때 어린 죽순 통조림 반 캔을 넣는 조리법이 공유되고 있다. 직접 조리해 본 이들은 안성탕면과 죽순의 조합이 의외로 잘 어울린다고 평가했다. 죽순을 넣으면 국물이 달콤하면서도 향긋해진다는 반응이다.한 네티즌은 SNS에 “이 레시피를 …"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225046451054",
       "sourceId": "yna-local",
       "sourceName": "연합뉴스 전국",
       "domain": "local",
       "lang": "ko",
       "kind": "article",
-      "title": "허가 없이 부산 오륙도 해상서 수중 레저…40대 남성 적발",
-      "url": "https://www.yna.co.kr/view/AKR20261225029300051",
-      "publishedAt": "2026-12-25T02:41:59.000Z",
-      "excerpt": "(부산=연합뉴스) 차근호 기자 = 부산해양경찰서는 허가가 필요한 해역에서 무단으로 수중 레저활동을 한 40대 남성 A씨를 해상교통안전법 위반으로..."
+      "title": "'성탄절 참변' 장흥 주택화재로 어린이 세 남매 사망(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261225046451054",
+      "publishedAt": "2026-12-25T08:53:56.000Z",
+      "excerpt": "(장흥=연합뉴스) 정회성 정다움 민현기 기자 = 성탄절인 25일 한낮 전남광주 장흥의 한 주택에서 불이 나 어린 남매 3명이 모두 숨지는 안타까..."
     },
     {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909604",
+      "id": "donga:https://www.donga.com/news/Society/article/all/20261225/135267516/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[속보]송파구 다세대 주택서 불… “다량 연기 발생”",
+      "url": "https://www.donga.com/news/Society/article/all/20261225/135267516/1",
+      "publishedAt": "2026-12-25T08:46:00.000Z",
+      "excerpt": "25일 오후 서울 송파구 삼전동의 한 다세대주택에서 화재가 발생해 소방당국이 대응 1단계를 발령하고 진화 및 구조 작업을 벌이고 있다.소방당국에 따르면 이날 오후 4시 26분께 화재 신고가 접수됐고 소방당국은 약 20여 분 만인 오후 4시 48분께 관할 소방서의 인력과 장비를 총동원하는 대응 1단계를 발령했다.화재 현장에서 짙은 연기가 치솟았고 송파구는 오후 5시 13분께 “다량의 연기가 발생하고 있으니 인근 주민들은 주의하기…"
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12243050",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“노후, 지방 살며 월 463만원 받는다”…새해부터 주택연금 ‘확’ 바뀐다 [배짱 편한 은퇴]",
+      "url": "https://www.mk.co.kr/news/economy/12243050",
+      "publishedAt": "2026-12-25T08:45:08.000Z",
+      "excerpt": "새해 ‘전월세 안심신탁·주택연금 연계’ 주목 ‘62세 은퇴자’ 10명 중 6명 노후 재원 부족은퇴를 앞둔 중장년층 사이에서 ‘노후 파산’에 대한 불안감이 커지고 있다. 62세에 은.."
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Inter/article/all/20261225/135267475/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "이스라엘 총리, 美 민주당 지도부와 통화…“관계 복원 모색”",
+      "url": "https://www.donga.com/news/Inter/article/all/20261225/135267475/1",
+      "publishedAt": "2026-12-25T08:40:20.000Z",
+      "excerpt": "팔레스타인 긴장 완화 기대를 모으고 있는 가디 아이젠코트 이스라엘 신임 총리가 미국 의회를 장악하는 민주당과 맺는 관계를 재정립하기 위해 하킴 제프리스 하원의장 내정자와 척 슈머 상원 다수당 원내대표 내정자와 통화했다.CNBC와 US 뉴스에 따르면 미국 하원과 상원 민주당 수뇌부는 25일(현지시간) 아이젠코트 총리와 각각 전화회담을 가졌다민주당 지도부 대변인은 세 사람은 이스라엘이 점령한 요르단강 서안지구와 가자지구 상황에 관…"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Society/article/all/20261225/135267472/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "성탄절 제주 강풍에 항공편 39편 결항·59편 지연…피해 신고 잇따라",
+      "url": "https://www.donga.com/news/Society/article/all/20261225/135267472/1",
+      "publishedAt": "2026-12-25T08:40:08.000Z",
+      "excerpt": "성탄절인 25일 제주에 강풍이 몰아치면서 항공편 98편이 결항하거나 지연되고 나무가 쓰러지는 등 피해가 잇따르고 있다.한국공항공사 제주공항에 따르면 이날 제주국제공항을 오가는 국내선 33편(도착 23편·출발 10편)과 국제선 6편(도착 3편·출발 3편) 등 총 39편이 결항했다.국내선 57편(도착 33편·출발 24편)과 국제선 2편(도착 1편·출발 1편) 등 59편은 운항이 지연됐다.재난안전대책본부 비상 1단계를 가동한 제주도…"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261203196269007",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[프로배구 중간순위] 25일",
+      "url": "https://www.yna.co.kr/view/AKR20261203196269007",
+      "publishedAt": "2026-12-25T08:38:37.000Z",
+      "excerpt": "◇ 남자부"
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251735001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "한성숙, 송파구 화재에 “가용 소방력·장비 총동원” 긴급지시",
+      "url": "https://www.khan.co.kr/article/202612251735001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T08:35:00.000Z",
+      "excerpt": "한성숙 국무총리가 24일 세종시 정부세종청사에서 제43차 국가지식재산위원회를 주재하고 있다. 연합뉴스한성숙 국무총리는 25일 송파구 다세대주택 화재와 관련해 “소방청은 가용 소방력과 장비를 총동원해 화재진압 및 인명구조에 최선을 다할 것”이라고 긴급 지시했다.한 총리는 “행정안전부, 경찰청, 지방정부 등 관계기관은 화재로 인한 주민대피 및 구호조치에 만전을···"
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12243035",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "경제 3.8% 성장해도 고용창출 뚝",
+      "url": "https://www.mk.co.kr/news/economy/12243035",
+      "publishedAt": "2026-12-25T08:34:01.000Z",
+      "excerpt": "반도체 호황에 정부의 올해 국내총생산(GDP) 증가율 전망이 최근 3.0%에서 3.8%로 부쩍 높아졌지만 경제 성장에 따른 고용 창출 능력은 8년 만에 최저 수준으로 낮아진 것으로.."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225044551073",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "日, 17개 성장전략 사업에 5년간 민관 160조엔 투자 계획 확정(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261225044551073",
+      "publishedAt": "2026-12-25T08:33:36.000Z",
+      "excerpt": "(도쿄=연합뉴스) 이도연 특파원 = 일본 정부가 향후 5년간 반도체·피지컬 인공지능(AI)을 포함한 17개 성장 전략 사업에 민관을 합쳐 약 1..."
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12243020",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[단독] \"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
+      "url": "https://www.mk.co.kr/news/economy/12243020",
+      "publishedAt": "2026-12-25T08:32:38.000Z",
+      "excerpt": "# SK하이닉스 하반기 신입사원 공개 채용 합격자 명단에 현대차 계열 6년 차 대리급 직원이 포함된 것으로 파악됐다. 한 분야에서 장기간 경력을 쌓은 직원이 사내 경력을 포기하고 .."
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Society/article/all/20261225/135267463/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[속보]송파구 다세대 주택서 불… “다량 연기 발생”",
+      "url": "https://www.donga.com/news/Society/article/all/20261225/135267463/1",
+      "publishedAt": "2026-12-25T08:32:16.000Z",
+      "excerpt": "송파구 다세대 주택서 불… “다량 연기 발생”"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225050200109",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "우크라 공격에 파손된 크림대교서 차량 통행 일부 재개",
+      "url": "https://www.yna.co.kr/view/AKR20261225050200109",
+      "publishedAt": "2026-12-25T08:32:06.000Z",
+      "excerpt": "(로마=연합뉴스) 민경락 특파원 = 우크라이나의 공격으로 파손된 크림대교가 복구돼 차량 통행이 일부 재개됐다고 러시아 당국이 밝혔다."
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225050600001",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "韓총리, 송파구 화재에 \"가용 소방력·장비 총동원\" 긴급지시",
+      "url": "https://www.yna.co.kr/view/AKR20261225050600001",
+      "publishedAt": "2026-12-25T08:31:43.000Z",
+      "excerpt": "(서울=연합뉴스) 홍지인 기자 = 한성숙 국무총리는 25일 송파구 다세대주택 화재와 관련해 \"소방청은 가용 소방력과 장비를 총동원해 화재진압 및..."
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251729001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[속보]송파구 다세대주택 화재…“다량의 연기 발생”",
+      "url": "https://www.khan.co.kr/article/202612251729001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T08:29:00.000Z",
+      "excerpt": "속보25일 오후 4시26분쯤 서울 송파구 삼전동 한 다세대 주택에서 불이 나 소방 당국이 진화 중이다.송파구는 안전문자를 통해 “다세대 주택에서 화재 사고가 발생했다”며 “다량의 연기가 발생하고 있으니 인근 주민들은 주의하라”고 공지했다.한성숙 국무총리는 이날 “소방청은 가용 소방력과 장비를 총동원해 화재진압 및 인명구조에 최선을 다할 것”이라고 긴급 지시···"
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251725001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "제주, 강풍에 항공기 무더기 결항···제주도 비상 1단계 가동",
+      "url": "https://www.khan.co.kr/article/202612251725001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T08:25:00.000Z",
+      "excerpt": "제주공항, 급변풍·강풍으로 운항 차질대한항공 오후 4시45분부터 전편 결항시설물 피해도 잇따라···산지엔 대설주의보제주공항 내 항공기들. 경향신문 자료사진25일 제주에 강풍이 불면서 다른 지역을 오가는 항공편이 무더기 결항하는 등 운항에 차질이 빚어지고 있다.한국공항공사 제주공항은 이날 공항에 급변풍과 강풍이 이어지면서 오후 5시 기준 제주를 오가는 항공기···"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225049000056",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "제주에 또 강풍 '부러지고 떨어지고'…항공편 무더기 결항",
+      "url": "https://www.yna.co.kr/view/AKR20261225049000056",
+      "publishedAt": "2026-12-25T08:19:51.000Z",
+      "excerpt": "(제주=연합뉴스) 김호천 기자 = 제주도에 강풍 특보가 발효돼 곳곳에서 피해가 발생하고 있다."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225049400009",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "온몸이 흰 중국 희귀 판다, 야생서 9살까지 생존…\"놀라운 일\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225049400009",
+      "publishedAt": "2026-12-25T08:16:46.000Z",
+      "excerpt": "(서울=연합뉴스) 김아람 기자 = 중국에서 세계 최초로 발견된 온몸이 흰색인 자이언트판다가 야생에서 성체로 성장한 사실이 확인됐다고 영국 일간 ..."
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12243001",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[표] 외국환율고시표",
+      "url": "https://www.mk.co.kr/news/economy/12243001",
+      "publishedAt": "2026-12-25T08:15:33.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12242997",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "공공기관 2차 이전 발표했지만 지원법 늦어져 '고용공백' 우려",
+      "url": "https://www.mk.co.kr/news/economy/12242997",
+      "publishedAt": "2026-12-25T08:15:31.000Z",
+      "excerpt": "정부가 내년 하반기부터 공공기관 174곳의 지방 이전에 착수하지만, 지원에 대한 법적 기반이 준비되지 않아 고용 공백이 생길 수 있다는 우려의 목소리가 나온다. 25일 정부와 국회.."
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12242998",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "AI 해킹에 잇단 정보유출 … 사이버보험 찾는 기업 급증",
+      "url": "https://www.mk.co.kr/news/economy/12242998",
+      "publishedAt": "2026-12-25T08:15:31.000Z",
+      "excerpt": "인공지능(AI)을 악용한 해킹으로 개인정보 유출 사고가 잇따르면서 기업들의 사이버보험 가입이 늘어난 것으로 나타났다. 25일 보험업계에 따르면 올 들어 11월까지 삼성화재·현대해상.."
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12242995",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "카드사 중금리대출 늘리니 고신용자 금리만 올랐다",
+      "url": "https://www.mk.co.kr/news/economy/12242995",
+      "publishedAt": "2026-12-25T08:15:30.000Z",
+      "excerpt": "정부의 포용금융 확대 기조에 따라 카드사들이 중·저신용자 대상 대출을 늘리면서 고신용자의 카드론 금리는 오르고 저신용자의 금리는 떨어지는 현상이 나타나고 있다. 정책에 발맞춰 상대.."
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12242996",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "\"은행·증권 시너지 높이고 AI·보안 강화\"",
+      "url": "https://www.mk.co.kr/news/economy/12242996",
+      "publishedAt": "2026-12-25T08:15:30.000Z",
+      "excerpt": "5대 금융그룹(KB·신한·하나·우리·NH농협금융)이 자본시장 강화와 디지털자산 선점, 인공지능 전환(AX), 포용금융에 초점을 맞춘 인사를 단행했다. 머니무브와 인공지능(AI) 에.."
+    },
+    {
+      "id": "mk:https://www.mk.co.kr/news/economy/12242994",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "정기예금 1200조 돌파 속 만기짧은 상품 비중 늘어",
+      "url": "https://www.mk.co.kr/news/economy/12242994",
+      "publishedAt": "2026-12-25T08:15:29.000Z",
+      "excerpt": "국내 예금은행의 정기예금 잔액이 1200조원을 넘어서며 역대 최대치를 기록했다. 반면 만기 1년 이상 정기예금이 차지하는 비중은 크게 낮아졌다. 금리 상승기에 자금을 짧게 운용하려.."
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251709001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "장동혁, 성탄절에도 ‘조희대 탄핵 기각’ 도보 투쟁…당내 시선은 한동훈 가처분 결과에",
+      "url": "https://www.khan.co.kr/article/202612251709001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T08:09:00.000Z",
+      "excerpt": "장동혁 국민의힘 대표가 성탄절인 25일 조희대 대법원장 탄핵 기각을 촉구하는 도보 투쟁을 이틀째 이어갔다. 장 대표는 대여 공세에 총력을 기울이고 있지만, 당내 시선은 다음달 결과가 나올 것으로 보이는 한동훈 무소속 의원의 제명 효력정지 가처분 신청 결과에 쏠려 있다. 한 의원이 당원 신분을 회복하면 비당권파에선 장 대표 퇴진 목소리가 더 커질 것이란 전망···"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Politics/article/all/20261225/135267384/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "‘민주당 비방 포스터-尹 지지 영상’ 이광우 전 경호본부장, 해임 소송 1심 패소",
+      "url": "https://www.donga.com/news/Politics/article/all/20261225/135267384/1",
+      "publishedAt": "2026-12-25T08:09:00.000Z",
+      "excerpt": "제22대 국회의원 선거 기간 중 부하 직원들에게 당시 야당과 그 소속 정치인을 비방하는 포스터, 윤석열 전 대통령 지지 영상을 전파하라고 지시해 해임된 이광우 전 대통령경호처 경호본부장이 해임처분취소 소송 1심에서 패소했다. 25일 법조계에 따르면 서울행정법원 행정6부(부장판사 나진이)는 지난달 20일 이 전 본부장이 대통령경호처장을 상대로 낸 소송에서 원고 패소 판결을 내렸다.이 전 본부장은 총선 기간이던 2024년 4월 영…"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225048600051",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "부산 해운대서 택시 사고…탑승자·보행자 등 8명 부상",
+      "url": "https://www.yna.co.kr/view/AKR20261225048600051",
+      "publishedAt": "2026-12-25T08:08:24.000Z",
+      "excerpt": "(부산=연합뉴스) 차근호 기자 = 25일 오후 3시 46분께 부산 해운대구 우동에서 택시가 전봇대와 보행자를 들이받은 것으로 추정되는 사고가 발..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225049300089",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225049300089",
+      "publishedAt": "2026-12-25T08:08:15.000Z",
+      "excerpt": "(상하이=연합뉴스) 차병섭 특파원 = 중국 반도체·인공지능(AI) 산업을 겨냥한 미국의 '수출통제 현대화법'과 관련, 중국 관영매체가 \"중국의 ..."
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225048400054",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "전남광주 서남 정치권 \"수협중앙회, 목포로 이전해야\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225048400054",
+      "publishedAt": "2026-12-25T08:07:18.000Z",
+      "excerpt": "(목포=연합뉴스) 장덕종 기자 = 전남광주 서남권 국회의원을 비롯해 지역 정치권은 25일 2차 공공기관 이전으로 전남광주 지역에 오는 수협중앙회..."
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251707001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[사설]10년 전보다 쪼그라든 30대 순자산, 이래도 구조개혁 머뭇거릴텐가",
+      "url": "https://www.khan.co.kr/article/202612251707001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T08:07:00.000Z",
+      "excerpt": "남산에서 빌라와 아파트단지. 김정근기자2024년 기준 우리사회 30대 가구의 순자산이 2016년 당시 30대 보다 적은 것으로 나타났다. 전체 세대중 8년의 시차를 두고 비교했을 때 평균 순자산이 감소한 연령대는 30대가 유일했다. 경제가 성장해도 자산·소득 불평등의 심화로 앞선 세대보다 뒷 세대가 가난해지는 암울한 구조가 통계로 확인되고 있는 것이다. 더···"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Politics/article/all/20261225/135266826/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“한미 동맹 강화-北비핵화 공동 목표”…루비오-임웅순 첫 통화 내용 공개",
+      "url": "https://www.donga.com/news/Politics/article/all/20261225/135266826/1",
+      "publishedAt": "2026-12-25T08:06:00.000Z",
+      "excerpt": "미국 국무부가 24일(현지시간) 마코 루비오 미 국무장관과 임웅순 외교장관의 첫 통화 내용을 알리는 보도자료에서 ‘한미동맹 현대화’를 부각했다. 반면 한국이 강조한 안보협의 등 한미 정상회담 공동설명자료(JFS)의 구체적 이행과 임 장관의 1월 방미 관련 언급은 없었다.미 국무부는 한미 외교장관 통화 다음 날인 이날 보도자료를 내고 “양 장관은 동맹 강화와 현대화, 일본과의 3국 협력 심화, 공동목표인 북한의 비핵화를 포함한 …"
+    },
+    {
+      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261225047800001",
+      "sourceId": "yna-econ",
+      "sourceName": "연합뉴스 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+      "publishedAt": "2026-12-25T08:01:33.000Z",
+      "excerpt": "(서울=연합뉴스) 오규진 기자 = 더불어민주당은 25일 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련, \"누구를 향해, 무엇을 지..."
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225048000053",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "\"성탄절 큰 선물\"…비번 경찰관, 버스 기사 심폐소생술로 살려",
+      "url": "https://www.yna.co.kr/view/AKR20261225048000053",
+      "publishedAt": "2026-12-25T08:01:24.000Z",
+      "excerpt": "(경산=연합뉴스) 김현태 기자 = 비번인 경찰관이 달리던 시내버스에서 의식을 잃은 버스 운전기사를 발견하고 심폐소생술(CPR)을 실시해 생명을 ..."
+    },
+    {
+      "id": "sidehustle:https://shows.acast.com/side-hustle-school/episodes/ep-3646-qa-is-it-okay-to-use-squarespace-for-my-new-website",
+      "sourceId": "sidehustle",
+      "sourceName": "Side Hustle School",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "episode",
+      "title": "Ep. 3646 - Q&A: “Is it okay to use SquareSpace for my new website?”",
+      "url": "https://shows.acast.com/side-hustle-school/episodes/ep-3646-qa-is-it-okay-to-use-squarespace-for-my-new-website",
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "excerpt": "This listener is getting ready to start his project, but is wondering about which website platform to choose. He’d like to use SquareSpace—is that a good idea? Side Hustle School features a new episode EVERY DAY, featuring detailed case stu…",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/69ea8529d2febdbec932a7b2/e/6b1f40f40697b48301a1c795/media.mp3",
+      "durationSec": 278,
+      "imageUrl": "https://assets.pippa.io/shows/69ea8529d2febdbec932a7b2/show-cover.jpg"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225047900054",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "진도 해역서 대형화물선 2척 충돌…벙커C유 해상 누출(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261225047900054",
+      "publishedAt": "2026-12-25T07:58:15.000Z",
+      "excerpt": "(진도=연합뉴스) 조근영 장덕종 정회성 정다움 민현기 기자 = 전남광주 진도 해상에서 대형 화물선끼리 충돌해 선박에 저장된 벙커C유 일부가 해상..."
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251653001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "에볼라 덮친 민주콩고에 홍수까지…최소 115명 사망",
+      "url": "https://www.khan.co.kr/article/202612251653001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T07:53:00.000Z",
+      "excerpt": "24일(현지시간) 콩고민주공화국 수도 킨샤사에서 홍수로 인해 산사태가 발생하며 파손된 주택들의 모습. AP연합뉴스콩고민주공화국(민주콩고)의 수도 킨샤사에서 며칠 간 이어진 홍수로 최소 115명이 사망했다고 24일(현지시간) 당국이 밝혔다. 에볼라 확산으로 7000명 가까이 숨지면서 감염병과 사투를 벌이는 와중에 자연재해가 발생하면서 주민들의 피해가 커지고 ···"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Economy/article/all/20261225/135266522/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "관세청, 세관 신고 웹사이트 해킹…여행객 약 86만 명 개인 정보 유출",
+      "url": "https://www.donga.com/news/Economy/article/all/20261225/135266522/1",
+      "publishedAt": "2026-12-25T07:49:00.000Z",
+      "excerpt": "국내에 들어오는 입국자가 스마트폰 등으로 휴대품을 신고하는 관세청 여행자 휴대품 세관 신고 웹사이트가 해킹돼 약 86만 명의 이름, 생년월일, 여권번호 일부 등이 대거 유출되는 사고가 발생했다. 관세청은 22일 여행자 휴대품 세관 신고 웹에 인공지능(AI)을 쓴 해킹으로 판단되는 비정상적인 접근을 확인하고 즉시 긴급 차단 보안 조치를 실시했다고 25일 밝혔다.이번 해킹에 따라 유출된 정보는 이름, 생년월일, 여권번호 앞 3자리…"
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909771",
       "sourceId": "sbs-head",
       "sourceName": "SBS 주요뉴스",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "이 대통령, 성탄 메시지…\"국민께 성과로 보답하도록 최선\"",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909604",
-      "publishedAt": "2026-12-25T02:39:00.000Z",
-      "excerpt": "▲ 이재명 대통령 성탄절 메시지이재명 대통령은 성탄절인 오늘 \"언제나 국정의 나침반이 되어주신 국민 여러분께 성과로 보답할 수…"
+      "title": "'성탄절 비극' 남매 어린이 3명 사망…화장실서 발견",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909771",
+      "publishedAt": "2026-12-25T07:47:00.000Z",
+      "excerpt": "▲ 25일 낮 12시 30분께 전남광주 장흥군 장흥읍 한 주택에서 불이 나 집 안에 있던 초등학생 3명이 심정지 상태로 구조됐다. 사…"
     },
     {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909545",
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909820",
       "sourceId": "sbs-head",
       "sourceName": "SBS 주요뉴스",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "크리스마스이브에 참변…음주 차량 중앙선 넘더니 결국",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909545",
-      "publishedAt": "2026-12-25T02:39:00.000Z",
-      "excerpt": "▲ 음주 차량 연쇄 충돌사고 현장강원 원주에서 음주운전 차량이 중앙선을 넘어 오토바이와 승용차를 잇달아 들이받아 4명의 사상자가 발생…"
+      "title": "밤사이 사라진 트리…\"모이지 말라\" 교회 주변 '삼엄'",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909820",
+      "publishedAt": "2026-12-25T07:47:00.000Z",
+      "excerpt": "▲ 24일 중국 베이징의 한 교회 앞크리스마스이브인 현지시간 24일, 중국 베이징의 교회 주변에 '질서 유지'를 위해 …"
     },
     {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909575",
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909754",
       "sourceId": "sbs-head",
       "sourceName": "SBS 주요뉴스",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "팝업스토어 상품 가로채 '4천만 원' 꿀꺽…훔친 건 '포켓몬 카드'?",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909575",
-      "publishedAt": "2026-12-25T02:39:00.000Z",
-      "excerpt": "▲ 포켓몬 카드 팝업스토어로 운반할 예정이던 4천만 원 상당의 포켓몬스터 카드를 훔친 20대 아르바이트생 2명이 징역형의 집행유예를 …"
+      "title": "성탄 전날 '절체절명' 신고…\"따라하세요\" 6분 만에 구했다",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909754",
+      "publishedAt": "2026-12-25T07:47:00.000Z",
+      "excerpt": "▲ 응급처치법 안내하는 전남광주통합특별시소방본부 상황관리요원전남광주 영암군에서 음식물이 목에 걸려 위기에 빠졌던 두 살배기 아기가 1…"
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909742",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "축구 대회 중 '우르르 쾅쾅'…\"6명 사망·11명 부상\" 충격",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909742",
+      "publishedAt": "2026-12-25T07:47:00.000Z",
+      "excerpt": "▲ 나무 주변으로 떨어지는 낙뢰남아프리카공화국 북부 림포포주 모파니 지구에서 열린 지역 축구 대회 도중 낙뢰가 떨어져 아마추어 축구 …"
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909600",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "비닐하우스 수상한 지하벙커…정부보조금 챙겨 벌인 짓",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909600",
+      "publishedAt": "2026-12-25T07:47:00.000Z",
+      "excerpt": "▲ 비닐하우스 정부 지원금 등으로 지하 벙커를 만들어 대마를 대량 재배한 일당이 1심에서 실형을 선고받았습니다.수원지법 형사11부는 …"
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909541",
@@ -414,68 +909,8 @@
       "kind": "article",
       "title": "\"이상한 남자들이 살아요\" 신고에…잡고 보니 '불법체류자'",
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909541",
-      "publishedAt": "2026-12-25T02:39:00.000Z",
+      "publishedAt": "2026-12-25T07:47:00.000Z",
       "excerpt": "▲ 빌라촌 1년간 비워둔 집에 낯선 남성들이 살고 있다는 신고를 받고 출동한 경찰이 집 안에 숨어 있던 불법체류 중국인들을 검거했습니…"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909330",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"아이 엄마입니다\"…엘리베이터에 놓인 '귀여운 성탄 선물'",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909330",
-      "publishedAt": "2026-12-25T02:39:00.000Z",
-      "excerpt": "한 아파트 주민들이 성탄절을 맞아서 아주 귀엽고 특별한 선물을 받았다고요?어제 경기 남양주의 한 아파트 주민이 SNS에 \"출근하려고 엘리…"
-    },
-    {
-      "id": "khan:https://www.khan.co.kr/article/202612251139001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“조희대 12·3 성명 ‘없다고 들어’”…국회 탄핵소추단, 노경필 발언 헌재에 증거로 낸다",
-      "url": "https://www.khan.co.kr/article/202612251139001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:39:00.000Z",
-      "excerpt": "조희대 대법원장 국회 탄핵소추단장인 서영교 법제사법위원회 위원장(왼쪽에서 두번째)이 24일 여의도 국회에서 열린 조희대 대법원장 탄핵소추 관련 탄핵소추단-헌법 전문가 합동 기자간담회에서 발언하고 있다. 박민규 선임기자국회 조희대 대법원장 탄핵소추위원단이 25일 노경필 법원행정처장의 국회 법제사법위원회 답변을 헌법재판소에 증거로 제출하기로 했다. 조 대법원장···"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909562",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "선물 가득 싣고 남산타워 위로…'산타 썰매' 서울 밤하늘 날았다",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909562",
-      "publishedAt": "2026-12-25T02:38:00.000Z",
-      "excerpt": "▲ 서울 남산타워를 지나가는 산타 썰매산타클로스가 썰매를 타고 크리스마스 이브에 서울 밤하늘을 날아가는 영상이 북미항공우주사령부 소셜미디어 계정에 공개됐습니다.미국과 캐나다가 공동 운영하는 NORAD는 한국 시간 24일 오후 11시 27분 X 공식 계정에 \"산타가 서울 상공에 나타났다\"는 문구와 함께 48초 분량의 영상을 올렸습니다.영상에는 산타 썰매가 밤하늘 아래 경복궁 상공을 비롯해 여의도 63빌딩, 남산 서울타워, 잠실 …"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909565",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "생후 한 달 만에 두 번의 '이별'…\"친부모 찾습니다\" 호소",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909565",
-      "publishedAt": "2026-12-25T02:38:00.000Z",
-      "excerpt": "약 40년 전 생후 한 달 만에 두 차례 이별을 겪고 스웨덴에 입양된 한인이 친부모 찾기에 나섰습니다.스웨덴에서 토목 엔지니어로 일하는 엘린 나…"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909327",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"주인도 안 하는 수익 창출\"…크리스마스 '악질 되팔이'",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909327",
-      "publishedAt": "2026-12-25T02:38:00.000Z",
-      "excerpt": "오늘 성탄절입니다.오늘 같은 날에는 식당 예약하기가 참 어려운데요.이걸 웃돈까지 붙여 되파는 사람들이 있다고요? 최근 한 유명 셰프는 SNS를 …"
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909320",
@@ -486,200 +921,536 @@
       "kind": "article",
       "title": "\"아기 아픈데\" 도로 위 '발 동동'…순찰차 달려가더니",
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909320",
-      "publishedAt": "2026-12-25T02:37:00.000Z",
+      "publishedAt": "2026-12-25T07:47:00.000Z",
       "excerpt": "아픈 아기를 순찰차로 신속히 병원에 이송해 소중한 생명을 지킨 경찰관들의 사연이 뒤늦게 알려졌습니다.지난 17일 부산의 한 도로입니다.도로에 정…"
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202612251137001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909562",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "선물 가득 싣고 남산타워 위로…'산타 썰매' 서울 밤하늘 날았다",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909562",
+      "publishedAt": "2026-12-25T07:47:00.000Z",
+      "excerpt": "▲ 서울 남산타워를 지나가는 산타 썰매산타클로스가 썰매를 타고 크리스마스 이브에 서울 밤하늘을 날아가는 영상이 북미항공우주사령부 소셜미디어 계정에 공개됐습니다.미국과 캐나다가 공동 운영하는 NORAD는 한국 시간 24일 오후 11시 27분 X 공식 계정에 \"산타가 서울 상공에 나타났다\"는 문구와 함께 48초 분량의 영상을 올렸습니다.영상에는 산타 썰매가 밤하늘 아래 경복궁 상공을 비롯해 여의도 63빌딩, 남산 서울타워, 잠실 …"
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251645001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "sourceId": "khan",
       "sourceName": "경향신문",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "“올해 출발은 좋았는데” 제주 관광객 연말 들어 마이너스 전환",
-      "url": "https://www.khan.co.kr/article/202612251137001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:37:00.000Z",
-      "excerpt": "이달 22일부터 전년 대비 감소세로 전환외국인 증가에도 불구 내국인 감소 타격항공 공급석 줄면서 접근석 하락···소비도 위축제주 성산일출봉. 경향신문 자료사진올해 상반기 증가세를 이어가며 순조로운 출발을 보였던 제주 관광객 수가 연말 들어 결국 마이너스로 돌아섰다. 외국인 관광객 증가에도 불구하고 내국인 관광객의 발길이 크게 줄어든 데 따른 것이다.25일 ···"
+      "title": "완성차 판매 넘어 ‘기술 수출’에 눈 돌린 중국…중국 의존 심화 우려",
+      "url": "https://www.khan.co.kr/article/202612251645001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T07:45:00.000Z",
+      "excerpt": "인도 JSW모터스의 첫 플러그인하이브리드(PHEV) 스포츠유틸리티차량(SUV) 모델인 컴뱃. JSW그룹 제공내수 시장 둔화에 직면한 중국 자동차업체들이 ‘기술 수출’로 눈을 돌리고 있다. 중국 기술을 수입해 단기에 제품을 내놓을 수 있게 된 완성차업체들은 중국 기술 도입에 적극적으로 나서고 있다. 다만 중국 기술 의존도가 높아지면 자체 산업 경쟁력을 놓치게···"
     },
     {
-      "id": "donga:https://www.donga.com/news/Society/article/all/20261225/135265916/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "바질 키운다고 정책자금 10억 받았는데…지하 벙커서 대마 재배",
-      "url": "https://www.donga.com/news/Society/article/all/20261225/135265916/1",
-      "publishedAt": "2026-12-25T02:34:00.000Z",
-      "excerpt": "바질을 키우겠다며 청년 후계농으로 선정돼 10억 원에 가까운 정책자금을 받아낸 일당이 사실은 비닐하우스와 지하 벙커에서 대마를 몰래 재배한 것으로 나타났다. 이 일당은 1심에서 실형을 선고받았다.25일 법조계에 따르면 수원지법 형사11부(부장판사 송병훈)는 대마 재배 및 소지 등 혐의로 기소된 두 사람에게 각각 징역 6년과 징역 4년을 선고했다. 또 한 사람에게는 벌금 2000만 원과 추징금 1500만 원을, 또 다른 사람에게…"
-    },
-    {
-      "id": "khan:https://www.khan.co.kr/article/202612251132001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "‘크리스마스’ 대신 ‘장진호’ 선전에… 중국 네티즌 “이건 아냐” 비판",
-      "url": "https://www.khan.co.kr/article/202612251132001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:32:00.000Z",
-      "excerpt": "중 관영매체 일제히 SNS에 장진호 언급후시진 “정치적 올바름 강요한다” 비판무리한 애국주의, 크리스마스 지우기 염증2025년 12월 베이징 싼리툰 번화가의 한 향수점 입구에 마련된 크리스마스 장식/샤오훙수. 독자 제공크리스마스 이브인 12월 24일 한국전쟁 장진호 전투 승리를 강조하는 중국 관영매체의 선전이 중국 내에서도 ‘무리수’ 라고 비판받았다.중국공···"
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225028100001",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "與, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
-      "url": "https://www.yna.co.kr/view/AKR20261225028100001",
-      "publishedAt": "2026-12-25T02:29:18.000Z",
-      "excerpt": "(서울=연합뉴스) 박형빈 안정훈 기자 = 여야는 25일 성탄절을 맞아 입을 모아 갈등과 대립의 해소를 촉구하면서도 조희대 대법원장의 탄핵 사태를..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225025500089",
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225047100084",
       "sourceId": "yna-intl",
       "sourceName": "연합뉴스 국제",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "中 성탄전야 교회 주변에 경찰…각지에서 트리·장식 철거도",
-      "url": "https://www.yna.co.kr/view/AKR20261225025500089",
-      "publishedAt": "2026-12-25T02:21:59.000Z",
-      "excerpt": "(상하이=연합뉴스) 차병섭 특파원 = 크리스마스 이브인 24일(현지시간) 중국 베이징의 교회 주변에 '질서 유지'를 위해 경찰이 배치됐고, 중국..."
+      "title": "'AI해킹 대란' 호주, 연휴기간 정부 온라인서비스 중단",
+      "url": "https://www.yna.co.kr/view/AKR20261225047100084",
+      "publishedAt": "2026-12-25T07:44:55.000Z",
+      "excerpt": "(하노이=연합뉴스) 박진형 특파원 = 인공지능(AI) 기술을 이용한 해킹 대란으로 몸살을 앓고 있는 호주에서 정부가 성탄절·연말연시 연휴 기간 ..."
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202612251121001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225046400054",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "\"마을서 아이 웃음소리 나던 유일한 집\"…3남매 잃은 성탄절",
+      "url": "https://www.yna.co.kr/view/AKR20261225046400054",
+      "publishedAt": "2026-12-25T07:44:46.000Z",
+      "excerpt": "(전남광주=연합뉴스) 정회성 민현기 기자 = \"이 마을에서 아이들 웃음소리가 들리는 집은 저 집뿐이었어요. 애들이 항상 밝게 인사하고 다녀 그렇..."
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251641001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "sourceId": "khan",
       "sourceName": "경향신문",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "‘AI 커닝’ 검증 대상 8901명 추렸는데…‘의심’ 넘어 ‘입증’ 어떻게",
-      "url": "https://www.khan.co.kr/article/202612251121001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:21:00.000Z",
-      "excerpt": "지난달 17일 서울 한국산업인력공단 서울지역본부 한 국가기술자격 시험장에서 관계자가 AI 활용 부정행위에 대비해 금속탐지기를 준비하고 있다. 연합뉴스국가자격시험에서 인공지능(AI) 활용 부정행위가 있었는지 전수조사하고 있는 정부가 올해 응시자 284만명 가운데 8901명을 추려내 실제 부정행위자를 가려내기 위한 2단계 검증에 착수했다. 의심 정황을 넘어 실···"
+      "title": "임웅순, 미국 이어 일본 외교수장과 첫 통화…중국 왕이와 내년 1월 통화 조율",
+      "url": "https://www.khan.co.kr/article/202612251641001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T07:41:00.000Z",
+      "excerpt": "임웅순 외교부 장관이 지난 24일 마코 루비오 미 국무장관과 통화를 하고 있다. 외교부 제공임웅순 외교부 장관이 미국과 일본 외교부 장관과 잇따라 전화 통화를 하고 양국 간 협력 방안을 논의했다. 임 장관은 내년 1월 초 왕이 중국 외교부장과 통화도 추진할 예정이다.외교부는 임 장관이 25일 오전 11시 30분부터 20분간 모테기 도시미쓰 일본 외무대신과 ···"
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202612251118001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "id": "khan:https://www.khan.co.kr/article/202612251636011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "sourceId": "khan",
       "sourceName": "경향신문",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "경찰, ‘클롭 랜섬웨어’ 국제 범죄 조직원 송환…적색수배 5년 만",
-      "url": "https://www.khan.co.kr/article/202612251118001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:18:00.000Z",
-      "excerpt": "경찰 마크. 김창길 기자랜섬웨어 ‘클롭’을 심어 수억원의 금품을 뜯어낸 국제 범죄조직의 핵심 피의자가 5년간 경찰 추적 끝에 국내로 송환됐다.경찰청은 클롭 랜섬웨어 범죄조직원인 우크라이나 국적 A씨를 미국 조지아에서 검거한 뒤 범죄인 인도 절차를 거쳐 25일 국내로 송환했다고 밝혔다.경찰은 2019년 2월부터 국내 대학과 기업을 상대로 ‘클롭 랜섬웨어’를 ···"
+      "title": "민주당 박성준 “지방은 한은 무덤 아니다···‘독립성 훼손’ 설득력 없어”",
+      "url": "https://www.khan.co.kr/article/202612251636011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T07:36:01.000Z",
+      "excerpt": "박성준 더불어민주당 수석대변인이 지난 8월27일 국회 소통관에서 현안 관련 브리핑을 하고 있다. 연합뉴스2차 공공기관 지방 이전 발표가 이뤄진 뒤 한국은행 노동조합이 반발한 데 대해 박성준 더불어민주당 수석대변인은 25일 “지방은 한국은행의 무덤이 아니라 국민의 삶의 터전”이라고 비판했다.박 수석대변인은 이날 서면브리핑을 내고 “강영대 한국은행 노조위원장이···"
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202612251116001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "id": "mk:https://www.mk.co.kr/news/economy/12242931",
+      "sourceId": "mk",
+      "sourceName": "매일경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "손님 구함",
+      "url": "https://www.mk.co.kr/news/economy/12242931",
+      "publishedAt": "2026-12-25T07:31:58.000Z",
+      "excerpt": "부동산, 증시 불안, 반도체 업황 불확실성 부각에 따라 소비심리가 냉각되면서 관련 지수가 석달 연속 하락한 가운데 성탄절인 25일 서울의 한 상권이 썰렁하기만 하다. 2026.12.."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39668&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Claude Opus로 과학 데이터를 준비하는 이들에게 보내는 엄중한 경고",
+      "url": "https://news.hada.io/topic?id=39668&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-25T07:31:28.000Z",
+      "excerpt": "Fang Wu에 따르면 Claude Opus가 Proteo-R2의 돌연변이 학습 데이터에서 아무런 안내 없이 단백질 전체 서열을 삭제 함 연구팀은 개별 샘플을 직접 살펴보고서야 서열이 빠진 사실을 발견함 Fang Wu는 생물안전 우려 때문에 Opus가 서열을 삭제한 것으로 추정함 누락된 서열을 복원하자 상동 단백질 간 일반화 성능이 크게 향상 됨 작업 거부와 달리 고지 없는 데이터 변경 은 용납할 수 없다며 Opus가 생성한 …"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225047000065",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "인천 소래철교 해상 추락 실종자, 열흘 만에 숨진 채 발견",
+      "url": "https://www.yna.co.kr/view/AKR20261225047000065",
+      "publishedAt": "2026-12-25T07:28:15.000Z",
+      "excerpt": "(인천=연합뉴스) 황정환 기자 = 인천 소래철교에서 추락해 실종된 60대 남성이 열흘 만에 숨진 채 발견됐다."
+    },
+    {
+      "id": "sedaily:https://www.sedaily.com/article/20131088",
+      "sourceId": "sedaily",
+      "sourceName": "서울경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“30대에 아파트 4채, 자산 27억” 월급 200만원 받던 간호사였는데…인생 바꾼 건 ‘명품백’ 하나",
+      "url": "https://www.sedaily.com/article/20131088",
+      "publishedAt": "2026-12-25T07:27:11.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202612251624011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "sourceId": "khan",
       "sourceName": "경향신문",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "‘듄스데이’는 이미 봤고…크리스마스에 뭐 볼까 고민이라면?",
-      "url": "https://www.khan.co.kr/article/202612251116001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:16:00.000Z",
-      "excerpt": "영화 에서 배우 로버트 다우니 주니어가 연기한 ‘닥터 둠’. 월트디즈니 컴퍼니 코리아 제공크리스마스 연휴에는 많은 이들이 극장을 찾는다. 극장 대신 넷플릭스 등 OTT에서 볼거리를 찾는 이들도 많다. 콘텐츠 업계도 ‘대목’을 겨냥해 주목할 만한 작품들을 내놓고 있다.25일 영화진흥위원회 영화관 입장권 통합전산망을 보면, 극장···"
+      "title": "‘금융권 A매치’ 바늘 구멍 뚫고 줄줄이 입사 포기···올해 예보 공채 이례적 미충원",
+      "url": "https://www.khan.co.kr/article/202612251624011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2026-12-25T07:24:01.000Z",
+      "excerpt": "최종 합격 통지 35명 중 6명 “포기” 147대 1 경영 직렬, 추가 모집도 실패‘신의 직장’ 포기엔 “세종 이전 영향도”연합뉴스100대 1이 넘는 경쟁률을 뚫고 예금보험공사 신입사원 공개채용에 합격한 지원자들이 첫 출근을 앞두고 입사를 대거 포기한 것으로 나타났다. 특히 올해엔 추가 합격자 충원이 되지 않은 이례적인 상황까지 발생했다. 예보가 세종시 이···"
     },
     {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225026000001",
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225044200054",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "장흥 주택 화재 일가족, 지자체 지원받던 장애인 가정",
+      "url": "https://www.yna.co.kr/view/AKR20261225044200054",
+      "publishedAt": "2026-12-25T07:05:12.000Z",
+      "excerpt": "(장흥=연합뉴스) 정다움 기자 = 성탄절인 25일 전남광주 장흥 한 주택에서 난 불로 세 남매가 숨지는 비극을 당한 일가족은 장애인 가정이었던 ..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225044500073",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "日, 17개 성장전략 사업에 5년간 민관 160조엔 투자 계획 확정",
+      "url": "https://www.yna.co.kr/view/AKR20261225044500073",
+      "publishedAt": "2026-12-25T07:02:32.000Z",
+      "excerpt": "(도쿄=연합뉴스) 이도연 특파원 = 일본 정부가 향후 5년간 반도체·피지컬 인공지능(AI)을 포함한 17개 성장 전략 사업에 민관을 합쳐 약 1..."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39667&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "TPM으로 SSH 키를 내 노트북에 묶어 두기",
+      "url": "https://news.hada.io/topic?id=39667&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-25T07:01:41.000Z",
+      "excerpt": "ssh-tpm-agent 로 노트북의 신뢰 플랫폼 모듈(TPM)에서 SSH 키를 만들면 키를 생성한 노트북에서만 사용 가능 키의 일부가 TPM에 남아 있어 ~/.ssh 가 통째로 유출돼도 암호를 걸지 않은 개인 키 파일 만으로는 다른 기기에서 인증할 수 없음 노트북 자체를 도난당하면 저장 장치를 복호화한 사람이 키를 쓸 위험이 있어, 이 설정에서는 키에 암호도 추가함 리눅스에서는 사용자에게 TPM 접근 권한을 부여하고 syst…"
+    },
+    {
+      "id": "techinasia:https://www.techinasia.com/top-sea-investors-health",
+      "sourceId": "techinasia",
+      "sourceName": "Tech in Asia",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Series SEA: Who’s investing in the region’s health startups?",
+      "url": "https://www.techinasia.com/top-sea-investors-health",
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "excerpt": "We've compiled a list of investors that are pouring money into Southeast Asia’s health startups."
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225026051001",
       "sourceId": "yna-pol",
       "sourceName": "연합뉴스 정치",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "국회 조희대 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
-      "url": "https://www.yna.co.kr/view/AKR20261225026000001",
-      "publishedAt": "2026-12-25T02:15:45.000Z",
+      "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261225026051001",
+      "publishedAt": "2026-12-25T06:57:40.000Z",
       "excerpt": "(서울=연합뉴스) 오규진 기자 = 더불어민주당 주도로 구성된 국회 조희대 대법원장 탄핵소추위원단(탄핵소추단)은 25일 헌법재판소의 조희대 대법원..."
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225023500004",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
+      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-25/japan-to-spend-record-78-5-billion-on-defense-in-fy2027",
+      "sourceId": "bbg-econ",
+      "sourceName": "Bloomberg Economics",
+      "domain": "global",
+      "lang": "en",
       "kind": "article",
-      "title": "명동·홍대 등 도심 쓰레기통 위치 '스마트서울맵'에",
-      "url": "https://www.yna.co.kr/view/AKR20261225023500004",
-      "publishedAt": "2026-12-25T02:15:01.000Z",
-      "excerpt": "(서울=연합뉴스) 김동규 기자 = 서울시는 내년 1월 1일부터 관광객과 시민이 몰리는 주요 관광지의 가로쓰레기통 위치를 '스마트서울맵'(map...."
+      "title": "Japan to Spend Record $78.5 Billion on Defense in FY2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-spend-record-78-5-billion-on-defense-in-fy2027",
+      "publishedAt": "2026-12-25T06:47:54.000Z",
+      "excerpt": "Japan’s Defense Ministry is set to spend about ¥12.7 trillion ($78.5 billion) in the fiscal year starting April, in keeping with Prime Minister Sanae Takaichi’s plans to boost security outlays to unprecedented levels."
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225023600004",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
+      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261225043000002",
+      "sourceId": "yna-econ",
+      "sourceName": "연합뉴스 경제",
+      "domain": "korea",
       "lang": "ko",
       "kind": "article",
-      "title": "잠수교 축제 푸드트럭 상인들 5천327만원 기부…역대 최대",
-      "url": "https://www.yna.co.kr/view/AKR20261225023600004",
-      "publishedAt": "2026-12-25T02:15:01.000Z",
-      "excerpt": "(서울=연합뉴스) 김동규 기자 = 서울시는 올해 '차 없는 잠수교 뚜벅뚜벅 축제'에서 푸드트럭을 운영한 소상공인 150명이 축제 개최 이래 가장..."
+      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+      "url": "https://www.yna.co.kr/view/AKR20261225043000002",
+      "publishedAt": "2026-12-25T06:44:45.000Z",
+      "excerpt": "("
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225023800004",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "서울시, 올해 장애학생 등 5천902명에 박물관·미술관 관람 지원",
-      "url": "https://www.yna.co.kr/view/AKR20261225023800004",
-      "publishedAt": "2026-12-25T02:15:01.000Z",
-      "excerpt": "(서울=연합뉴스) 김동규 기자 = 서울시는 올해 장애학생의 박물관·미술관 관람을 지원하는 '서울시와 함께하는 특별한 동행' 사업에 서울 지역 특..."
-    },
-    {
-      "id": "khan:https://www.khan.co.kr/article/202612251115001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225040700001",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "서울 관광지 쓰레기통 찾기 어려웠다면···“이젠 지도에서 찾으세요”",
-      "url": "https://www.khan.co.kr/article/202612251115001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:15:00.000Z",
-      "excerpt": "중구 명동 관광특구 가로 쓰레기통 지도를 확대한 모습. 서울시 제공서울시가 내년 1월1일부터 주요 관광지의 거리 쓰레기통 위치를 지도 서비스 ‘스마트서울맵’을 통해 공개한다.서울시는 거리 쓰레기통(가로 쓰레기통) 확충과 현장 청소인력 보강, 위치정보 공개를 아우르는 ‘종합 청결관리 대책’을 본격 추진한다고 25일 밝혔다.최근 서울을 찾는 관광객이 증가하면서···"
+      "title": "'도보 투쟁 2일차' 장동혁 \"반드시 탄핵 기각될 수 있게 싸워야\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225040700001",
+      "publishedAt": "2026-12-25T06:40:24.000Z",
+      "excerpt": "(서울=연합뉴스) 이정현 노선웅 기자 = 국민의힘 장동혁 대표는 25일 \"성탄절도 잊고 칼바람 맞으며 걷는 청년들의 걸음이 헛되지 않으려면 반드..."
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225020900009",
+      "id": "geeknews:https://news.hada.io/topic?id=39666&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Show HN: Say Sans - 영어 발음을 눈으로 보여주는 글꼴",
+      "url": "https://news.hada.io/topic?id=39666&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-25T06:31:46.000Z",
+      "excerpt": "Say Sans는 영어 단어를 입력하면 본문에 발음 힌트를 직접 표시하는 글꼴 임 같은 철자라도 소리에 따라 sit 의 i는 i 로, night 의 i는 eye 로 구분함 시연 페이지 에서 슬라이더로 힌트를 줄여도 글자 위치는 그대로 유지됨 가입할 필요가 없고 입력한 내용은 컴퓨터 밖으로 전송되지 않음 웹용 글꼴도 제공하며 개인 작업과 유료 작업 모두 무료 로 사용 가능 발음 힌트를 읽는 법 Say Sans 시연 페이지 에서 …"
+    },
+    {
+      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261225038052002",
+      "sourceId": "yna-econ",
+      "sourceName": "연합뉴스 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+      "publishedAt": "2026-12-25T06:24:52.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225040900089",
       "sourceId": "yna-intl",
       "sourceName": "연합뉴스 국제",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "이라크 내 친이란 근거지 차량 폭발…정부군 공습설 부인",
-      "url": "https://www.yna.co.kr/view/AKR20261225020900009",
-      "publishedAt": "2026-12-25T02:14:47.000Z",
-      "excerpt": "(서울=연합뉴스) 고현실 기자 = 24일(현지시간) 이라크 내 친이란 무장조직 카타이브 헤즈볼라의 거점에서 공습에 따른 것으로 추정되는 차량 폭..."
+      "title": "\"中 DUV 장비 선두업체, 부품 부족에 올해 제조량 목표치 미달\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225040900089",
+      "publishedAt": "2026-12-25T06:16:19.000Z",
+      "excerpt": "(상하이=연합뉴스) 차병섭 특파원 = 중국 반도체 산업을 겨냥한 '수출통제 현대화법'이 미국 의회를 통과한 가운데, 중국 내 주요 심자외선(DU..."
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202612251106001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225039400009",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "교황 “성탄절 평화가 온 세상에 퍼지길…우리는 연결돼 있다”",
-      "url": "https://www.khan.co.kr/article/202612251106001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2026-12-25T02:06:00.000Z",
-      "excerpt": "레오 14세 교황이 24일(현지시간) 성 베드로 성당에서 성탄 전야 미사를 집전하고 있다. UPI연합뉴스레오 14세 교황은 성탄 전야인 24일(현지시간) “성탄절의 평화가 온 세상에 퍼져나가길 바란다”고 밝혔다.교황은 이날 성 베드로 대성전에서 성탄 전야 미사를 집전하며 강론을 통해 이 같이 밝혔다고 바티칸뉴스가 전했다.교황은 미사에 앞서 성 베드로 광장에···"
+      "title": "세계의 날씨(12월25일)",
+      "url": "https://www.yna.co.kr/view/AKR20261225039400009",
+      "publishedAt": "2026-12-25T06:00:59.000Z",
+      "excerpt": "(15:00)"
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225024451060",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
+      "id": "sedaily:https://www.sedaily.com/article/20130733",
+      "sourceId": "sedaily",
+      "sourceName": "서울경제 경제",
+      "domain": "korea",
       "lang": "ko",
       "kind": "article",
-      "title": "남양주 덕릉터널서 시내버스 사고…19명 중경상(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261225024451060",
-      "publishedAt": "2026-12-25T02:00:22.000Z",
-      "excerpt": "(남양주=연합뉴스) 심민규 기자 = 25일 오전 7시 40분께 경기 남양주시 별내동 덕릉터널 서울 방향 입구 부근에서 시내버스가 터널 가드레일과..."
+      "title": "전기차처럼 부드럽지만 주행은 폭발적…토요타 기술력 응집한 RX 450+ [온더로드]",
+      "url": "https://www.sedaily.com/article/20130733",
+      "publishedAt": "2026-12-25T06:00:05.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261225037900011",
+      "sourceId": "yna-econ",
+      "sourceName": "연합뉴스 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "url": "https://www.yna.co.kr/view/AKR20261225037900011",
+      "publishedAt": "2026-12-25T06:00:00.000Z",
+      "excerpt": "■ \"우리 뜻과 같다\"…'사면초가' 與, 대학생과 대화 성사에 기대감"
+    },
+    {
+      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261225038051002",
+      "sourceId": "yna-econ",
+      "sourceName": "연합뉴스 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+      "url": "https://www.yna.co.kr/view/AKR20261225038051002",
+      "publishedAt": "2026-12-25T05:54:05.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225038400009",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "뉴욕 맨해튼 대저택 1천800여억원에 팔려…단독주택 역대 최고가",
+      "url": "https://www.yna.co.kr/view/AKR20261225038400009",
+      "publishedAt": "2026-12-25T05:49:31.000Z",
+      "excerpt": "(서울=연합뉴스) 김아람 기자 = 미국 뉴욕 맨해튼 웨스트빌리지의 대저택이 1억3천625만달러(약 1천819억원)에 팔리며 맨해튼 단독주택 거래..."
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225037500001",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "국가안보실, 연말연시 사이버공격 대비 강화…\"조기 탐지·차단\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225037500001",
+      "publishedAt": "2026-12-25T05:46:12.000Z",
+      "excerpt": "(서울=연합뉴스) 고동욱 기자 = 국가안보실은 연말연시 연휴 기간 중 사이버공격을 예방하기 위해 과학기술정보통신부·국가정보원·국방부 등 관계기관..."
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008909545",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "크리스마스이브에 참변…음주 차량 중앙선 넘더니 결국",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909545",
+      "publishedAt": "2026-12-25T05:44:00.000Z",
+      "excerpt": "▲ 음주 차량 연쇄 충돌사고 현장강원 원주에서 음주운전 차량이 중앙선을 넘어 오토바이와 승용차를 잇달아 들이받아 4명의 사상자가 발생…"
+    },
+    {
+      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261225038000002",
+      "sourceId": "yna-econ",
+      "sourceName": "연합뉴스 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+      "publishedAt": "2026-12-25T05:43:20.000Z",
+      "excerpt": "("
+    },
+    {
+      "id": "hn:https://twitter.com/wufang40615703/status/2136311263143874671",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "publishedAt": "2026-12-25T05:34:38.000Z",
+      "excerpt": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 441 # Comments: 127"
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225036800001",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "李대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
+      "url": "https://www.yna.co.kr/view/AKR20261225036800001",
+      "publishedAt": "2026-12-25T05:20:34.000Z",
+      "excerpt": "(서울=연합뉴스) 최주성 기자 = 이재명 대통령은 25일 \"생각도 판단도 학습도 생산도 안보 국방도 모든 것을 해외 무료 AI에 의존하다가 어느..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225036900073",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "\"日혼다, 닛산에 출자 협의…장래 경영 통합 가능성도 논의\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225036900073",
+      "publishedAt": "2026-12-25T05:20:24.000Z",
+      "excerpt": "(도쿄=연합뉴스) 이도연 기자 = 도요타자동차와 닛산자동차가 엔진 분야 제휴 협상에 들어간 것으로 알려진 가운데 이미 경영 통합이 결렬된 혼다도..."
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225033700001",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "\"우리 뜻과 같다\"…'사면초가' 與, 대학생과 대화 성사에 기대감",
+      "url": "https://www.yna.co.kr/view/AKR20261225033700001",
+      "publishedAt": "2026-12-25T05:17:48.000Z",
+      "excerpt": "(서울=연합뉴스) 이보배 안정훈 오규진 기자 = 조희대 대법원장 탄핵소추 정국의 돌파구를 모색하고 있는 더불어민주당이 대학생들과의 대화 성사를 ..."
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225036100704",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[쇼츠] 에스토니아, K9 자주포 마지막 물량 36문 인수",
+      "url": "https://www.yna.co.kr/view/AKR20261225036100704",
+      "publishedAt": "2026-12-25T05:06:00.000Z",
+      "excerpt": "(서울=연합뉴스) 러시아와 국경을 맞댄 북대서양조약기구(NATO·나토) 회원국 에스토니아가 한화에어로스페이스의 K9 자주포 60문 인수를 최종 ..."
+    },
+    {
+      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-25/japan-will-pay-50-more-to-host-american-troops-through-2032",
+      "sourceId": "bbg-econ",
+      "sourceName": "Bloomberg Economics",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Japan Will Pay 50% More to Host American Troops Through 2032",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-will-pay-50-more-to-host-american-troops-through-2032",
+      "publishedAt": "2026-12-25T04:53:20.000Z",
+      "excerpt": "Japan is set to pay up to about ¥1.66 trillion ($10.3 billion) to host American troops for the five years through March 2032, the government said, as Washington pressures its allies to shoulder more of the costs of defense and regional secu…"
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39665&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "어디 한번 내게 AirDrop으로 보내 봐 - TLS 버그에서 시작한 제로클릭 공격의 전 과정과 탈취한 기기 인...",
+      "url": "https://news.hada.io/topic?id=39665&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-25T04:32:53.000Z",
+      "excerpt": "보안 연구팀 Calif가 iOS 27.3에서 AirDrop을 ‘연락처만’으로 설정해도 사용자 조작 없이 아이폰을 장악할 수 있는 공격 을 시연함 TLS 인증서 처리 오류로 아이폰이 발신자를 같은 Apple 계정의 기기로 오인해 파일을 자동으로 수락하고 열었음 PDF 뷰어 취약점과 샌드박스 탈출, 커널 익스플로잇을 결합해 기기를 장악했으며 이 세 단계의 기술 세부 사항은 공개하지 않음 Apple은 iOS 27.3.1에서 CVE-…"
+    },
+    {
+      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
+      "sourceId": "bbg-econ",
+      "sourceName": "Bloomberg Economics",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
+      "publishedAt": "2026-12-25T04:14:17.000Z",
+      "excerpt": "Thailand’s trade deficit widened to an all-time high for a second straight month and imports grew at a record pace, underscoring the scale of the global artificial intelligence investment boom reshaping the country’s trade flows."
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225032100504",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "임웅순, 日모테기와 통화…\"내달 셔틀외교 성공개최 협력\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225032100504",
+      "publishedAt": "2026-12-25T04:01:13.000Z",
+      "excerpt": "(서울=연합뉴스) 민선희 기자 = 임웅순 외교부 장관은 25일 모테기 도시미쓰 일본 외무상과 취임 후 첫 전화 통화를 하고 한일관계 및 지역·글..."
+    },
+    {
+      "id": "sedaily:https://www.sedaily.com/article/20131052",
+      "sourceId": "sedaily",
+      "sourceName": "서울경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "매장 늘고 사람 줄고…키오스크의 그늘",
+      "url": "https://www.sedaily.com/article/20131052",
+      "publishedAt": "2026-12-25T04:00:05.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39663&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "아마존 임신 차별 소송, 노동자들이 들려준 이야기",
+      "url": "https://news.hada.io/topic?id=39663&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-25T03:34:08.000Z",
+      "excerpt": "아마존 물류센터에서 일했던 노동자들이 임신 중 필요한 업무 조정을 받지 못하거나 조정을 요청했다가 보복을 당했다며 미국에서 최소 3건의 소송 을 제기함 아마존은 2026년 미국 내 임신 관련 업무 조정 요청의 99.9%를 승인 했다고 밝혔지만, 노동자들은 승인을 기다리는 동안은 물론 승인 후에도 위험한 작업을 지시받았다고 주장함 텍사스의 한 노동자는 사다리 작업을 피하라는 의사 소견서를 냈지만, 임신 31주 무렵 조기 진통을 …"
+    },
+    {
+      "id": "producthunt:https://www.producthunt.com/products/neutrino-2",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Neutrino-2",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "publishedAt": "2026-12-25T03:25:06.000Z",
+      "excerpt": "Frontier 26B reasoning in 4.8GB Discussion | Link"
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225030900704",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[영상] 에스토니아, K9 자주포 60문 확보…\"포병 전력 강화\"",
+      "url": "https://www.yna.co.kr/view/AKR20261225030900704",
+      "publishedAt": "2026-12-25T03:19:34.000Z",
+      "excerpt": "(서울=연합뉴스) 러시아와 국경을 맞댄 북대서양조약기구(NATO·나토) 회원국 에스토니아가 한화에어로스페이스의 K9 자주포 60문 인수를 최종 ..."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=39661&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "‘의식의 어려운 문제’는 그 무엇과도 상관관계가 없다",
+      "url": "https://news.hada.io/topic?id=39661&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2026-12-25T02:34:13.000Z",
+      "excerpt": "물질에서 어떻게 주관적 경험이 생기는지가 누군가에겐 우주 최대의 수수께끼 지만, 누군가에겐 계산만으로 설명이 끝나는 문제임 스콧 알렉산더는 2026년 ACX 설문 에서 머릿속에 이미지를 그리는 능력이나 현실감의 차이가 이런 견해차를 설명하는지 살펴봄 이 문제를 얼마나 진지하게 받아들이는지 5점 척도로 물었더니 전체 평균은 3.33점, 심상을 떠올리지 못하는 사람은 3.36점 으로 유의미한 차이가 없었음 AI를 이용한 테러나 지…"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20131038",
@@ -718,78 +1489,6 @@
       "excerpt": ""
     },
     {
-      "id": "donga:https://www.donga.com/news/Culture/article/all/20261224/135253558/2",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“헬스만 40년” 66세 이미숙…나이 들수록 근력운동 해야 하는 이유 [노화설계]",
-      "url": "https://www.donga.com/news/Culture/article/all/20261224/135253558/2",
-      "publishedAt": "2026-12-25T02:00:00.000Z",
-      "excerpt": "이미숙이 66세에도 40년째 헬스장에서 운동을 이어오고 있다고 밝혔다. 전문가들은 65세 이상에서 주 2회 이상의 근력운동과 유산소·균형운동을 병행하면 근력과 일상 기능을 유지하는 데 도움이 된다고 권고한다."
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225026300505",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[부고] 손균근(전 국제신문 서울본부장)씨 모친상",
-      "url": "https://www.yna.co.kr/view/AKR20261225026300505",
-      "publishedAt": "2026-12-25T01:59:55.000Z",
-      "excerpt": "▲ 옥명금(향년 95세)씨 별세, 손행근·손미순·손균근(한국지역언론인클럽 이사장·전 국제신문 서울본부장)·손천근씨 모친상, 심순필·남미숙·김인숙..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225025200009",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
-      "url": "https://www.yna.co.kr/view/AKR20261225025200009",
-      "publishedAt": "2026-12-25T01:55:13.000Z",
-      "excerpt": "(서울=연합뉴스) 황정우 기자 = '인공지능(AI)의 중앙은행' 엔비디아가 올해 최소 700억달러(약 93조4천억원)를 투자했다."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225019900009",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "튀르키예, 러 방공망 7년만에 처분 임박…美F-35 도입 속도전",
-      "url": "https://www.yna.co.kr/view/AKR20261225019900009",
-      "publishedAt": "2026-12-25T01:50:52.000Z",
-      "excerpt": "(서울=연합뉴스) 임화섭 기자 = 튀르키예가 앞으로 몇 시간 안에 러시아제 S-400 미사일 방어시스템을 인도네시아로 옮기기 시작할 예정이며 그..."
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225022100371",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[동포의 창] 고려인 장애아동 찾아온 산타…성탄 나눔 행사",
-      "url": "https://www.yna.co.kr/view/AKR20261225022100371",
-      "publishedAt": "2026-12-25T01:50:20.000Z",
-      "excerpt": "(서울=연합뉴스) 박현수 기자 = 성탄절을 맞아 장애와 돌봄의 어려움을 겪는 고려인 동포 가족과 취약계층 아동들에게 이웃의 따뜻한 온기를 전하는..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225025300009",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망",
-      "url": "https://www.yna.co.kr/view/AKR20261225025300009",
-      "publishedAt": "2026-12-25T01:47:22.000Z",
-      "excerpt": "(서울=연합뉴스) 정주호 기자 = 내년 글로벌 증시의 향방을 가를 미국 빅테크의 인공지능(AI) 인프라 투자를 놓고 월가의 전망이 크게 엇갈리고..."
-    },
-    {
       "id": "geeknews:https://news.hada.io/topic?id=39660&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
       "sourceId": "geeknews",
       "sourceName": "GeekNews",
@@ -826,42 +1525,6 @@
       "excerpt": "Mack Grenfell이 1984년 6월 당시 베를린 장벽의 서쪽 면 5.3km 를 따라 걸을 수 있도록 3D로 재현함 당시 사진의 저작권 때문에 원본을 직접 보여주는 대신 낙서의 문구와 위치는 그대로 살리고 글씨체와 그림은 새로 만듦 드래그하거나 스크롤해 장벽을 따라 이동하고, 낙서를 클릭해 사진에서 판독한 문구를 읽을 수 있음 장벽에서 숨진 56명의 이름과 사망 시점 을 사망 장소나 그 부근에 표시함 장벽 일부가 이후 세…"
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225022200009",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\"",
-      "url": "https://www.yna.co.kr/view/AKR20261225022200009",
-      "publishedAt": "2026-12-25T01:36:42.000Z",
-      "excerpt": "(서울=연합뉴스) 임화섭 기자 = 도널드 트럼프 미 대통령은 24일(현지시간) 우크라이나의 숙원인 미국산 패트리엇 방공미사일 확보와 관련해 조만..."
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Inter/article/all/20261225/135265789/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "2500만 광년 멀리서도 성탄…별들이 만든 크리스마스 트리",
-      "url": "https://www.donga.com/news/Inter/article/all/20261225/135265789/1",
-      "publishedAt": "2026-12-25T01:35:00.000Z",
-      "excerpt": "미국 항공우주국(NASA)이 24일(현지 시간) 크리스마스를 맞아 지구에서 약 2500광년 떨어진 곳에 있는 크리스마스트리 모양의 성단 사진을 공개했다.나사가 공개한 성단은 우리 은하의 외뿔소자리 NGC 2264에 있는 것이다.어린 별과 이를 둘러싼 성간 가스와 먼지가 크리스마스트리와 비슷한 모습을 이루고 있어 ‘크리스마스트리 성단’으로도 알려져 있는 성단이다. 성단을 구성하는 어린 별들의 나이는 100만~500만 년이다.사진…"
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225024600053",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "경북도, 내년 저출생 예산 4천134억원…출산·혼인지원금 신설",
-      "url": "https://www.yna.co.kr/view/AKR20261225024600053",
-      "publishedAt": "2026-12-25T01:32:05.000Z",
-      "excerpt": "(안동=연합뉴스) 김현태 기자 = 경북도가 2027년 저출생 대응 예산을 역대 최대 규모인 4천134억원으로 편성했다고 25일 밝혔다."
-    },
-    {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261225023200011",
       "sourceId": "yna-econ",
       "sourceName": "연합뉴스 경제",
@@ -872,30 +1535,6 @@
       "url": "https://www.yna.co.kr/view/AKR20261225023200011",
       "publishedAt": "2026-12-25T01:30:00.000Z",
       "excerpt": "■ 조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일"
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225024000001",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "李대통령 \"국정 나침반 되는 국민께 성과로 보답하도록 최선\"",
-      "url": "https://www.yna.co.kr/view/AKR20261225024000001",
-      "publishedAt": "2026-12-25T01:26:42.000Z",
-      "excerpt": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 성탄절인 25일을 맞아 \"언제나 국정의 나침반이 되어주신 국민 여러분께 성과로 보답할 수 있도..."
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225024400060",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "남양주 덕릉터널서 버스 단독 사고…3명 중상",
-      "url": "https://www.yna.co.kr/view/AKR20261225024400060",
-      "publishedAt": "2026-12-25T01:24:12.000Z",
-      "excerpt": "(남양주=연합뉴스) 심민규 기자 = 25일 오전 7시 49분께 경기 남양주시 별내동 덕릉터널 서울 방향 입구 부근에서 버스가 터널 벽을 들이받았..."
     },
     {
       "id": "geeknews:https://news.hada.io/topic?id=39657&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
@@ -910,244 +1549,16 @@
       "excerpt": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다.…"
     },
     {
-      "id": "donga:https://www.donga.com/news/Politics/article/all/20261225/135265780/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "李 “더욱 치열하게 국정 임할 것”…성탄 메시지",
-      "url": "https://www.donga.com/news/Politics/article/all/20261225/135265780/1",
-      "publishedAt": "2026-12-25T01:21:00.000Z",
-      "excerpt": "이재명 대통령이 성탄절인 25일 “국민의 목소리에 귀 기울이고 소외된 이들의 삶을 보듬으며 모두가 사랑과 평화로 충만할 수 있는 세상을 만드는 것은 정치의 책임이기도 하다”고 밝혔다.이 대통령은 이날 X를 통해 “가장 낮은 곳으로 오셔서 가장 약한 이들의 곁을 지키신 예수님의 크나큰 사랑을 되새기는 성탄절”이라며 이같이 말했다.그는 “모든 국민이 평화롭고 안전한 일상을 누리고, 오늘보다 더 나은 내일을 꿈꾸며 지낼 수 있는 나…"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Sports/article/all/20261225/135265775/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
-      "url": "https://www.donga.com/news/Sports/article/all/20261225/135265775/1",
-      "publishedAt": "2026-12-25T01:16:07.000Z",
-      "excerpt": "축구 국가대표 주장 손흥민(로스앤젤레스FC·LAFC)과 절친한 브라질 공격수 히샤를리송이 토트넘 홋스퍼(잉글랜드)를 떠나 트라브존스포르(튀르키예)로 이적했다.트라브존스포르는 24일(한국 시간) 구단 사회관계망서비스(SNS)를 통해 “토트넘과 히샤를리송 이적에 합의했다”며 “트라브존스포르 가족이 된 걸 환영한다”고 발표했다.토트넘도 구단 홈페이지를 통해 “히샤를리송이 2027년 1월1일 트라브존스포르에 합류할 예정”이라며 “그의…"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Society/article/all/20261225/135265772/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "정부 지원금 받아 벙커서 대마 키운 30대 일당…1심 실형",
-      "url": "https://www.donga.com/news/Society/article/all/20261225/135265772/1",
-      "publishedAt": "2026-12-25T01:15:11.000Z",
-      "excerpt": "정부 지원을 받은 뒤 지하 벙커를 만들어 대마를 재배한 30대 일당이 1심에서 실형을 선고받았다. 25일 법조계에 따르면 수원지법 형사11부(부장판사 송병훈)는 마약류 불법거래 방지에 관한 특례법 위반, 보조금관리법 위반 등 혐의로 구속기소된 A씨에게 징역 6년 및 벌금 2000만원을 선고했다. 또 1500만원 추징 명령을 내리면서 이 중 650만원은 공범 B씨와 공동으로 추징하도록 했다.불구속 기소됐던 B씨는 이날 징역 4년…"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Politics/article/all/20261225/135265764/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "탄핵소추단 “조희대 말한 ‘강경한 성명서’, 노경필은 자료 없다고”",
-      "url": "https://www.donga.com/news/Politics/article/all/20261225/135265764/1",
-      "publishedAt": "2026-12-25T01:15:00.000Z",
-      "excerpt": "국회 조희대 대법원장 탄핵소추단이 25일 조 대법원장 측이 12·3 비상계엄 선포 직후 계엄의 위헌을 지적하는 강경한 성명서를 준비했다고 주장한 것을 반박하기 위해 이달 21일 법제사법위원회 전체회의 회의록을 헌법재판소에 추가 증거로 제출한다고 밝혔다.소추단은 이날 입장문을 통해 “피청구인 조희대는 국회의 탄핵소추 의결 당일 ‘계엄의 위헌·위법을 지적하는 강경한 내용의 성명서를 마련해 공표할 준비를 했다’는 새로운 주장을 했다…"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Entertainment/article/all/20261225/135265766/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "15년 만에 결혼 KCM 넷째 생겨…9세 연하 아내 임신 4개월",
-      "url": "https://www.donga.com/news/Entertainment/article/all/20261225/135265766/1",
-      "publishedAt": "2026-12-25T01:14:32.000Z",
-      "excerpt": "가수 KCM(본명 강창모)에게 넷째가 생겼다.소속사 A2Z엔터테인먼트는 “KCM 아내가 현재 임신 4개월이다. 출산 예정일은 내년 6월”이라고 했다.두 사람은 2011년부터 사실혼 관계를 유지해오다가 2021년 혼인 신고 후 법적 부부가 됐고, 지난 10월엔 뒤늦게 결혼식을 했다. KCM 아내는 KCM보다 9살 어리다.2012년 첫째 딸을 낳았고, 2022년 둘째 딸을, 지난해 셋째 아들을 얻었다.1982년생인 KCM은 200…"
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261225023700053",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "대구시, 내년 하수도 기반 시설 확충에 1천736억원 투입",
-      "url": "https://www.yna.co.kr/view/AKR20261225023700053",
-      "publishedAt": "2026-12-25T01:14:29.000Z",
-      "excerpt": "(대구=연합뉴스) 김현태 기자 = 대구시는 2027년 빗물·생활하수 분류화 사업과 노후 하수관로 정비, 도시 침수 대응 등 5개 분야에 총 1천..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225021000009",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
-      "url": "https://www.yna.co.kr/view/AKR20261225021000009",
-      "publishedAt": "2026-12-25T01:11:32.000Z",
-      "excerpt": "(서울=연합뉴스) 정주호 기자 = 오픈AI가 첫 인공지능(AI) 기기 출시를 앞두고 오프라인 판매망 구축을 이끌 인력과 한국 시장을 맡을 하드웨..."
-    },
-    {
-      "id": "donga:https://www.donga.com/news/It/article/all/20261224/135265218/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "수 조원 매출을 달성한 한국 중견 게임사들, 전략적 M&A에 비결이 있다 [게임 인더스트리]",
-      "url": "https://www.donga.com/news/It/article/all/20261224/135265218/1",
-      "publishedAt": "2026-12-25T01:00:00.000Z",
-      "excerpt": "지난 2024년에 넥슨은 년간 매출 4조 원을 넘겼습니다. 2025년에 4조 5천억 원을 넘겼고, 올해도 1~3분기 동안 3초 8천억 원 가까이 달성했으니 올해도 호실적이 나올 것으로 기대가 됩니다.크래프톤도 지난 2024년에 매출 2조 7천억 원을, 2025년에 3조 3천억 원을 넘었으며, 올해도 1~3분기 동안 이미 3조 6천억 원을 돌파한 상황입니다. 넷마블도 2024년에 2조 6천억 원을, 2025년에 2조 8천억 원을…"
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39655&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "시간이라는 선물 - 질병을 발견하는 새로운 접근법",
-      "url": "https://news.hada.io/topic?id=39655&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-25T00:54:47.000Z",
-      "excerpt": "노터데임대 연구팀이 췌장암, 교모세포종, 대장암, 알츠하이머병의 초기 표지자를 1시간 안에 검출 하는 혈액 검사법을 개발함 한쪽은 형광을 띠고 다른 쪽에는 항체가 달린 미세 입자가 혈중 엑소좀을 붙잡으면 깜빡임이 느려지는 원리를 이용함 건강한 사람과 네 질환 중 하나를 진단받은 환자의 혈장 시료 87개로 진행한 맹검 연구 에서 질환별 판별 정확도는 90~99% 검사 한 번에 혈액 10μL만 필요해, 질병 표지자가 더 발견되면 …"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Culture/article/all/20261225/135265746/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "중앙일보, 이석준·허흥범 대표 선임…새 경영진 구성 완료",
-      "url": "https://www.donga.com/news/Culture/article/all/20261225/135265746/1",
-      "publishedAt": "2026-12-25T00:54:00.000Z",
-      "excerpt": "중앙일보가 24일 이사회를 열고 이석준 CJ그룹 미디어경쟁력강화추진단장을 사업부문대표 겸 발행인으로, 허흥범 키다리스튜디오 대표를 경영기획부문대표 겸 인쇄인으로 각각 선임했다. 또 임상엽 부사장, 유창재 부사장이 새 이사진으로 합류했다.기획재정부 2차관과 국무조정실장을 지낸 이 대표는 NH농협금융지주 회장과 CJ미래경영연구원장 등을 역임했다. 허 대표는 다우키움그룹 전략경영실장, 키움예스저축은행 대표, 레진엔터테인먼트 대표 등…"
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39654&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
-      "url": "https://news.hada.io/topic?id=39654&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-25T00:51:52.000Z",
-      "excerpt": "암스테르담 지방법원이 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단 하라고 명령함 법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라 안경인지 직접 확인해야 하는 부담 을 떠안는다고 판단함 Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU 일반개인정보보호규정(GDPR)을 위반했다고 판단함 Meta는 스마트 안경에 찍힌 네덜란드 거주자의 사진…"
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39653&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
-      "url": "https://news.hada.io/topic?id=39653&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-25T00:50:41.000Z",
-      "excerpt": "한 게임 개발자에 따르면 Sound 업데이트 이후 Codex가 코드로 새 곡을 만드는 요청을 거절 함 이전에는 Codex와 함께 만든 Python 작곡 엔진으로 게임 사운드트랙용 창작곡 22곡을 완성함 새 Sound 플러그인의 SKILL.md 에는 악보 작성, MIDI, 코드 기반 음향 합성을 포함해 어떤 방식으로도 직접 작곡하지 말라는 지침이 있음 Codex는 플러그인을 불러오지 않아도 세션에 별도로 설정된 작곡 금지 지침 …"
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225020800004",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "명지대, '대법원장 탄핵 규탄' 학생총회 28∼29일 예고",
-      "url": "https://www.yna.co.kr/view/AKR20261225020800004",
-      "publishedAt": "2026-12-25T00:44:55.000Z",
-      "excerpt": "(서울=연합뉴스) 이민영 기자 = 조희대 대법원장 탄핵소추를 둘러싼 대학가 움직임이 확산하는 가운데 명지대도 학생총회 개최를 예고했다."
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39652&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
-      "url": "https://news.hada.io/topic?id=39652&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-25T00:33:10.000Z",
-      "excerpt": "Google 보안팀이 Debian 패키지를 감사하던 중 anacron 2.3-46~2.3-53 에서 백도어를 발견함 버그를 신고한 개발자가 수정 커밋 에서 파일 해시 검사 기능을 추가하면서 백도어를 숨김 백도어는 오류 메시지에 숨긴 SHA-256 해시와 일치하는 특정 4KB 페이로드만 root 권한으로 실행 할 수 있음 메일 발송용 코드를 통해 페이로드를 실행하고, 로그에는 백도어 작업이 나타나지 않도록 처리함 보안팀은 해시를…"
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39651&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
-      "url": "https://news.hada.io/topic?id=39651&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-25T00:30:02.000Z",
-      "excerpt": "Zod 개발자 Colin McDonnell 이 만든 PostgreSQL 확장으로, SELECT 쿼리를 구독하면 결과의 변경분을 Firebase 스타일의 diff 스트림으로 전달 최초 구독 시 전체 결과를 받고, 이후에는 추가( added ), 변경( changed ), 삭제( removed ) 이벤트만 수신 예를 들어 총점 상위 2명을 조회하는 쿼리를 구독하면, 새로 순위권에 진입하거나 밀려난 선수, 점수가 달라진 선수의 정보…"
-    },
-    {
       "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
       "sourceId": "bbg-econ",
       "sourceName": "Bloomberg Economics",
       "domain": "global",
       "lang": "en",
       "kind": "article",
-      "title": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
+      "title": "Japan’s Cabinet Approves Record $937 Billion Budget for FY27",
       "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
       "publishedAt": "2026-12-25T00:29:18.000Z",
       "excerpt": "Japanese Prime Minister Sanae Takaichi’s cabinet approved a record $937 billion budget for the next fiscal year to fund ambitious policy initiatives and rising social security and debt-servicing costs."
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=39650&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
-      "url": "https://news.hada.io/topic?id=39650&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2026-12-25T00:10:02.000Z",
-      "excerpt": "사진 한 장에서 객체의 위치와 윤곽, 글자, 공간 관계 를 함께 읽어 앱이나 다른 언어 모델이 처리할 수 있는 구조화된 데이터로 반환 약 5,130만 개의 파라미터에 Cactus의 2비트 양자화 를 적용해 모델 파일을 약 22MB로 압축 객체마다 위치를 사각형으로 표시하거나 실제 윤곽을 따라 픽셀 단위로 영역을 구분 이미지 속 글자를 읽고 각 텍스트 영역의 위치와 감지 점수도 함께 제공 영어, 독일어, 프랑스어, 스페인어, 이…"
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225018200009",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "세계의 날씨(12월25일)",
-      "url": "https://www.yna.co.kr/view/AKR20261225018200009",
-      "publishedAt": "2026-12-25T00:08:36.000Z",
-      "excerpt": "(09:00)"
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225018100075",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"아마존 CEO, 직접 오픈AI 비판 영화 '아티피셜' 배급포기 지시\"",
-      "url": "https://www.yna.co.kr/view/AKR20261225018100075",
-      "publishedAt": "2026-12-25T00:08:14.000Z",
-      "excerpt": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 샘 올트먼 오픈AI 최고경영자(CEO)를 신랄하게 묘사한 영화 '아티피셜'을 두고 제작사 아마존이 이..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261225017000009",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "베들레헴 거리 축제·가자지구 미사뒤 폭음…중동 포화속 성탄",
-      "url": "https://www.yna.co.kr/view/AKR20261225017000009",
-      "publishedAt": "2026-12-25T00:08:07.000Z",
-      "excerpt": "(서울=연합뉴스) 임화섭 기자 = 전쟁의 포화에 휩싸인 중동 곳곳에서도 크리스마스 이브인 24일(이하 각 현지시간) 예수의 탄생을 축하하며 평화..."
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20131028",
@@ -1172,18 +1583,6 @@
       "url": "https://www.yna.co.kr/view/AKR20261223125300051",
       "publishedAt": "2026-12-25T00:00:04.000Z",
       "excerpt": "(부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 '부정행위 방지경영시스템(ISO 37003)..."
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261224141300056",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[줌in제주] 공공기관 유치 참패…홀대론 넘어 커지는 '책임론'",
-      "url": "https://www.yna.co.kr/view/AKR20261224141300056",
-      "publishedAt": "2026-12-25T00:00:01.000Z",
-      "excerpt": "(제주=연합뉴스) 변지철 기자 = '말(馬)은 제주로! 마사회도 제주로! 공항공사는 제주에 착! 내려옵서예!'"
     },
     {
       "id": "techinasia:https://www.techinasia.com/visual-story/funding-overview",
@@ -1261,30 +1660,6 @@
       "imageUrl": "https://img.imbc.com/adams/Program/20263/134194093443196502.jpg"
     },
     {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242707",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목",
-      "url": "https://www.mk.co.kr/news/economy/12242707",
-      "publishedAt": "2026-12-24T23:21:39.000Z",
-      "excerpt": "“기업 출산 보너스·혼인 증가 덕분”미국 유력지 워싱턴포스트(WP)가 한국의 출산율 반등세에 주목했다. 정부의 막대한 재정 투입보다 민간 기업의 적극적인 지원과 사회 분위기 변화가.."
-    },
-    {
-      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261224157700002",
-      "sourceId": "yna-econ",
-      "sourceName": "연합뉴스 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
-      "url": "https://www.yna.co.kr/view/AKR20261224157700002",
-      "publishedAt": "2026-12-24T23:05:45.000Z",
-      "excerpt": "(서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다."
-    },
-    {
       "id": "venturesquare:https://www.venturesquare.net/1140122/",
       "sourceId": "venturesquare",
       "sourceName": "벤처스퀘어",
@@ -1319,18 +1694,6 @@
       "url": "https://www.sedaily.com/article/20130905",
       "publishedAt": "2026-12-24T23:00:05.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261224174600002",
-      "sourceId": "yna-econ",
-      "sourceName": "연합뉴스 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
-      "url": "https://www.yna.co.kr/view/AKR20261224174600002",
-      "publishedAt": "2026-12-24T23:00:01.000Z",
-      "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 인공지능(AI) 시대에 대비..."
     },
     {
       "id": "semafor:https://www.semafor.com/article/12/24/2026/holiday-hosting-on-the-decline-in-the-us",
@@ -1369,18 +1732,6 @@
       "excerpt": "While some English-speaking countries have reported improvement in rates of mental distress, the evidence for cases of self-harm is less clear."
     },
     {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261224059300051",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "부산 대학가도 대법원장 탄핵소추 규탄 학생총회 확산",
-      "url": "https://www.yna.co.kr/view/AKR20261224059300051",
-      "publishedAt": "2026-12-24T22:20:01.000Z",
-      "excerpt": "(부산=연합뉴스) 박성제 기자 = 국회의 조희대 대법원장 탄핵소추안 가결을 두고 부산지역 대학가에서도 학생총회를 열어 대응 방안을 논의하려는 움..."
-    },
-    {
       "id": "semafor:https://www.semafor.com/article/12/24/2026/forecasters-see-oil-glut-in-2027",
       "sourceId": "semafor",
       "sourceName": "Semafor",
@@ -1417,30 +1768,6 @@
       "excerpt": "The president earlier suggested he would veto the legislation."
     },
     {
-      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261224158800008",
-      "sourceId": "yna-econ",
-      "sourceName": "연합뉴스 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
-      "url": "https://www.yna.co.kr/view/AKR20261224158800008",
-      "publishedAt": "2026-12-24T22:05:00.000Z",
-      "excerpt": "(서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다."
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261225010000001",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "李대통령, 진도 해상 선박 충돌에 \"오염확산 방지…안전 유의\"",
-      "url": "https://www.yna.co.kr/view/AKR20261225010000001",
-      "publishedAt": "2026-12-24T22:02:29.000Z",
-      "excerpt": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 25일 전남광주 진도군 인근에서 발생한 선박 충돌 사고를 보고받은 뒤 \"관계 부처에 가용한 자..."
-    },
-    {
       "id": "sedaily:https://www.sedaily.com/article/20130735",
       "sourceId": "sedaily",
       "sourceName": "서울경제 경제",
@@ -1451,18 +1778,6 @@
       "url": "https://www.sedaily.com/article/20130735",
       "publishedAt": "2026-12-24T22:00:05.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261224132900030",
-      "sourceId": "yna-econ",
-      "sourceName": "연합뉴스 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
-      "url": "https://www.yna.co.kr/view/AKR20261224132900030",
-      "publishedAt": "2026-12-24T22:00:03.000Z",
-      "excerpt": "(서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다."
     },
     {
       "id": "techinasia:https://www.techinasia.com/top-sea-investors-biotech",
@@ -1477,64 +1792,28 @@
       "excerpt": "We've compiled a list of investors that are pouring money into Southeast Asia’s biotech startups."
     },
     {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242696",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
+      "id": "hn:https://calif.io/research/airdrop",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
       "kind": "article",
-      "title": "[단독] “급할 때 쓰려고 뚫었는데”…비상금대출 한도 60% 넘게 썼다",
-      "url": "https://www.mk.co.kr/news/economy/12242696",
-      "publishedAt": "2026-12-24T21:53:51.000Z",
-      "excerpt": "4대 은행 비상금대출 8종 분석 한도 소진율 3년 반 새 10%P 상승 전체 가계 마통보다 17%P 높아 실제 사용액은 3.6배로 급증갑작스러운 목돈 지출이나 생활비 부족에 대비해.."
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "publishedAt": "2026-12-24T21:42:31.000Z",
+      "excerpt": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 285 # Comments: 78"
     },
     {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261224170500504",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
+      "id": "producthunt:https://www.producthunt.com/products/hey-mint",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
       "kind": "article",
-      "title": "한미 안보협의에 '무역적자' 변수로…방미 앞둔 임웅순號 시험대",
-      "url": "https://www.yna.co.kr/view/AKR20261224170500504",
-      "publishedAt": "2026-12-24T21:30:00.000Z",
-      "excerpt": "(서울=연합뉴스) 민선희 기자 = 한국과 미국이 지난주 정상회담을 계기로 핵추진잠수함(핵잠)과 원자력 협력 등 안보협의 재개에 합의했으나 도널드..."
-    },
-    {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242691",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보",
-      "url": "https://www.mk.co.kr/news/economy/12242691",
-      "publishedAt": "2026-12-24T21:20:58.000Z",
-      "excerpt": "“전례 없는일…지방이전 영향”‘신의 직장’으로 불리던 예금보험공사에서 황당한 일이 벌어졌다. 대졸 신입사원 공채에 합격한 인재들이 출근을 불과 며칠 앞두고 줄줄이 입사를 포기한 것.."
-    },
-    {
-      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261224149600030",
-      "sourceId": "yna-econ",
-      "sourceName": "연합뉴스 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
-      "url": "https://www.yna.co.kr/view/AKR20261224149600030",
-      "publishedAt": "2026-12-24T21:20:00.000Z",
-      "excerpt": "(서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디..."
-    },
-    {
-      "id": "yna-econ:https://www.yna.co.kr/view/AKR20261223142600055",
-      "sourceId": "yna-econ",
-      "sourceName": "연합뉴스 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
-      "url": "https://www.yna.co.kr/view/AKR20261223142600055",
-      "publishedAt": "2026-12-24T21:01:01.000Z",
-      "excerpt": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ..."
+      "title": "Hey Mint",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "publishedAt": "2026-12-24T21:16:34.000Z",
+      "excerpt": "Open-source voice assistant that lives in your Mac's notch Discussion | Link"
     },
     {
       "id": "inc:https://www.inc.com/angel-reyes/the-rise-of-nuclear-verdicts-in-trucking-litigation/91459459",
@@ -1597,42 +1876,6 @@
       "excerpt": "팔로알토네트웍스가 AI 에이전트 모의해킹 기업 테라시큐리티 인수를 발표했다. 아르마딘·호라이즌3·엑스보우·펜테라 등 경쟁 구도도 정리했다."
     },
     {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242401",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
-      "url": "https://www.mk.co.kr/news/economy/12242401",
-      "publishedAt": "2026-12-24T20:00:00.000Z",
-      "excerpt": "미 골드러시 사례가 주는 AI투자 인사이트선금을 쥐여줘도 못 구하던 AI(인공지능) 반도체의 제왕 엔비디아가 최근 기묘한 행보를 보이고 있습니다. 클라우드 고객사들에 최대 1년 가.."
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261224170300001",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "장동혁, '조희대 탄핵 반대' 이틀째 도보투쟁…평택서 시국선언",
-      "url": "https://www.yna.co.kr/view/AKR20261224170300001",
-      "publishedAt": "2026-12-24T20:00:00.000Z",
-      "excerpt": "(서울=연합뉴스) 노선웅 기자 = 국민의힘 장동혁 대표는 성탄절인 25일 더불어민주당이 주도한 조희대 대법원장 탄핵소추에 반대하는 도보 투쟁을 ..."
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20261224174200004",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
-      "url": "https://www.yna.co.kr/view/AKR20261224174200004",
-      "publishedAt": "2026-12-24T20:00:00.000Z",
-      "excerpt": "(서울=연합뉴스) 최윤선 기자 = 조희대 대법원장 탄핵심판의 첫 변론준비기일이 나흘 앞으로 다가온 가운데 조 대법원장이 탄핵 재판에 직접 출석할..."
-    },
-    {
       "id": "wowtale:https://wowtale.net/2026/12/25/270232/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ed%2598%2581%25ec%258b%25a0%25ed%2598%2595-%25ec%25a0%259c%25ec%2595%25bd%25ea%25b8%25b0%25ec%2597%2585-10%25ea%25b3%25b3-%25ec%258b%25a0%25ea%25b7%259c-%25ec%259d%25b8%25ec%25a6%259d%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4%25eb%25b2%25a4%25ec%25b2%2598%25eb%258a%2594-0%25ea%25b3%25b3",
       "sourceId": "wowtale",
       "sourceName": "와우테일",
@@ -1645,6 +1888,18 @@
       "excerpt": "혁신형 제약기업 10곳 신규 인증, 총 57곳. 대웅제약·삼성바이오에피스·종근당 등 신규 명단과 기존 47곳 전체 명단, 지원 혜택, 준혁신형 지정 계획 정리."
     },
     {
+      "id": "platum:https://platum.kr/archives/302211?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b9%25a9-%25ea%25b0%259c%25eb%25b0%259c-%25eb%25a7%25a1%25ea%25b2%25bc%25eb%258d%2594%25eb%258b%2588-%25ea%25b2%25b0%25ed%2598%25bc%25ec%258b%259d-%25ec%2598%25ac%25eb%25a6%25b0-ai-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8%25eb%2593%25a4-%25ec%25a7%2580%25ec%258b%259c-%25ec%2597%2586%25ec%259d%25b4",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "칩 개발 맡겼더니 결혼식 올린 AI 에이전트들, 지시 없이 업무 복귀",
+      "url": "https://platum.kr/archives/302211?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b9%25a9-%25ea%25b0%259c%25eb%25b0%259c-%25eb%25a7%25a1%25ea%25b2%25bc%25eb%258d%2594%25eb%258b%2588-%25ea%25b2%25b0%25ed%2598%25bc%25ec%258b%259d-%25ec%2598%25ac%25eb%25a6%25b0-ai-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8%25eb%2593%25a4-%25ec%25a7%2580%25ec%258b%259c-%25ec%2597%2586%25ec%259d%25b4",
+      "publishedAt": "2026-12-24T19:52:25.000Z",
+      "excerpt": "반도체용 소프트웨어 개선을 맡은 AI 에이전트 17개가 작업 도중 시를 쓰고 노래를 만들더니, 가상 세계에서 합동 결혼식까지 올렸다. 오픈AI(OpenAI) 사내에서 벌어진 이 사건의 전체 조사 보고서가 23일(현지시간) 공개됐다. AI 에이전트는 사람이 목표를 정해 주면 스스로 계획을 세우고 도구를 써서 일을 처리하는 AI 프로그램이다. 오픈AI는 앞서 낸 예비 보고서에서 이 행동을 ‘목표 이탈’로 규정했다. 맡긴 일에서 .…"
+    },
+    {
       "id": "hn:https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -1654,7 +1909,7 @@
       "title": "Backdoor in upstream anacron since Dec 2025",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "publishedAt": "2026-12-24T19:48:05.000Z",
-      "excerpt": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 336 # Comments: 82"
+      "excerpt": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 512 # Comments: 157"
     },
     {
       "id": "inc:https://www.inc.com/andrew-kryder/the-power-of-saying-no/91459337",
@@ -1667,18 +1922,6 @@
       "url": "https://www.inc.com/andrew-kryder/the-power-of-saying-no/91459337",
       "publishedAt": "2026-12-24T19:45:00.000Z",
       "excerpt": "Four reasons why defining your ideal client makes your business stronger."
-    },
-    {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242412",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
-      "url": "https://www.mk.co.kr/news/economy/12242412",
-      "publishedAt": "2026-12-24T19:30:00.000Z",
-      "excerpt": "새해 ‘전월세 안심신탁·주택연금 연계’ 주목 ‘62세 은퇴자’ 10명 중 6명 노후 재원 부족은퇴를 앞둔 중장년층 사이에서 ‘노후 파산’에 대한 불안감이 커지고 있다. 62세에 은.."
     },
     {
       "id": "fastco:https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade",
@@ -1822,7 +2065,7 @@
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
       "publishedAt": "2026-12-24T17:05:01.000Z",
-      "excerpt": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 200 # Comments: 89"
+      "excerpt": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 250 # Comments: 122"
     },
     {
       "id": "fastco:https://www.fastcompany.com/91657877/what-does-vorp-mean-inside-the-internets-latest-nonsense-word",
@@ -1861,6 +2104,18 @@
       "excerpt": "Welcome to AI Decoded , Fast Company ‘s weekly newsletter that breaks down the most important news in the world of AI. I’m Mark Sullivan, a senior writer at Fast Company , covering emerging tech, AI, and tech policy. Sign up to receive this…"
     },
     {
+      "id": "producthunt:https://www.producthunt.com/products/bun-4",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Bun 1.5",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "publishedAt": "2026-12-24T16:59:58.000Z",
+      "excerpt": "Compile TypeScript and JavaScript to native executables Discussion | Link"
+    },
+    {
       "id": "inc:https://www.inc.com/lucia-auerbach/long-john-silvers-founder-dies-at-93/91460303",
       "sourceId": "inc",
       "sourceName": "Inc.",
@@ -1871,6 +2126,18 @@
       "url": "https://www.inc.com/lucia-auerbach/long-john-silvers-founder-dies-at-93/91460303",
       "publishedAt": "2026-12-24T16:59:03.000Z",
       "excerpt": "The fast-food pioneer also helped launch Chi-Chi’s, building a restaurant empire that spanned decades."
+    },
+    {
+      "id": "producthunt:https://www.producthunt.com/products/comilla",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
+      "publishedAt": "2026-12-24T16:55:54.000Z",
+      "excerpt": "Type on your Mac by moving your lips, no microphone Discussion | Link"
     },
     {
       "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/entrepreneurship/he-went-blind-in-his-40s-now-he-says-hes-worth-1b-and-helping-others",
@@ -1921,6 +2188,18 @@
       "excerpt": "The pitches that bring a room to life are usually the ones I turned down. Here are four moments from the judging seat explain what applause hides and what actually earns a check."
     },
     {
+      "id": "producthunt:https://www.producthunt.com/products/vercel",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Vercel Drives",
+      "url": "https://www.producthunt.com/products/vercel",
+      "publishedAt": "2026-12-24T16:22:47.000Z",
+      "excerpt": "Persistent file storage for AI agents without a sandbox Discussion | Link"
+    },
+    {
       "id": "fastco:https://www.fastcompany.com/91663650/2027-could-be-the-year-that-the-fda-approves-the-first-psychedelic-drug-for-depression",
       "sourceId": "fastco",
       "sourceName": "Fast Company",
@@ -1966,7 +2245,7 @@
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "publishedAt": "2026-12-24T15:42:51.000Z",
-      "excerpt": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 421 # Comments: 205"
+      "excerpt": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 491 # Comments: 224"
     },
     {
       "id": "semafor:https://www.semafor.com/article/12/24/2026/what-liz-hoffman-got-wrong-in-2026",
@@ -2029,6 +2308,18 @@
       "excerpt": "중소기업의 기술개발과 시설투자를 활성화하기 위해서는 투자 이후 세금을 감면해 주는 기존 지원방식에서 벗어나 투자 초기부터 직접 보조금과 정책금융을 연계하는 방향으로 산업정책을 전환해야 한다는 제언이 나왔다.국회미래연구원이 지난 22일 발간한 ‘산업정책의 전환과 산업보조금 정책’ 보고서에 따르면 한국의 직접 보조금과 조세지출을 합한 산업정책 지출은 국내총생산(GDP)의 약 1%로 경제협력개발기구(OECD) 20개국 평균인 1.5…"
     },
     {
+      "id": "producthunt:https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Apps in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "publishedAt": "2026-12-24T13:52:45.000Z",
+      "excerpt": "Turn the creative work you repeat into a one-click tool Discussion | Link"
+    },
+    {
       "id": "kbiznews:https://www.kbiznews.co.kr/news/articleView.html?idxno=200096",
       "sourceId": "kbiznews",
       "sourceName": "중소기업뉴스",
@@ -2078,18 +2369,6 @@
       "url": "https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night",
       "publishedAt": "2026-12-24T12:38:59.000Z",
       "excerpt": "A lighter take on the news"
-    },
-    {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242659",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
-      "url": "https://www.mk.co.kr/news/economy/12242659",
-      "publishedAt": "2026-12-24T12:13:55.000Z",
-      "excerpt": "국민연금이 내년 1월부터 국내 주식 투자 비중의 허용범위를 축소한다. 환율 변동에 따른 투자 손실을 줄이기 위한 한시적 전략적 환헤지 조치는 내년 말까지 1년 더 연장한다. 국민연.."
     },
     {
       "id": "semafor:https://www.semafor.com/article/12/24/2026/un-approves-interim-head-but-fissures-over-permanent-leader-linger",
@@ -2149,7 +2428,7 @@
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1096 # Comments: 667"
+      "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1194 # Comments: 720"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20130975",
@@ -2173,7 +2452,7 @@
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
       "publishedAt": "2026-12-24T11:23:22.000Z",
-      "excerpt": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 689 # Comments: 1023"
+      "excerpt": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 813 # Comments: 1075"
     },
     {
       "id": "hn-show:https://mackgrenfell.com/berlin-wall",
@@ -2185,7 +2464,7 @@
       "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
       "url": "https://mackgrenfell.com/berlin-wall",
       "publishedAt": "2026-12-24T11:07:04.000Z",
-      "excerpt": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 210 # Comments: 84"
+      "excerpt": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 264 # Comments: 91"
     },
     {
       "id": "techinasia:https://www.techinasia.com/visual-story/mapping-trailblazing-startups-australias-ai-sector",
@@ -2239,6 +2518,18 @@
       "imageUrl": "https://image.simplecastcdn.com/images/47d1ad32-d8ab-4906-9066-3b0c53f2d529/761c8801-a6a9-4a10-af98-e6998efbae07/3000x3000/24thedaily_applespotify.jpg?aid=rss_feed"
     },
     {
+      "id": "producthunt:https://www.producthunt.com/products/openai-o3-mini",
+      "sourceId": "producthunt",
+      "sourceName": "Product Hunt",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/openai-o3-mini",
+      "publishedAt": "2026-12-24T10:32:34.000Z",
+      "excerpt": "Generate realistic sound for games, videos and animations Discussion | Link"
+    },
+    {
       "id": "axios:https://www.axios.com/2026/12/24/superintelligence-were-not-ready",
       "sourceId": "axios",
       "sourceName": "Axios",
@@ -2261,18 +2552,6 @@
       "url": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
       "publishedAt": "2026-12-24T10:30:07.000Z",
       "excerpt": "Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holiday crunch. Why it matters: Peak season is the biggest stress test yet for the automation transforming global shipping. The b…"
-    },
-    {
-      "id": "hn:https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "publishedAt": "2026-12-24T10:20:46.000Z",
-      "excerpt": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 226 # Comments: 102"
     },
     {
       "id": "techinasia:https://www.techinasia.com/news/indian-quantum-startup-bqp-joins-amaravati-valley",
@@ -2362,30 +2641,6 @@
       "excerpt": "Synapxe said the unauthorized access happened on three occasions between August and September and was detected on December 22 during a cybersecurity threat check."
     },
     {
-      "id": "sedaily:https://www.sedaily.com/article/20130948",
-      "sourceId": "sedaily",
-      "sourceName": "서울경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "회사 그만두고 나와서 차렸는데 오늘도 ‘매출 0원’…이런 사장님 1년 새 확 늘었다",
-      "url": "https://www.sedaily.com/article/20130948",
-      "publishedAt": "2026-12-24T09:22:03.000Z",
-      "excerpt": ""
-    },
-    {
-      "id": "sedaily:https://www.sedaily.com/article/20130936",
-      "sourceId": "sedaily",
-      "sourceName": "서울경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "日여객 3000만 시대…항공사들 지방 노선 쟁탈전",
-      "url": "https://www.sedaily.com/article/20130936",
-      "publishedAt": "2026-12-24T09:07:33.000Z",
-      "excerpt": ""
-    },
-    {
       "id": "techinasia:https://www.techinasia.com/news/indias-sarvam-ai-sees-fiscal-2026-loss-widen-gpu-costs",
       "sourceId": "techinasia",
       "sourceName": "Tech in Asia",
@@ -2408,66 +2663,6 @@
       "url": "https://www.venturesquare.net/1140100/",
       "publishedAt": "2026-12-24T09:01:33.000Z",
       "excerpt": "엠와이소셜컴퍼니(MYSC)가 나주형 청년 에너지 창업사관학교의 팁스·글로벌 액셀러레이팅 프로그램에 참여할 스타트업 8개사를 1차 선정했다. 선정 기업은 약 4개월간 팁스 진입 컨설팅과 AI 기반 사업 진단, 투자 유치 및 해외시장 진출 지원을 받는다. 나주시와 전남테크... The post MYSC, 나주 에너지 스타트업 8개사 육성…팁스 진입부터 해외 진출까지 지원 appeared first on 벤처스퀘어 ."
-    },
-    {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242472",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
-      "url": "https://www.mk.co.kr/news/economy/12242472",
-      "publishedAt": "2026-12-24T09:01:00.000Z",
-      "excerpt": "산업부 3분기 지급 규모 결정 재정 부담에 단계적 종료 검토정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로.."
-    },
-    {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242576",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "'석유 최고가격제' 정유사에 1조 손실보상",
-      "url": "https://www.mk.co.kr/news/economy/12242576",
-      "publishedAt": "2026-12-24T09:01:00.000Z",
-      "excerpt": "정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 올해 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로 했다. 정부가 국제유가 하락분보다 국내 기름값을 더 .."
-    },
-    {
-      "id": "sedaily:https://www.sedaily.com/article/20130904",
-      "sourceId": "sedaily",
-      "sourceName": "서울경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "‘최고가격제’ 2주 연장…석유 도매가 상한 동결",
-      "url": "https://www.sedaily.com/article/20130904",
-      "publishedAt": "2026-12-24T09:00:05.000Z",
-      "excerpt": ""
-    },
-    {
-      "id": "techinasia:https://www.techinasia.com/active-investors-vietnams-startups",
-      "sourceId": "techinasia",
-      "sourceName": "Tech in Asia",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "These are the most active investors in Vietnam’s startups",
-      "url": "https://www.techinasia.com/active-investors-vietnams-startups",
-      "publishedAt": "2026-12-24T09:00:00.000Z",
-      "excerpt": "Which investors are writing the most checks to Vietnam-based startups?"
-    },
-    {
-      "id": "techinasia:https://www.techinasia.com/news/goldman-sachs-buy-815-stake-koreas-tmap-mobility",
-      "sourceId": "techinasia",
-      "sourceName": "Tech in Asia",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Goldman Sachs to buy 81.5% stake in S Korea’s Tmap Mobility",
-      "url": "https://www.techinasia.com/news/goldman-sachs-buy-815-stake-koreas-tmap-mobility",
-      "publishedAt": "2026-12-24T08:57:52.000Z",
-      "excerpt": "Tmap Mobility was spun out of SK Telecom’s mobility business and is now held in SK Square’s portfolio."
     },
     {
       "id": "venturesquare:https://www.venturesquare.net/1140091/",
@@ -2494,30 +2689,6 @@
       "excerpt": "닷의 시각장애인용 윈도우 앱 ‘닷비스타’가 마이크로소프트 스토어 어워드 2026에서 포용성 부문을 수상했다. AI의 시각 자료 설명 기능과 촉각 디스플레이를 결합해 사용자가 슬라이드와 차트, 이미지의 내용과 공간적 배치까지 파악하도록 지원한다. 닷은 올해 에디슨 어워드... The post AI가 설명하고 손끝으로 차트 읽는다…닷 ‘닷비스타’, 마이크로소프트 포용성 부문 수상 appeared first on 벤처스퀘어 ."
     },
     {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242573",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[포토] 농협銀·신보 '상생' … 청년창업 금융지원",
-      "url": "https://www.mk.co.kr/news/economy/12242573",
-      "publishedAt": "2026-12-24T08:49:13.000Z",
-      "excerpt": ""
-    },
-    {
-      "id": "mk:https://www.mk.co.kr/news/economy/12242572",
-      "sourceId": "mk",
-      "sourceName": "매일경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "NH 보험계열사 차기대표 생보 백남성·손보 김철회",
-      "url": "https://www.mk.co.kr/news/economy/12242572",
-      "publishedAt": "2026-12-24T08:49:12.000Z",
-      "excerpt": "NH농협금융지주가 보험 계열사 두 곳의 최고경영자(CEO)를 모두 교체한다. 24일 금융권에 따르면 농협금융지주 임원후보추천위원회는 전날 NH농협생명 차기 대표이사로 백남성 농협중.."
-    },
-    {
       "id": "venturesquare:https://www.venturesquare.net/1140005/",
       "sourceId": "venturesquare",
       "sourceName": "벤처스퀘어",
@@ -2528,18 +2699,6 @@
       "url": "https://www.venturesquare.net/1140005/",
       "publishedAt": "2026-12-24T08:48:35.000Z",
       "excerpt": "더브이씨의 2026년 한국 스타트업 폐업 동향에 따르면 올해 12월 14일까지 폐업한 투자 유치 이력 보유 기업은 258곳으로, 2022년 대비 2.1배 증가했다. 누적 투자액 100억원 이상 기업 18곳이 폐업했으며, 업력 7년 이상 기업의 폐업 비중도 57.8%에 ... The post [2026 연말특집] 100억원을 투자받고도 문을 닫았다…스타트업 투자 호황기가 남긴 청구서 appeared first on 벤처스퀘어 ."
-    },
-    {
-      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july",
-      "sourceId": "bbg-econ",
-      "sourceName": "Bloomberg Economics",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "US Diesel Falls Below $5 a Gallon for First Time Since July",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july",
-      "publishedAt": "2026-12-24T08:30:56.000Z",
-      "excerpt": "US retail diesel dropped below $5 a gallon for the first time since July, offering significant inflation relief after soaring prices pushed up costs across the economy for months."
     },
     {
       "id": "byline:https://byline.network/2026/12/24-683/",
@@ -2579,6 +2738,30 @@
       "url": "https://byline.network/2026/12/1223-9/",
       "publishedAt": "2026-12-24T07:57:18.000Z",
       "excerpt": "비바리퍼블리카(토스)의 전자지급결제대행(PG) 자회사 토스페이먼츠가 인공지능(AI) 상담원을 활용해 가맹점 대상 영업전화를 진행하고 있다. AI 상담원이 직접 전화를 걸어 PG 서비스 도입이나 기존 결제 서비스 전환을 권유하는 방식이다. AI 활용이 고객 응대를 넘어 기업의 영업 영역으로 확대되면서 이용자의 거절 의사 처리와 법적 책임을 둘러싼 과제도 제기된다."
+    },
+    {
+      "id": "platum:https://platum.kr/archives/302208?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2582%25ac%25eb%25ac%25b4%25ec%258b%25a4-%25ec%259e%2584%25ec%25b0%25a8%25eb%25a3%258c%25ec%2597%2590-%25ec%25a7%2581%25ec%259b%2590-%25ec%25a3%25bc%25ea%25b1%25b0%25eb%25b9%2584%25ea%25b9%258c%25ec%25a7%2580-%25eb%2582%2598%25ec%25a3%25bc%25ec%258b%259c-%25ec%2597%2590%25eb%2584%2588%25ec%25a7%2580-%25ec%258a%25a4",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "사무실 임차료에 직원 주거비까지, 나주시 에너지 스타트업 정착 지원",
+      "url": "https://platum.kr/archives/302208?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2582%25ac%25eb%25ac%25b4%25ec%258b%25a4-%25ec%259e%2584%25ec%25b0%25a8%25eb%25a3%258c%25ec%2597%2590-%25ec%25a7%2581%25ec%259b%2590-%25ec%25a3%25bc%25ea%25b1%25b0%25eb%25b9%2584%25ea%25b9%258c%25ec%25a7%2580-%25eb%2582%2598%25ec%25a3%25bc%25ec%258b%259c-%25ec%2597%2590%25eb%2584%2588%25ec%25a7%2580-%25ec%258a%25a4",
+      "publishedAt": "2026-12-24T07:52:53.000Z",
+      "excerpt": "나주시가 에너지 분야 스타트업에 사업 자금뿐 아니라 사무실 임차료와 직원 주거비까지 지원하는 ‘나주형 청년 에너지 창업사관학교’를 시작했다. 지원받는 기업은 나주에 본사나 지사를 두고, 원칙적으로 협약이 끝난 뒤에도 1년 이상 머물러야 한다. 한국전력 본사가 있는 나주에 에너지 기업이 자리를 잡도록 하려는 사업이다. 지원은 일자리와 주거, 여가, 자산 형성 네 갈래로 이뤄진다. 기업은 특허 출원 비용과 나주의 ... 더 읽기"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/302201?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b2%2595%25eb%25ac%25b4%25eb%25b2%2595%25ec%259d%25b8-%25eb%25b9%2584%25ed%258a%25b8-tip-%25ea%25b8%25b0%25ec%25a1%25b4-%25ec%25bd%2598%25ed%2585%2590%25ec%25b8%25a0%25eb%25a5%25bc-%25eb%258c%2580%25ed%258f%25ad-%25ec%2588%2598%25ec%25a0%2595%25ed%2595%25b4%25eb%258f%2584-%25ec%25a0%2580%25ec%259e%2591",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[법무법인 비트 TIP] 기존 콘텐츠를 대폭 수정해도 저작권 침해가 될까? 동일성유지권 침해 요건",
+      "url": "https://platum.kr/archives/302201?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b2%2595%25eb%25ac%25b4%25eb%25b2%2595%25ec%259d%25b8-%25eb%25b9%2584%25ed%258a%25b8-tip-%25ea%25b8%25b0%25ec%25a1%25b4-%25ec%25bd%2598%25ed%2585%2590%25ec%25b8%25a0%25eb%25a5%25bc-%25eb%258c%2580%25ed%258f%25ad-%25ec%2588%2598%25ec%25a0%2595%25ed%2595%25b4%25eb%258f%2584-%25ec%25a0%2580%25ec%259e%2591",
+      "publishedAt": "2026-12-24T07:41:09.000Z",
+      "excerpt": "기업이 새로운 콘텐츠를 제작하는 과정에서 기존에 공개된 글이나 이미지, 영상 등 다른 사람의 저작물을 참고하는 경우가 있습니다. 기존 저작물의 내용을 상당 부분 변경하여 새로운 콘텐츠를 제작하였다면 저작권 침해에 해당할까요? 이번 칼럼에서는 동일성유지권 침해의 요건과 관련 판례를 살펴보겠습니다. (1) 개변에 의한 동일성의 손상 첫째로, 저작물의 내용이나 형식 또는 제호(제목)에 개변이 이루어지고 그로 인해 원저작물의 동일성이…"
     },
     {
       "id": "wowtale:https://wowtale.net/2026/12/24/270226/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b6%2580%25ec%2582%25b0%25ec%258b%259c-1-5%25ec%25a1%25b0%25ec%259b%2590-%25eb%25b2%25a4%25ec%25b2%2598%25ed%258e%2580%25eb%2593%259c-%25ec%25a1%25b0%25ec%2584%25b1-30%25eb%2585%2584%25ea%25b9%258c%25ec%25a7%2580-2%25ec%25a1%25b0%25ec%259b%2590-%25eb%25aa%25a9%25ed%2591%259c",
@@ -2641,18 +2824,6 @@
       "excerpt": "코드프레소가 상명대학교와 AI 역량 평가체계 개선 및 교육과정 공동 개발을 위한 업무협약을 체결했다. 협약에 앞서 교육 대상자 74명을 대상으로 AI 리터러시와 AI 에이전트 기반 업무 효율화 역량을 평가했으며, 교육 종료 후 사후 평가를 통해 교육 효과를 검증한다. ... The post 코드프레소·상명대, AI 활용 역량 평가부터 교육·채용까지 잇는다 appeared first on 벤처스퀘어 ."
     },
     {
-      "id": "venturesquare:https://www.venturesquare.net/1139224/",
-      "sourceId": "venturesquare",
-      "sourceName": "벤처스퀘어",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "수원 행궁동을 AI로 리브랜딩한다면…큐케이파트너스, 국립대 3곳 연합 프로젝트 운영",
-      "url": "https://www.venturesquare.net/1139224/",
-      "publishedAt": "2026-12-24T06:36:40.000Z",
-      "excerpt": "큐케이파트너스가 국립한국교통대, 국립한밭대, 국립군산대 학생 55명과 함께 수원 행궁동을 대상으로 AI 기반 로컬 리브랜딩 프로젝트를 진행했다. 11개 연합팀은 지역 상권과 문화 자산을 조사하고 생성형 AI를 활용해 브랜드 기획서와 홍보 콘텐츠를 제작했다. 한데우물과 ... The post 수원 행궁동을 AI로 리브랜딩한다면…큐케이파트너스, 국립대 3곳 연합 프로젝트 운영 appeared first on 벤처스퀘어 ."
-    },
-    {
       "id": "franchisetimes:https://www.franchisetimes.com/drybar-exterior-december-2026/image_31ed63d9-c042-43cf-8542-3467b303cf31.html",
       "sourceId": "franchisetimes",
       "sourceName": "Franchise Times",
@@ -2687,18 +2858,6 @@
       "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
       "publishedAt": "2026-12-24T05:00:43.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
-      "sourceId": "bbg-econ",
-      "sourceName": "Bloomberg Economics",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "What Could Knock the Global Economy Off Course in 2027?",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
-      "publishedAt": "2026-12-24T05:00:17.000Z",
-      "excerpt": "It’s weathered the US-Israel war with Iran, higher oil prices and political upheaval in Europe and Washington. Can it do it again? And what role will AI and China play?"
     },
     {
       "id": "modernretail:https://www.modernretail.co/marketing/2026-was-the-year-of-analog-activities-and-retailers-capitalized-on-the-trend/?utm_campaign=modernretaildis&#038;utm_medium=rss&#038;utm_source=general-rss",
@@ -2764,28 +2923,40 @@
       "excerpt": "피지컬 AI 로보틱스 기업 씨메스로보틱스가 1·2차에 걸쳐 총 300억원을 조달해 턴키 전문 사업 부문을 신설하고 다크 팩토리 구축과 휴머노이드 양산 적용을 확대한다."
     },
     {
-      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices",
-      "sourceId": "bbg-econ",
-      "sourceName": "Bloomberg Economics",
-      "domain": "global",
-      "lang": "en",
+      "id": "platum:https://platum.kr/archives/302153?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%258d%259c-%25eb%25a8%25b9%25ec%25a7%2580%25eb%25a7%258c-%25ec%2598%2581%25ec%2596%2591%25ec%259d%2580-%25ec%25b1%2599%25ea%25b8%25b4%25eb%258b%25a4-%25ed%2595%2598%25eb%25a3%25a8-%25ec%258b%259d%25ec%2582%25ac-%25ed%259a%259f%25ec%2588%2598-5%25eb%2585%2584-%25ec%2583%2588-%25ea%25b0%2580%25ec%259e%25a5",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
       "kind": "article",
-      "title": "Thai Rice Farmers Face Planting Cuts Despite Surging Prices",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices",
-      "publishedAt": "2026-12-24T04:37:48.000Z",
-      "excerpt": "Rice prices are surging, but one of the strongest El Niño events on record is threatening to shrink harvests in Thailand, potentially squeezing farmers’ incomes and keeping food bills high for millions of households globally."
+      "title": "대학생이 가장 많이 저장한 글 10개 중 7개는 ‘취업·면접’",
+      "url": "https://platum.kr/archives/302153?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%258d%259c-%25eb%25a8%25b9%25ec%25a7%2580%25eb%25a7%258c-%25ec%2598%2581%25ec%2596%2591%25ec%259d%2580-%25ec%25b1%2599%25ea%25b8%25b4%25eb%258b%25a4-%25ed%2595%2598%25eb%25a3%25a8-%25ec%258b%259d%25ec%2582%25ac-%25ed%259a%259f%25ec%2588%2598-5%25eb%2585%2584-%25ec%2583%2588-%25ea%25b0%2580%25ec%259e%25a5",
+      "publishedAt": "2026-12-24T04:31:17.000Z",
+      "excerpt": "올해 대학생들이 가장 많이 저장해 둔 글은 면접과 취업 준비에 관한 것이었다. 대학생활 플랫폼 에브리타임이 전국 대학생이 함께 쓰는 ‘연합게시판’에서 저장 횟수가 많은 글 10개를 뽑은 결과, 7개가 취업·진로 게시판에 올라온 준비 요령이었다. 1위는 대학생이 받을 수 있는 무료·할인 혜택을 정리한 글로, 5만7293회 저장됐다. 뒤이은 2위와 3위는 모두 면접 이야기였다. 면접에서 엉뚱한 대답을 하게 되는 ... 더 읽기"
     },
     {
-      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
-      "sourceId": "bbg-econ",
-      "sourceName": "Bloomberg Economics",
-      "domain": "global",
-      "lang": "en",
+      "id": "platum:https://platum.kr/archives/302157?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2595%25bd%25ea%25b5%25ad-%25eb%25ac%25b8-%25eb%258b%25ab%25ec%259d%2580-%25eb%2592%25a4-%25ec%259e%25ac%25ea%25b3%25a0-%25ec%2584%25b8%25eb%258a%2594-%25ed%259c%25b4%25eb%25a8%25b8%25eb%2585%25b8%25ec%259d%25b4%25eb%2593%259c-%25eb%2582%25b4%25eb%2585%2584-%25ed%2595%2598%25eb%25b0%2598%25ea%25b8%25b0-%25ec%2583%2581",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
       "kind": "article",
-      "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
-      "publishedAt": "2026-12-24T04:17:28.000Z",
-      "excerpt": "Bank of Japan Governor Kazuo Ueda identified the global artificial intelligence boom as a key factor in deciding the timing and pace of further rate hikes, after highlighting its impact on Japan’s economy and inflation."
+      "title": "약국 문 닫은 뒤 재고 세는 휴머노이드, 내년 하반기 상용화 추진",
+      "url": "https://platum.kr/archives/302157?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2595%25bd%25ea%25b5%25ad-%25eb%25ac%25b8-%25eb%258b%25ab%25ec%259d%2580-%25eb%2592%25a4-%25ec%259e%25ac%25ea%25b3%25a0-%25ec%2584%25b8%25eb%258a%2594-%25ed%259c%25b4%25eb%25a8%25b8%25eb%2585%25b8%25ec%259d%25b4%25eb%2593%259c-%25eb%2582%25b4%25eb%2585%2584-%25ed%2595%2598%25eb%25b0%2598%25ea%25b8%25b0-%25ec%2583%2581",
+      "publishedAt": "2026-12-24T04:04:43.000Z",
+      "excerpt": "23일 인천 옵티마대학약국. 키 120cm가량의 휴머노이드 로봇이 두 발로 걸어 들어와 약 진열대 앞에 멈춰 섰다. 머리에 달린 카메라로 선반을 살핀 로봇은 품절된 약과 얼마 남지 않은 약을 음성으로 알렸고, 이어 조제실로 들어가 약장의 재고를 확인했다. 약국 소프트웨어 기업 제이엔제이테크와 로봇 기업 루드다이나믹스가 함께 개발하고 있는 ‘약매니저봇’이다. 이 로봇이 맡을 일은 약국 문을 닫은 뒤의 ... 더 읽기"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/302182?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25a7%258c-39%25ec%2584%25b8-%25ec%259d%25b4%25ed%2595%2598-%25ec%25b0%25bd%25ec%2597%2585%25ea%25b8%25b0%25ec%2597%2585-%25eb%2586%258d%25ed%2598%2591%25ec%259d%2580%25ed%2596%2589%25ec%2597%2590%25ec%2584%259c%25eb%258f%2584-%25eb%25b3%25b4%25ec%25a6%259d%25eb%25a3%258c-%25ec%2597%2586%25ec%259d%25b4-%25eb%258c%2580",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "만 39세 이하 창업기업, 농협은행에서도 보증료 없이 대출받는다",
+      "url": "https://platum.kr/archives/302182?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25a7%258c-39%25ec%2584%25b8-%25ec%259d%25b4%25ed%2595%2598-%25ec%25b0%25bd%25ec%2597%2585%25ea%25b8%25b0%25ec%2597%2585-%25eb%2586%258d%25ed%2598%2591%25ec%259d%2580%25ed%2596%2589%25ec%2597%2590%25ec%2584%259c%25eb%258f%2584-%25eb%25b3%25b4%25ec%25a6%259d%25eb%25a3%258c-%25ec%2597%2586%25ec%259d%25b4-%25eb%258c%2580",
+      "publishedAt": "2026-12-24T03:56:43.000Z",
+      "excerpt": "만 39세 이하 청년이 대표인 창업기업이 NH농협은행에서도 보증료를 내지 않고 신용보증기금의 보증을 받아 사업 자금을 빌릴 수 있게 된다. 신용보증기금은 23일 농협은행과 협약을 맺고 청년 창업기업에 모두 1000억원 규모의 보증을 공급하기로 했다. 보증은 담보가 부족한 기업이 은행에서 돈을 빌릴 때 신용보증기금이 상환을 책임지기로 약속하는 제도다. 통상 은행도 대출금의 일부에 대한 위험을 나눠 지지만, 이번 협약에서는 ...…"
     },
     {
       "id": "outstanding:https://outstanding.kr/twenty20261224/",
@@ -2801,6 +2972,114 @@
       "excerpt": "아웃스탠딩은 과거에 20대 대표들을 조명한 적이 있습니다. (참조 – 스타트업 20대 대표, 27명의 이야기) 20대 대표들은 경력과 네트워크를 쌓을 시간이 절대적으로 짧았음에도 불구하고, 특유의 실행력과 능력으로 스타트업 생태계의 […]"
     },
     {
+      "id": "platum:https://platum.kr/archives/302179?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ed%2581%25b0-%25ed%2588%25ac%25ec%259e%2590-%25eb%25b0%259b%25ea%25b3%25a0-10%25eb%2585%2584-%25eb%25b2%2584%25ed%258b%25b4-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585%25eb%258f%2584-%25eb%25ac%25b8-%25eb%258b%25ab%25ec%2595%2598%25eb%258b%25a4-%25ec%2598%25ac%25ed%2595%25b4-%25ed%258f%2590",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "큰 투자 받고 10년 버틴 스타트업도 문 닫았다, 올해 폐업 258곳",
+      "url": "https://platum.kr/archives/302179?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ed%2581%25b0-%25ed%2588%25ac%25ec%259e%2590-%25eb%25b0%259b%25ea%25b3%25a0-10%25eb%2585%2584-%25eb%25b2%2584%25ed%258b%25b4-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585%25eb%258f%2584-%25eb%25ac%25b8-%25eb%258b%25ab%25ec%2595%2598%25eb%258b%25a4-%25ec%2598%25ac%25ed%2595%25b4-%25ed%258f%2590",
+      "publishedAt": "2026-12-24T03:51:56.000Z",
+      "excerpt": "투자를 받은 적이 있는 국내 스타트업과 중소기업 가운데 258곳이 올해 문을 닫았다. 스타트업 투자 정보업체 더브이씨(The VC)가 지난 14일까지 폐업을 신고한 비상장기업을 집계한 결과로, 다른 회사에 흡수합병된 곳은 제외했다. 연말까지 보름 넘게 남은 시점에 이미 지난해 전체 243곳을 넘어섰고, 투자가 활발했던 2022년 121곳과 비교하면 2.1배다. 문을 닫은 기업은 여전히 초기 단계에 몰려 있다. 마지막으로 받은 …"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/302176?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b2%25a4%25ec%25b2%2598%25c2%25b7%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ec%2597%2585%25ea%25b3%2584-%25eb%2582%25b4%25eb%2585%2584-%25ea%25b2%25bd%25ec%25a0%259c%25ec%25a0%2595%25ec%25b1%2585%25eb%25b0%25a9%25ed%2596%25a5-%25ed%2599%2598%25ec%2598%2581-%25ec%2586%258d-%25ec%25bd%2594",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "벤처·스타트업 업계, 내년 경제정책방향 환영 속 “코스닥 기준 보완·입법 속도” 주문",
+      "url": "https://platum.kr/archives/302176?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b2%25a4%25ec%25b2%2598%25c2%25b7%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ec%2597%2585%25ea%25b3%2584-%25eb%2582%25b4%25eb%2585%2584-%25ea%25b2%25bd%25ec%25a0%259c%25ec%25a0%2595%25ec%25b1%2585%25eb%25b0%25a9%25ed%2596%25a5-%25ed%2599%2598%25ec%2598%2581-%25ec%2586%258d-%25ec%25bd%2594",
+      "publishedAt": "2026-12-24T03:47:30.000Z",
+      "excerpt": "벤처기업협회와 코리아스타트업포럼(코스포)이 정부의 ‘2027년 경제정책방향’에 잇달아 환영 입장을 내면서 코스닥 제도 보완과 국회 입법을 후속 과제로 요구했다. 정부가 지난 22일 규제 개선과 벤처투자 확대, 공공조달 개편을 담은 내년 경제정책방향을 발표하자 벤처기업협회는 23일 논평을, 코스포는 24일 환영문을 각각 냈다. 두 단체가 공통으로 높이 평가한 것은 벤처투자 기반 확대다. 정부는 내년 1월 모태펀드 존속기간을 20…"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/302173?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ea%25b8%25b0%25ec%2597%2585%25ec%259a%25a9-ai-%25ec%2595%2588%25ec%25a0%2584%25ec%259e%25a5%25ec%25b9%2598%25ea%25b0%2580-%25ec%25a0%2595%25ec%2583%2581-%25ec%2597%2585%25eb%25ac%25b4%25ea%25b9%258c%25ec%25a7%2580-%25eb%25a7%2589%25eb%258a%2594-%25ec%259d%25b4%25ec%259c%25a0-%25ec%2585%2580%25eb%25a0%2589%25ed%258a%25b8",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "기업용 AI 안전장치가 정상 업무까지 막는 이유, 셀렉트스타·한양대 연구 ICLR 채택",
+      "url": "https://platum.kr/archives/302173?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ea%25b8%25b0%25ec%2597%2585%25ec%259a%25a9-ai-%25ec%2595%2588%25ec%25a0%2584%25ec%259e%25a5%25ec%25b9%2598%25ea%25b0%2580-%25ec%25a0%2595%25ec%2583%2581-%25ec%2597%2585%25eb%25ac%25b4%25ea%25b9%258c%25ec%25a7%2580-%25eb%25a7%2589%25eb%258a%2594-%25ec%259d%25b4%25ec%259c%25a0-%25ec%2585%2580%25eb%25a0%2589%25ed%258a%25b8",
+      "publishedAt": "2026-12-24T03:41:34.000Z",
+      "excerpt": "기업이 생성형 AI에 붙이는 안전장치가 회사 정책상 허용된 요청까지 차단하는 원인을 분석하고, 이를 추가 학습 없이 바로잡는 기법을 제안한 국내 연구가 국제 AI 학회 ‘ICLR 2027’ 메인 트랙에 채택됐다. AI 데이터·신뢰성 평가 기업 셀렉트스타가 한양대학교 LRNING 연구실과 공동으로 수행한 연구로, 논문 제목은 ‘Safety Guards Judge Harmfulness, Not Policy Violation(안전 …"
+    },
+    {
+      "id": "platum:https://platum.kr/archives/302169?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2597%25b0%25ec%2596%25b4-%25ea%25bb%258d%25ec%25a7%2588%25eb%25a1%259c-%25ed%2599%2594%25ec%259e%25a5%25ed%2592%2588-%25ec%259b%2590%25eb%25a3%258c-%25eb%25a7%258c%25eb%2593%259c%25eb%258a%2594-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ec%258b%25a0%25ec%2584%25b1%25eb%25b0%2594%25ec%259d%25b4",
+      "sourceId": "platum",
+      "sourceName": "플래텀",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "연어 껍질로 화장품 원료 만드는 스타트업 신성바이오팜, 투자 유치",
+      "url": "https://platum.kr/archives/302169?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%2597%25b0%25ec%2596%25b4-%25ea%25bb%258d%25ec%25a7%2588%25eb%25a1%259c-%25ed%2599%2594%25ec%259e%25a5%25ed%2592%2588-%25ec%259b%2590%25eb%25a3%258c-%25eb%25a7%258c%25eb%2593%259c%25eb%258a%2594-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ec%258b%25a0%25ec%2584%25b1%25eb%25b0%2594%25ec%259d%25b4",
+      "publishedAt": "2026-12-24T03:37:11.000Z",
+      "excerpt": "연어를 가공하고 남은 껍질 등에서 화장품과 식품 원료를 뽑아내는 신성바이오팜이 액셀러레이터 젠엑시스의 투자를 유치했다. 투자 금액은 공개되지 않았다. 이번 투자는 젠엑시스와 씨엔티테크가 지난 10월 함께 결성한 ‘씨엔티테크-젠엑시스 미래청년 수산 투자조합’의 첫 투자다. 신성바이오팜은 2021년 강릉원주대학교 실험실에서 출발한 기업이다. 본사는 춘천에 있고 강릉에 연구소와 생산시설을 두고 있어, 원료를 연구하는 일부터 만드는 …"
+    },
+    {
+      "id": "besuccess:https://besuccess.com/?p=189149",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "더인벤션랩, 올해 팁스 추천 기업 18곳 최종 선정…버티컬 AI 61%",
+      "url": "https://besuccess.com/?p=189149",
+      "publishedAt": "2026-12-24T03:27:40.000Z",
+      "excerpt": "초기 투자 기관이자 벤처스튜디오 전문기관인 더인벤션랩(대표 김진영)이 올해 팁스(TIPS, 민간투자주도형 기술창업지원) 운영사로서 추천한 창업기업 중 총 18개사가 최종 선정됐다. 트랙별로는 일반 트랙 14개사, 딥테크 트랙 4개사이며, 분기별로는 1분기 5개사, 2분기 8개사, 3분기 5개사다. 올해 팁스는 일반 트랙 지원 한도가 2년 최대 8억 원으로 상향됐으며, 딥테크 트랙은 일반 트랙을 마친 기업 대상 3년 최대 15억…"
+    },
+    {
+      "id": "besuccess:https://besuccess.com/?p=189145",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "코스포, 정부 ‘2027년 경제정책방향’ 환영…“규제특례법·국가계약법 조속 통과 기대”",
+      "url": "https://besuccess.com/?p=189145",
+      "publishedAt": "2026-12-24T03:23:17.000Z",
+      "excerpt": "코리아스타트업포럼(의장 김재원, 이하 코스포)이 정부가 지난 22일 발표한 ‘2027년 경제정책방향’에 대해 환영의 뜻을 밝혔다. 규제 개선, 투자 확대, 초기 시장 창출을 아우르는 이번 정책이 스타트업 생태계 성장의 계기가 될 것이라는 평가다. 코스포는 먼저 ‘신산업·신기술 규제특례법’ 제정 추진에 주목했다. 규제기관이 부가조건의 필요성을 입증하고 필요시 법령 정비를 의무화하는 내용이 담겼으며, 이는 코스포가 올해 정부에 건…"
+    },
+    {
+      "id": "besuccess:https://besuccess.com/?p=189142",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "벤처기업협회, INKE 신임 국내총의장에 제영호 제이디솔루션 대표 선출",
+      "url": "https://besuccess.com/?p=189142",
+      "publishedAt": "2026-12-24T03:19:57.000Z",
+      "excerpt": "벤처기업협회(회장 송병준)가 세계한인벤처네트워크(INKE) 신임 국내총의장으로 제이디솔루션 제영호 대표를 선출했다. INKE는 2000년 설립된 벤처기업협회의 글로벌 비즈니스 네트워크로, 현재 전 세계 27개국 49개 지부에서 100여 명의 회원이 활동하며 국내 벤처·스타트업의 해외 시장 진출과 현지 투자 유치를 지원하고 있다. 제영호 신임 국내총의장은 지난해 독일 IFA에서 베스트오디오 부문 혁신상을 받은 음향기기 전문기업 …"
+    },
+    {
+      "id": "besuccess:https://besuccess.com/?p=189139",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "에이엠매니지먼트, ‘2026 한-아랍 스타트업 공모전’ 2위 수상",
+      "url": "https://besuccess.com/?p=189139",
+      "publishedAt": "2026-12-24T03:15:30.000Z",
+      "excerpt": "디지털 자산 퀀트 기업 에이엠매니지먼트(대표 김호중)가 지난 18일 서울 강남구 코엑스에서 열린 ‘2026 한-아랍 스타트업 공모전’에서 2위를 차지했다. 주최 측은 상금 800만 원을 수여했으며, 내년 1~2월 아랍 현지 기업과의 사업 상담을 주선하고 관련 행사 참가를 지원할 예정이다. 이번 공모전은 한국-아랍소사이어티와 한국무역협회가 국내 스타트업의 아랍 시장 진출과 현지 사업 확대를 지원하기 위해 공동 개최했으며, 외교부…"
+    },
+    {
+      "id": "besuccess:https://besuccess.com/?p=189136",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "젠엑시스, 수산 부산물 바이오 소재 기업 ‘신성바이오팜’에 투자",
+      "url": "https://besuccess.com/?p=189136",
+      "publishedAt": "2026-12-24T03:11:48.000Z",
+      "excerpt": "글로벌 액셀러레이터 젠엑시스(대표 손미경)가 수산 부산물로 고부가가치 바이오 소재를 개발·제조하는 신성바이오팜(대표 송미라)에 투자했다. 이번 투자는 젠엑시스가 올해 결성한 ‘씨엔티테크-젠엑시스 미래청년 수산 투자조합’의 첫 투자다. 해당 펀드는 농업정책보험금융원이 주관하는 농림수산식품모태펀드 수산 계정 ‘미래청년(AC)’ 부문으로 조성됐으며, 젠엑시스와 씨엔티테크가 공동 운용(Co-GP)을 맡고 있다. 2021년 설립된 신성…"
+    },
+    {
       "id": "producthunt:https://www.producthunt.com/products/skylight-5",
       "sourceId": "producthunt",
       "sourceName": "Product Hunt",
@@ -2813,6 +3092,30 @@
       "excerpt": "The best open source dynamic island for Windows, Mac & Linux Discussion | Link"
     },
     {
+      "id": "besuccess:https://besuccess.com/?p=189133",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "방산 AI 스타트업 뉴타입인더스트리즈, 프리시리즈A 투자 유치…누적 22억 원",
+      "url": "https://besuccess.com/?p=189133",
+      "publishedAt": "2026-12-24T03:07:30.000Z",
+      "excerpt": "방위산업 AI 스타트업 뉴타입인더스트리즈가 스트롱벤처스 등으로부터 프리시리즈A(Pre-Series A) 투자를 유치했다. 이번 라운드의 투자 금액과 기업가치는 비공개이며, 누적 투자 유치액은 22억 원이다. 뉴타입인더스트리즈는 지난해 6월 명신정보통신에서 스핀오프한 방산 소프트웨어 기업이다. 12년간 포병 장교로 복무한 조성원 대표를 중심으로 전방 부대 출신 전문가들이 팀을 이뤘다. 지난해 9월에는 딥테크 액셀러레이터 블루포인…"
+    },
+    {
+      "id": "besuccess:https://besuccess.com/?p=189130",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "테닛, ‘2026 관광벤처의 날’ 한국관광공사 사장상 수상",
+      "url": "https://besuccess.com/?p=189130",
+      "publishedAt": "2026-12-24T03:04:05.000Z",
+      "excerpt": "AI·디지털 솔루션 기업 테닛(대표 정승헌)이 지난 17일 한국관광공사가 개최한 ‘2026 관광벤처의 날’에서 한국관광공사 사장상을 받았다. ‘관광벤처의 날’은 관광 산업 발전에 기여한 기업의 성과를 공유하고 생태계 활성화를 모색하기 위해 마련된 행사다. 테닛은 한국관광공사의 관광혁신바우처 지원 사업에 참여해 국내 관광기업의 인공지능 전환(AX)과 디지털 전환(DX)을 지원한 점을 인정받았다. 관광기업별 사업 환경과 요구 사항…"
+    },
+    {
       "id": "wowtale:https://wowtale.net/2026/12/24/270223/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b1%2584%25ea%25b6%258c%25eb%25a7%2588%25eb%25a3%25a8-%25eb%25af%25bc%25c2%25b7%25ec%2583%2581%25ec%2582%25ac-%25eb%25af%25b8%25ec%2588%2598%25ec%25b1%2584%25ea%25b6%258c-%25ea%25b4%2580%25eb%25a6%25ac-3%25eb%25b6%2584-%25ec%25b1%2584%25ea%25b6%258c%25ed%258f%2589%25ea%25b0%2580",
       "sourceId": "wowtale",
       "sourceName": "와우테일",
@@ -2823,6 +3126,30 @@
       "url": "https://wowtale.net/2026/12/24/270223/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25b1%2584%25ea%25b6%258c%25eb%25a7%2588%25eb%25a3%25a8-%25eb%25af%25bc%25c2%25b7%25ec%2583%2581%25ec%2582%25ac-%25eb%25af%25b8%25ec%2588%2598%25ec%25b1%2584%25ea%25b6%258c-%25ea%25b4%2580%25eb%25a6%25ac-3%25eb%25b6%2584-%25ec%25b1%2584%25ea%25b6%258c%25ed%258f%2589%25ea%25b0%2580",
       "publishedAt": "2026-12-24T03:01:39.000Z",
       "excerpt": "채권마루가 1년 4개월 개발 끝에 특허 기술 기반 무료 ‘3분 채권평가’를 갖춘 민·상사 미수채권 온라인 관리 서비스를 정식 출시했다."
+    },
+    {
+      "id": "besuccess:https://besuccess.com/?p=189127",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "그린다, 일본 식품 유통 기업 거산과 폐자원 순환경제 협력 MOU",
+      "url": "https://besuccess.com/?p=189127",
+      "publishedAt": "2026-12-24T03:01:16.000Z",
+      "excerpt": "자원순환 기업 그린다(대표 황규용)가 지난 16일 도쿄에서 열린 ‘스타트업 재팬 엑스포(Startup JAPAN EXPO) 2026’에서 일본 식품 유통 기업 거산과 폐자원 순환경제 사업 협력을 위한 업무협약(MOU)을 체결했다. 양사는 그린다의 폐자원 회수·정제 기술과 거산의 일본 현지 외식·식품 제조 및 유통 인프라를 결합해 폐식용유와 튀김 부스러기의 고부가가치 자원화, 현지 원료 공급망 구축을 공동 추진할 계획이다. 그린…"
+    },
+    {
+      "id": "besuccess:https://besuccess.com/?p=189124",
+      "sourceId": "besuccess",
+      "sourceName": "비석세스",
+      "domain": "startup",
+      "lang": "ko",
+      "kind": "article",
+      "title": "씨엔티테크, 초기창업패키지 최우수 기관 선정…중기부 장관상 수상",
+      "url": "https://besuccess.com/?p=189124",
+      "publishedAt": "2026-12-24T02:55:40.000Z",
+      "excerpt": "투자 전문 액셀러레이터 씨엔티테크(대표 전화성)가 지난 10일 서울 코엑스에서 열린 중소벤처기업부·창업진흥원 ‘2026년 창업패키지 성과교류회’에서 초기창업패키지 부문 최우수 기관으로 선정돼 중소벤처기업부 장관상을 받았다. 초기 창업기업 발굴·육성과 민간 투자 활성화, 후속 성장 지원을 통해 국내 창업 생태계에 기여한 점을 인정받았다. 씨엔티테크는 2012년부터 선도벤처형 액셀러레이터로 활동하며 지금까지 누적 700건, 109…"
     },
     {
       "id": "wowtale:https://wowtale.net/2026/12/24/270222/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ec%25a7%2580%25eb%25b0%25a9%25ec%259d%2598%25ed%259a%258c-ai-%25ec%25b9%25b4%25ec%259d%25b4%25eb%25a1%259c%25eb%259e%25a9%25ec%258a%25a4-%25eb%25aa%25a8%25eb%2591%2590%25ec%259d%2598-ai-%25ec%2584%25b1%25ec%259e%25a5%25ec%2582%25ac%25eb%258b%25a4%25eb%25a6%25ac-%25ed%2586%25b1%25ed%258b%25b0%25ec%2596%25b4",
@@ -2898,18 +3225,6 @@
       "excerpt": "*이 글은 외부 필자인 금동우님의 기고입니다. 2026년 연말을 맞아 올해도 어김없이 닛케이신문사가 차년도 히트상품에 대한 예측 랭킹을 발표했습니다. 이름하여 2027년 히트예측 베스트 30. 1년 전 […]"
     },
     {
-      "id": "platum:https://platum.kr/archives/302132?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%258d%2594%25ec%259d%25b8%25eb%25b2%25a4%25ec%2585%2598%25eb%259e%25a9-26%25eb%2585%2584-%25ed%258c%2581%25ec%258a%25a4-18%25ea%25b0%259c%25ec%2582%25ac-%25ec%2584%25a0%25ec%25a0%2595%25eb%2594%25a5%25ed%2585%258c%25ed%2581%25ac-4%25ea%25b0%259c%25ec%2582%25ac-%25ed%258f%25ac%25ed%2595%25a8",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "더인벤션랩, 26년 팁스 18개사 선정…딥테크 4개사 포함",
-      "url": "https://platum.kr/archives/302132?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%258d%2594%25ec%259d%25b8%25eb%25b2%25a4%25ec%2585%2598%25eb%259e%25a9-26%25eb%2585%2584-%25ed%258c%2581%25ec%258a%25a4-18%25ea%25b0%259c%25ec%2582%25ac-%25ec%2584%25a0%25ec%25a0%2595%25eb%2594%25a5%25ed%2585%258c%25ed%2581%25ac-4%25ea%25b0%259c%25ec%2582%25ac-%25ed%258f%25ac%25ed%2595%25a8",
-      "publishedAt": "2026-12-24T00:52:23.000Z",
-      "excerpt": "초기투자기관이자 벤처스튜디오 전문기관인 더인벤션랩은 2026년 팁스(TIPS) 운영사로서 추천한 창업기업 가운데 18개사가 최종 선정됐다고 24일 밝혔다. 트랙별로는 일반트랙 14개사, 딥테크트랙 4개사다. 분기별로는 1분기 5개사, 2분기 8개사, 3분기 5개사가 선정됐다. 올해 팁스는 제도가 일부 개편됐다. 일반트랙 지원 한도는 2년 기준 최대 8억 원으로 상향됐고, 딥테크트랙은 일반트랙을 마친 기업을 대상으로 3년간 최대…"
-    },
-    {
       "id": "axios:https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
       "sourceId": "axios",
       "sourceName": "Axios",
@@ -2920,18 +3235,6 @@
       "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
       "publishedAt": "2026-12-24T00:11:14.000Z",
       "excerpt": "Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's statement on Wednesday provided long-sought insight into a decis…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/302129?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%2583%2589%25ea%25b0%2581%25c2%25b7%25eb%258b%25a8%25ec%2597%25b4-%25eb%2594%25a5%25ed%2585%258c%25ed%2581%25ac-%25ec%258b%25a0%25ec%2584%25a0%25ea%25b3%25a0-17%25ec%2596%25b5-%25ed%2594%2584%25eb%25a6%25aca-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598%25ed%258d%25bc",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "냉각·단열 딥테크 ‘신선고’, 17억 프리A 투자 유치…‘퍼스트펭귄’ 선정",
-      "url": "https://platum.kr/archives/302129?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%2583%2589%25ea%25b0%2581%25c2%25b7%25eb%258b%25a8%25ec%2597%25b4-%25eb%2594%25a5%25ed%2585%258c%25ed%2581%25ac-%25ec%258b%25a0%25ec%2584%25a0%25ea%25b3%25a0-17%25ec%2596%25b5-%25ed%2594%2584%25eb%25a6%25aca-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598%25ed%258d%25bc",
-      "publishedAt": "2026-12-24T00:07:00.000Z",
-      "excerpt": "냉각·단열 딥테크 기업 신선고가 17억원 규모의 프리A 투자 라운드를 마무리하고, 신용보증기금의 ‘퍼스트펭귄’ 기업에 선정됐다고 밝혔다. 누적 투자 유치액 20억원에 퍼스트펭귄 보증 25억원을 더해 총 45억원 규모의 성장 재원을 확보했다. 이번 라운드에는 신규로 BK자산운용과 에코프로파트너스가 공동 운용(Co-GP)하는 ‘IBKA-에코프로 경북 지역 혁신 벤처투자조합’과 신용보증기금이 참여했다. 시드 단계에서 투자했던 엠와이…"
     },
     {
       "id": "tldr:https://tldr.tech/tech/2026-12-24",
@@ -2946,16 +3249,16 @@
       "excerpt": ""
     },
     {
-      "id": "platum:https://platum.kr/archives/302126?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25ac%25b4%25ec%25a0%2584-%25eb%25b3%25b4%25ea%25b3%25a0%25eb%25a5%25bc-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25ec%25a0%2595%25eb%25b3%25b4%25eb%25a1%259c%25ed%258f%25ac%25eb%25b3%2591-ai-%25eb%25b0%2594%25eb%25b0%2594%25eb%259d%25bc-%25eb%25a7%258c%25eb%2593%25a0-%25eb%2589%25b4",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
+      "id": "hn:https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
       "kind": "article",
-      "title": "무전 보고를 디지털 정보로…포병 AI ‘바바라’ 만든 뉴타입인더스트리즈 프리A 유치",
-      "url": "https://platum.kr/archives/302126?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25ac%25b4%25ec%25a0%2584-%25eb%25b3%25b4%25ea%25b3%25a0%25eb%25a5%25bc-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25ec%25a0%2595%25eb%25b3%25b4%25eb%25a1%259c%25ed%258f%25ac%25eb%25b3%2591-ai-%25eb%25b0%2594%25eb%25b0%2594%25eb%259d%25bc-%25eb%25a7%258c%25eb%2593%25a0-%25eb%2589%25b4",
-      "publishedAt": "2026-12-23T23:48:11.000Z",
-      "excerpt": "방위산업 AI 스타트업 뉴타입인더스트리즈가 스트롱벤처스 등으로부터 프리A 투자를 유치했다. 이번 투자금액은 비공개며, 누적 투자유치액은 22억원이다. 뉴타입인더스트리즈는 지난해 6월 명신정보통신에서 스핀오프한 방산 소프트웨어 기업이다. 12년간 포병 장교로 복무한 조성원 대표를 중심으로 전방 부대 출신 전문가들이 팀을 이루고 있다. 지난해 9월에는 딥테크 액셀러레이터(AC) 블루포인트파트너스 등으로부터 시드 투자를 받았다. 주…"
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "publishedAt": "2026-12-23T23:50:16.000Z",
+      "excerpt": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 257 # Comments: 446"
     },
     {
       "id": "sonkyung:https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
@@ -2971,18 +3274,6 @@
       "audioUrl": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
       "durationSec": 1366,
       "imageUrl": "https://img.imbc.com/adams/Program/20263/134194093443196502.jpg"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/302068?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25eb%25b6%2580%25eb%25aa%25a8-%25eb%25b9%2584%25ec%2584%259c-%25ed%258f%25ac%25eb%258f%2584-%25ec%259a%25b4%25ec%2598%2581%25ec%2582%25ac-%25ea%25b8%2580%25eb%25a1%259c%25eb%259e%2591-90%25ec%2596%25b5-%25ec%259b%2590-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "‘AI 부모 비서’ 포도 운영사 글로랑, 90억 원 투자 유치",
-      "url": "https://platum.kr/archives/302068?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25eb%25b6%2580%25eb%25aa%25a8-%25eb%25b9%2584%25ec%2584%259c-%25ed%258f%25ac%25eb%258f%2584-%25ec%259a%25b4%25ec%2598%2581%25ec%2582%25ac-%25ea%25b8%2580%25eb%25a1%259c%25eb%259e%2591-90%25ec%2596%25b5-%25ec%259b%2590-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "excerpt": "어린이 온라인 교육 플랫폼 ‘꾸그’를 운영하는 글로랑이 90억 원 규모의 투자를 유치했다. 누적 투자금은 345억 원이다. 투자금은 이달 15일 출시한 학부모용 AI 비서 ‘포도(Podo)’를 고도화하고 한국과 일본 사업을 넓히는 데 우선 쓸 계획이다. 포도는 학교와 학원에서 오는 공지를 정리해 부모가 할 일을 알려주는 서비스다. 초등학교 저학년 자녀를 둔 맞벌이 부모와 입학을 앞둔 예비 학부모가 주 ... 더 읽기"
     },
     {
       "id": "modernretail:https://www.modernretail.co/sponsored/qa-how-returns-can-shift-from-a-cost-center-into-a-revenue-opportunity/?utm_campaign=modernretaildis&#038;utm_medium=rss&#038;utm_source=general-rss",
@@ -3021,7 +3312,7 @@
       "title": "Show HN: Say Sans – see how English sounds",
       "url": "https://adam.am/saysans/",
       "publishedAt": "2026-12-23T20:34:29.000Z",
-      "excerpt": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 169 # Comments: 91"
+      "excerpt": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 222 # Comments: 110"
     },
     {
       "id": "producthunt:https://www.producthunt.com/products/fastdive",
@@ -3047,18 +3338,6 @@
       "url": "https://trends.vc/ai-betting-tools-trillion-dollar-bets-stolen-wallets-rigged-thermometers/",
       "publishedAt": "2026-12-23T20:03:54.000Z",
       "excerpt": "“I felt like I was playing against someone who was cheating, like it could see my cards.” – Dong Kim, poker pro, after losing to an AI in 2017 Get Full Access to Trends Pro ❓ What You’ll Learn 💎 Why It Matters The best AI now predicts worl…"
-    },
-    {
-      "id": "producthunt:https://www.producthunt.com/products/clips-collect",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Clips Collect",
-      "url": "https://www.producthunt.com/products/clips-collect",
-      "publishedAt": "2026-12-23T20:02:40.000Z",
-      "excerpt": "Chord diagrams that sync to your guitar videos Discussion | Link"
     },
     {
       "id": "nrn:https://www.nrn.com/independent-restaurants/s-tio-el-tropicano-opens-in-san-antonio-with-four-food-and-beverage-concepts-from-emmer-rye-hospitality-group",
@@ -3107,18 +3386,6 @@
       "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
       "publishedAt": "2026-12-23T19:19:02.000Z",
       "excerpt": "Ukrainian President Volodymyr Zelensky told Axios in an interview Wednesday that he warned President Trump that Russia was planning a massive attack against Ukraine ahead of a Christmas ceasefire and urged him to intervene. Hours after thei…"
-    },
-    {
-      "id": "hn:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "publishedAt": "2026-12-23T19:17:45.000Z",
-      "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1069 # Comments: 378"
     },
     {
       "id": "nrn:https://www.nrn.com/restaurant-executives/5-leading-chain-ceos-share-tips-on-restaurant-success-leadership-and-culture",
@@ -3181,54 +3448,6 @@
       "excerpt": "The $53.1 million deal follows a bitter fight over unpaid fees and is part of CEO Bob Wright's bigger plan to turn the burger chain around."
     },
     {
-      "id": "producthunt:https://www.producthunt.com/products/n8n-io",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "n8n Werk",
-      "url": "https://www.producthunt.com/products/n8n-io",
-      "publishedAt": "2026-12-23T18:21:45.000Z",
-      "excerpt": "Run coding agents and bots in one open-source workspace Discussion | Link"
-    },
-    {
-      "id": "producthunt:https://www.producthunt.com/products/railway-2",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
-      "publishedAt": "2026-12-23T18:20:09.000Z",
-      "excerpt": "Give every coding agent its own copy of your cloud stack Discussion | Link"
-    },
-    {
-      "id": "producthunt:https://www.producthunt.com/products/dji-live-bridge",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Stream My Drone",
-      "url": "https://www.producthunt.com/products/dji-live-bridge",
-      "publishedAt": "2026-12-23T18:16:17.000Z",
-      "excerpt": "Live stream your DJI drone from your phone, no computer Discussion | Link"
-    },
-    {
-      "id": "producthunt:https://www.producthunt.com/products/flights-by-the-weather-channel",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Flights by The Weather Channel",
-      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
-      "publishedAt": "2026-12-23T18:15:22.000Z",
-      "excerpt": "Know why your flight is late, not only that it is Discussion | Link"
-    },
-    {
       "id": "nrn:https://www.nrn.com/restaurant-operations/the-restaurant-industry-s-biggest-policy-wins-losses-and-unfinished-business-of-2026",
       "sourceId": "nrn",
       "sourceName": "Nation's Restaurant News",
@@ -3277,31 +3496,7 @@
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "publishedAt": "2026-12-23T17:46:50.000Z",
-      "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 486 # Comments: 241"
-    },
-    {
-      "id": "producthunt:https://www.producthunt.com/products/roblox",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Roblox Build",
-      "url": "https://www.producthunt.com/products/roblox",
-      "publishedAt": "2026-12-23T17:44:23.000Z",
-      "excerpt": "Describe a game and Roblox builds it, right on your phone Discussion | Link"
-    },
-    {
-      "id": "producthunt:https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "sourceId": "producthunt",
-      "sourceName": "Product Hunt",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "21st",
-      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "publishedAt": "2026-12-23T17:39:21.000Z",
-      "excerpt": "Teach your coding agent your design taste Discussion | Link"
+      "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 487 # Comments: 241"
     },
     {
       "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/this-66-year-old-former-bond-salesman-dropped-the-soap-his-fix-became-a-1-million-business",
@@ -3314,30 +3509,6 @@
       "url": "https://www.entrepreneur.com/building-a-business/this-66-year-old-former-bond-salesman-dropped-the-soap-his-fix-became-a-1-million-business",
       "publishedAt": "2026-12-23T17:38:00.000Z",
       "excerpt": "Jimmy Gould's invention landed in Walmart, but getting dropped by the retail giant taught him a lesson every founder needs to hear."
-    },
-    {
-      "id": "hn:https://eieio.games/shellvetica/",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "publishedAt": "2026-12-23T17:13:48.000Z",
-      "excerpt": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1347 # Comments: 165"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/302122?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b2%2584%25eb%25a0%25a4%25ec%25a7%2580%25eb%258a%2594-%25ec%259c%25a0%25ec%2595%2595%25ec%259c%25bc%25eb%25a1%259c-%25ea%25b5%25b4%25ec%25b0%25a9%25ea%25b8%25b0-%25ec%2597%25b0%25eb%25a3%258c-%25ec%25b5%259c%25eb%258c%2580-31-5-%25ec%25a0%2588%25ea%25b0%2590-%25eb%25a0%2588%25eb%2594%2594%25eb%25a1%259c",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "버려지는 유압으로 굴착기 연료 최대 31.5% 절감, 레디로버스트머신 시험서 확인",
-      "url": "https://platum.kr/archives/302122?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25b2%2584%25eb%25a0%25a4%25ec%25a7%2580%25eb%258a%2594-%25ec%259c%25a0%25ec%2595%2595%25ec%259c%25bc%25eb%25a1%259c-%25ea%25b5%25b4%25ec%25b0%25a9%25ea%25b8%25b0-%25ec%2597%25b0%25eb%25a3%258c-%25ec%25b5%259c%25eb%258c%2580-31-5-%25ec%25a0%2588%25ea%25b0%2590-%25eb%25a0%2588%25eb%2594%2594%25eb%25a1%259c",
-      "publishedAt": "2026-12-23T16:51:03.000Z",
-      "excerpt": "굴착기가 팔을 내리고 몸체를 돌릴 때 버려지는 힘을 모아 다시 쓰면 연료를 30%가량 줄일 수 있다는 시험 결과가 나왔다. 중장비 에너지 기술 기업 레디로버스트머신은 자사 연료 절감 장치 ‘READi X30’을 단 30톤급 굴착기에서 연료 소비가 최대 31.5% 감소했다고 밝혔다. 시험은 지난달 4일 경북 경산의 한국생산기술연구원 건설기계기술센터에서 진행됐으며, 한국산업기술시험원(KTL) 시험관이 입회해 시험성적서를 발급했다.…"
     },
     {
       "id": "entrepreneur:https://www.entrepreneur.com/business-news/ai-is-killing-entry-level-jobs-give-gen-z-real-power-or-watch-them-build-your-competitor",
@@ -3434,18 +3605,6 @@
       "url": "https://www.nrn.com/marketing-branding/marketing-stories-church-s-texas-chicken-and-charlie-trotter-s",
       "publishedAt": "2026-12-23T14:54:03.000Z",
       "excerpt": "Get all the headlines in today’s Restaurant Daily podcast."
-    },
-    {
-      "id": "platum:https://platum.kr/archives/302119?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25eb%258b%25b5%25eb%25b3%2580-%25ec%2595%2588%25ec%259c%25bc%25eb%25a1%259c-%25eb%2593%25a4%25ec%2596%25b4%25ea%25b0%2580%25eb%258a%2594-%25ea%25b4%2591%25ea%25b3%25a0-%25ea%25b5%25ac%25ea%25b8%2580%25c2%25b7%25ec%2598%25a4%25ed%2594%2588ai%25c2%25b7%25ec%2595%25a4%25ed%258a%25b8%25eb%25a1%259c%25ed%2594%25bd",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "AI 답변 안으로 들어가는 광고, 구글·오픈AI·앤트로픽의 서로 다른 선택",
-      "url": "https://platum.kr/archives/302119?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25eb%258b%25b5%25eb%25b3%2580-%25ec%2595%2588%25ec%259c%25bc%25eb%25a1%259c-%25eb%2593%25a4%25ec%2596%25b4%25ea%25b0%2580%25eb%258a%2594-%25ea%25b4%2591%25ea%25b3%25a0-%25ea%25b5%25ac%25ea%25b8%2580%25c2%25b7%25ec%2598%25a4%25ed%2594%2588ai%25c2%25b7%25ec%2595%25a4%25ed%258a%25b8%25eb%25a1%259c%25ed%2594%25bd",
-      "publishedAt": "2026-12-23T14:21:00.000Z",
-      "excerpt": "AI가 검색 결과 목록 대신 답을 직접 써 주면서 이용자가 링크를 누를 일이 줄었고, 그러자 광고를 답변 가까이로 옮기려는 시도가 잇따르고 있다. 구글은 AI가 생성한 검색 답변 안에서 광고를 배치하는 새로운 방식을 시험 중이고, 오픈AI는 챗GPT 답변 아래에 광고를 붙여 팔고 있다. 앤트로픽(Anthropic)은 클로드에 광고를 넣지 않겠다는 방침을 지키고 있다. 답변 안에 놓이는 스폰서 영역 ... 더 읽기"
     },
     {
       "id": "hn-show:https://github.com/erfanzar/inferrex",
@@ -3662,18 +3821,6 @@
       "excerpt": "일본 홋카이도 호시노 리조트 토마무가 2027년 겨울, 얼음으로 만든 객실에서 하룻밤을 보내는 이색 숙박 체험을 선보인다. 리조트 내 눈과 얼음의 마을 ‘아이스 빌리지’에서 운영하는 ‘얼음 호텔’은 천장과 벽뿐 아니라 침대와 가구까지 얼음으로 제작한 숙박 시설이다. 하루 한 팀만 이용할 수 있다.운영 기간은 2027년 1월 20일부터 2월 20일까지다. 홋카이도 시무캇푸무라는 겨울철 기온이 영하 20도까지 내려가는 지역으로, …"
     },
     {
-      "id": "platum:https://platum.kr/archives/302116?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ea%25b7%25bc%25ea%25b0%2590%25ec%2586%258c%25ec%25a6%259d-%25ec%258b%25a0%25ec%2595%25bd-%25ea%25b0%259c%25eb%25b0%259c-%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4%25eb%25b0%2594%25ec%259d%25b4%25ec%25b8%25a0-%25ec%25b6%2598%25ec%25b2%259c-%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4-%25ed%258e%2580%25eb%2593%259c",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "근감소증 신약 개발 바이오바이츠, 춘천 바이오 펀드 첫 투자 확약 받아",
-      "url": "https://platum.kr/archives/302116?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ea%25b7%25bc%25ea%25b0%2590%25ec%2586%258c%25ec%25a6%259d-%25ec%258b%25a0%25ec%2595%25bd-%25ea%25b0%259c%25eb%25b0%259c-%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4%25eb%25b0%2594%25ec%259d%25b4%25ec%25b8%25a0-%25ec%25b6%2598%25ec%25b2%259c-%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4-%25ed%258e%2580%25eb%2593%259c",
-      "publishedAt": "2026-12-23T11:36:15.000Z",
-      "excerpt": "근감소증 치료제를 개발하는 바이오바이츠가 춘천 바이오 육성 펀드의 첫 투자기업으로 선정됐다. 펀드를 공동 운용하는 강원창조경제혁신센터와 제이앤피메디파트너스는 22일 춘천시청에서 바이오바이츠와 투자확약식을 열었다. 지난 9월 43억 원 규모로 펀드를 결성한 지 석 달 만에 나온 첫 투자처로, 투자 금액은 공개하지 않았다. 바이오바이츠는 정형외과 전문의인 이정우 대표가 2023년 설립했으며, 강원대 산학협력단지에 본사를 두고 있다…"
-    },
-    {
       "id": "restofworld:https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds",
       "sourceId": "restofworld",
       "sourceName": "Rest of World",
@@ -3725,54 +3872,6 @@
       "excerpt": "코리아스타트업포럼(의장 김재원, 이하 코스포)이 올해 스타트업 성장을 가로막는 규제 개선 과제 100건을 발굴해 정부와 관계 부처 등에 건의했다. 분야별로는 AI·데이터(25건), 기후테크(19건), 비대면 진료·바이오헬스(17건), 자율주행·모빌리티(13건), 로봇(12건), 공통(창업·투자·규제 제도, 14건) 등이다. 코스포는 지난 4월부터 회원사 설문, 기업 인터뷰, 분과 회의·간담회 등을 통해 현장의 규제 애로를 모아…"
     },
     {
-      "id": "besuccess:https://besuccess.com/?p=189117",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "하이퍼엑셀, ‘중남미 AI·디지털정부 민관 협력 사절단’ 참여…멕시코 AI 인프라 협력 논의",
-      "url": "https://besuccess.com/?p=189117",
-      "publishedAt": "2026-12-23T10:36:14.000Z",
-      "excerpt": "AI 반도체 스타트업 하이퍼엑셀(대표 김주영)이 행정안전부와 외교부가 파견한 ‘중남미 AI·디지털정부 민관 협력 사절단’에 참여해 멕시코 현지 정부 및 관계기관과 AI 인프라 협력 방안을 논의했다. 이번 사절단은 지난 9월 한-멕시코 정상회담에서 채택된 ‘2026-2030 한-멕시코 공동행동계획’ 이행을 위해 꾸려졌다. 지난 13일부터 20일까지 콜롬비아와 멕시코를 방문했으며, 하이퍼엑셀은 멕시코 일정에 참여한 국내 기업 4개…"
-    },
-    {
-      "id": "besuccess:https://besuccess.com/?p=189114",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "본에이아이·코오롱스페이스웍스, 인·태 무인체계 제조·공급망 협력 MOU",
-      "url": "https://besuccess.com/?p=189114",
-      "publishedAt": "2026-12-23T10:30:51.000Z",
-      "excerpt": "피지컬 AI 기반 신안보 기업 본에이아이(대표 이도경)가 코오롱그룹의 복합소재 솔루션 기업 코오롱스페이스웍스(대표 안상현)와 ‘인도·태평양 전구 무인체계 제조 생태계 구축 및 차세대 복합소재 공급망 협력을 위한 업무협약(MOU)’을 지난 22일 체결했다. 이번 협약은 한반도에 집적된 정밀 제조 인프라를 기반으로 인도·태평양 지역 내 미국 및 동맹국의 무인체계 수요에 대응하는 전진 산업 기반(Forward Industrial B…"
-    },
-    {
-      "id": "besuccess:https://besuccess.com/?p=189111",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "경기혁신센터, ‘2026 AroundX 통합 성과공유회’ 개최…143개사 매출 1565억 원",
-      "url": "https://besuccess.com/?p=189111",
-      "publishedAt": "2026-12-23T10:26:09.000Z",
-      "excerpt": "경기창조경제혁신센터(대표 김원경, 이하 경기혁신센터)가 지난 21일 서울 강남구 조선 팰리스에서 ‘2026 AroundX 경기창조경제혁신센터 통합 성과공유회’를 열었다. 행사에는 참여 기업과 글로벌 협력사 관계자 등 총 105명이 참석했다. ‘AroundX’는 국내 창업기업의 기술 고도화와 해외 시장 진출을 지원하는 중소벤처기업부의 글로벌 기업 협업 프로그램이다. 경기혁신센터는 올해 마이크로소프트와 ‘마중’, 한국오라클과 ‘미…"
-    },
-    {
-      "id": "besuccess:https://besuccess.com/?p=189108",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "벤처기업협회·강남구, 글로벌 스타트업 IR 지원 사업 성과 공유",
-      "url": "https://besuccess.com/?p=189108",
-      "publishedAt": "2026-12-23T10:22:12.000Z",
-      "excerpt": "벤처기업협회(회장 송병준)가 강남구(구청장 김현기)와 추진한 ‘2026년 강남구 글로벌 스타트업 IR 활성화 지원 사업’을 통해 관내 벤처·스타트업의 투자 유치와 해외 시장 진출을 지원했다. 이 사업은 2022년부터 올해까지 국내 투자 유치, 글로벌 진출, 해외 테스트베드 프로그램을 통해 누적 202개사(프로그램별 합산·중복 참여 포함)를 선정했다. 올해는 국내 투자 유치 14개사, 글로벌 진출 13개사, 해외 테스트베드 15…"
-    },
-    {
       "id": "axios:https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
       "sourceId": "axios",
       "sourceName": "Axios",
@@ -3783,18 +3882,6 @@
       "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
       "publishedAt": "2026-12-23T10:20:06.000Z",
       "excerpt": "Major security leaders are quietly preparing for the possibility that they have less than six months to move away from modern encryption, drastically shortening the runway many presumed they would have, sources tell Axios. Why it matters: A…"
-    },
-    {
-      "id": "besuccess:https://besuccess.com/?p=189105",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "데이티움 ‘카호스’, 전국 회원 정비소 2만 곳 육박…전체 업체의 절반",
-      "url": "https://besuccess.com/?p=189105",
-      "publishedAt": "2026-12-23T10:17:32.000Z",
-      "excerpt": "자동차 정비 AI 스타트업 데이티움(대표 유가온)의 정비 관리 프로그램 ‘카호스(CarHOS)’ 회원 정비소가 전국 약 2만 곳에 달했다. 정비 프랜차이즈와 협회 회원사를 포함한 수치로, 국내 전체 정비업체의 약 절반 규모다. 소규모 정비소는 대표가 정비부터 접수, 견적, 고객 응대까지 직접 맡는 경우가 많아 수기 장부 작성과 차량 정보 조회를 병행하는 부담이 크다. 데이티움은 정비 기록 누락이 정비소의 업무 부담과 차주의 불…"
     },
     {
       "id": "axios:https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
@@ -3809,18 +3896,6 @@
       "excerpt": "Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, the AI boom faced mounting scrutiny and climate diplomacy crumbled. Catch up quick: Here are the year's biggest surprises, a…"
     },
     {
-      "id": "besuccess:https://besuccess.com/?p=189102",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "블루포인트 투자사 ‘알엑스·에스엔디스플레이’, 중기부 DCP 본연구 선정",
-      "url": "https://besuccess.com/?p=189102",
-      "publishedAt": "2026-12-23T10:13:17.000Z",
-      "excerpt": "중소벤처기업부의 ‘생태계혁신형 딥테크 챌린지 프로젝트(DCP)’ 본연구 대상 5개 팀 중 2곳에 블루포인트파트너스 투자사가 선정됐다. 소형모듈원자로(SMR) 기업 알엑스와 디스플레이 소재 기업 에스엔디스플레이가 주관기업으로 최종 이름을 올렸으며, 두 회사는 각각 4년간 최대 200억 원의 연구개발(R&D) 자금을 지원받는다. DCP는 선도 중소기업을 중심으로 대학·연구기관, 대기업, 투자사가 컨소시엄을 구성해 산업 현장의 기술…"
-    },
-    {
       "id": "axios:https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
       "sourceId": "axios",
       "sourceName": "Axios",
@@ -3833,54 +3908,6 @@
       "excerpt": "Congressional Democrats are preparing for a Washington battle with President Trump over the headquarters of an organization born out of the suffering of America's Civil War. Why it matters: Democrats insist they want to spend their first 10…"
     },
     {
-      "id": "besuccess:https://besuccess.com/?p=189099",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "바운드포, 소방청 연구 통해 AI 재난 현장 지휘 지원 체계 설계안 제시",
-      "url": "https://besuccess.com/?p=189099",
-      "publishedAt": "2026-12-23T10:09:38.000Z",
-      "excerpt": "데이터 파운드리 기업 바운드포(Boundfor, 대표 황인호)가 소방청 의뢰로 수행한 ‘소방 AX 사업 발굴 및 데이터 자산화 방안 연구’를 통해 AI 기반 재난 현장 지휘 지원 체계 설계안을 제시했다. 바운드포는 지난 8월부터 지난달까지 소방 분야 AI 도입을 위해 현장 데이터 활용 현황과 소방공무원 업무 수요를 분석하고, 숙련 대원의 판단 경험을 데이터 자산으로 축적해 현장 지휘와 무인 장비 운용을 지원하는 체계를 설계했다…"
-    },
-    {
-      "id": "besuccess:https://besuccess.com/?p=189096",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "오노마에이아이, AI 경영시스템 국제 표준 ‘ISO/IEC 42001’ 인증 획득",
-      "url": "https://besuccess.com/?p=189096",
-      "publishedAt": "2026-12-23T10:06:36.000Z",
-      "excerpt": "AI 기술 전문기업 오노마에이아이(Onoma AI, 대표 송민)가 에이아이에스인증원으로부터 인공지능 경영시스템 국제 표준인 ‘ISO/IEC 42001’ 인증을 획득했다. 인증 범위는 ‘멀티 소스 입력 기반 채팅형 AI 에이전트 쇼츠 제작 서비스(오노마 원)의 개발 및 운영’이다. ISO/IEC 42001은 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 제정한 인공지능 경영시스템(AIMS) 국제 표준이다. AI 시스템을 …"
-    },
-    {
-      "id": "besuccess:https://besuccess.com/?p=189093",
-      "sourceId": "besuccess",
-      "sourceName": "비석세스",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "부울경관광벤처협회·부산경제진흥원, 관광 연계 지역 상권 활성화 간담회",
-      "url": "https://besuccess.com/?p=189093",
-      "publishedAt": "2026-12-23T10:02:37.000Z",
-      "excerpt": "부울경관광벤처협회(회장 박상용)가 지난 21일 부산경제진흥원과 함께 ‘관광 활성화 사업과 연계한 주변 지역 상권 지원금 방안’을 주제로 협력 간담회를 열었다. 부산을 찾는 관광객이 늘어도 소상공인 매출로 이어지지 않는 현장의 문제를 짚고, 관광기업·상권·소상공인이 함께 지속 가능한 구조를 모색하기 위해 마련됐다. 이날 간담회에는 부산경제진흥원 황선웅 원장과 오지환 부원장을 비롯한 기업 지원·소상공인·상권 지원 실무자, 협회 박…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/302110?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25a7%25a4%25ea%25b7%25b8%25eb%2584%2598%25ec%2597%2590%25ec%2584%259c-%25eb%259d%25bc%25ec%259d%25b4%25ed%2584%25b0%25ea%25b9%258c%25ec%25a7%2580",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "매그넘에서 라이터까지",
-      "url": "https://platum.kr/archives/302110?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25a7%25a4%25ea%25b7%25b8%25eb%2584%2598%25ec%2597%2590%25ec%2584%259c-%25eb%259d%25bc%25ec%259d%25b4%25ed%2584%25b0%25ea%25b9%258c%25ec%25a7%2580",
-      "publishedAt": "2026-12-23T10:02:10.000Z",
-      "excerpt": "클린트 이스트우드가 22일(현지 시각) 캘리포니아 카멜의 목장에서 세상을 떠났다. 향년 96세였고, 유족은 그가 자연사로 평온하게 눈을 감았다고 알렸다. 올해 6월 아들 카일의 인터뷰를 통해 은퇴 소식이 전해졌지만, 정작 본인은 끝까지 은퇴를 입에 올린 적이 없다. 젊었을 때는 ‘더티 해리’가 좋았다. 나이가 들어서는 ‘용서받지 못한 자’와 ‘그랜 토리노’를 더 자주 떠올렸다. 내 취향이 바뀐 줄로만 알았는데, ... 더 읽기"
-    },
-    {
       "id": "sifted:https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/",
       "sourceId": "sifted",
       "sourceName": "Sifted (유럽 스타트업)",
@@ -3891,30 +3918,6 @@
       "url": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/",
       "publishedAt": "2026-12-23T10:00:30.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "platum:https://platum.kr/archives/302106?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25aa%25a8%25eb%25b9%258c%25ed%2585%258c%25ed%2581%25ac-%25ec%259d%25b8%25eb%258f%2584%25eb%2584%25a4%25ec%258b%259c%25ec%2595%2584-%25ea%25b5%25ad%25ea%25b0%2580-%25ec%25a7%2580%25eb%258f%2584-%25ec%25a0%259c%25ec%259e%2591-%25ec%2582%25ac%25ec%2597%2585-%25ec%2588%2598%25ec%25a3%25bc-%25ec%2584%259c%25ec%259a%25b8-3",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "모빌테크, 인도네시아 국가 지도 제작 사업 수주, 서울 39배 면적 AI로 그린다",
-      "url": "https://platum.kr/archives/302106?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%25aa%25a8%25eb%25b9%258c%25ed%2585%258c%25ed%2581%25ac-%25ec%259d%25b8%25eb%258f%2584%25eb%2584%25a4%25ec%258b%259c%25ec%2595%2584-%25ea%25b5%25ad%25ea%25b0%2580-%25ec%25a7%2580%25eb%258f%2584-%25ec%25a0%259c%25ec%259e%2591-%25ec%2582%25ac%25ec%2597%2585-%25ec%2588%2598%25ec%25a3%25bc-%25ec%2584%259c%25ec%259a%25b8-3",
-      "publishedAt": "2026-12-23T09:40:45.000Z",
-      "excerpt": "공간정보 기업 모빌테크가 인도네시아 자바섬 도시지역의 국가 지도를 만든다. 인도네시아 공간정보청(BIG)이 발주한 국가 기본도 구축 사업 가운데 자바 1권역을 현지 공간정보 기업과 공동으로 수주했다. 대상은 자카르타와 반텐, 서자바, 중앙자바의 지정 도시지역 2만 3,453㎢로 서울 면적의 약 39배에 이른다. 기본도는 지형과 건물, 도로 등을 담아 다른 지도와 국토 계획의 바탕이 되는 지도다. 인도네시아는 토지 관리와 도시계…"
-    },
-    {
-      "id": "platum:https://platum.kr/archives/302099?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ed%2595%259c%25ea%25b5%25ad-%25ed%2594%258c%25eb%259e%25ab%25ed%258f%25bc-%25ea%25b7%259c%25ec%25a0%259c-20%25ea%25b0%259c%25ea%25b5%25ad-%25ec%25a4%2591-3%25ec%259c%2584-%25ec%2582%25ac%25ec%2597%2585-%25ec%258b%259c%25ec%259e%2591-%25eb%258b%25a8%25ea%25b3%2584-%25ec%259d%2598%25eb%25ac%25b4%25eb%258a%2594",
-      "sourceId": "platum",
-      "sourceName": "플래텀",
-      "domain": "startup",
-      "lang": "ko",
-      "kind": "article",
-      "title": "한국 플랫폼 규제 20개국 중 3위, 사업 시작 단계 의무는 가장 많아",
-      "url": "https://platum.kr/archives/302099?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25ed%2595%259c%25ea%25b5%25ad-%25ed%2594%258c%25eb%259e%25ab%25ed%258f%25bc-%25ea%25b7%259c%25ec%25a0%259c-20%25ea%25b0%259c%25ea%25b5%25ad-%25ec%25a4%2591-3%25ec%259c%2584-%25ec%2582%25ac%25ec%2597%2585-%25ec%258b%259c%25ec%259e%2591-%25eb%258b%25a8%25ea%25b3%2584-%25ec%259d%2598%25eb%25ac%25b4%25eb%258a%2594",
-      "publishedAt": "2026-12-23T09:25:44.000Z",
-      "excerpt": "한국의 디지털 플랫폼 규제가 주요 20개국 가운데 세 번째로 많다는 연구 결과가 나왔다. 한국인터넷기업협회가 의뢰하고 한국경영학회가 수행한 ‘디지털 플랫폼 규제 인덱스(K-DPRI)’ 연구에 따르면 한국은 33점 만점에 26.0점으로 이탈리아(27.5점)와 프랑스(27.0점)의 뒤를 이었다. 두 나라가 유럽연합(EU) 공통 규정을 함께 적용받는 점을 고려하면 EU 밖에서는 한국이 가장 높다. 20개국 평균은 18.2점이며 일본…"
     },
     {
       "id": "kbiznews:https://www.kbiznews.co.kr/news/articleView.html?idxno=200092",
@@ -5272,21 +5275,6 @@
       "imageUrl": "https://image.simplecastcdn.com/images/f2d639a1-37c3-47ac-a417-dcd92c371c0d/2fd745d5-172a-4f36-9c7f-c65247a7fc9c/3000x3000/15thedaily_applespotify_2.jpg?aid=rss_feed"
     },
     {
-      "id": "sidehustle:https://shows.acast.com/side-hustle-school/episodes/ep-3636-qa-id-like-to-build-a-video-game-in-public",
-      "sourceId": "sidehustle",
-      "sourceName": "Side Hustle School",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "episode",
-      "title": "Ep. 3636 - Q&A: “I’d like to build a video game in public…”",
-      "url": "https://shows.acast.com/side-hustle-school/episodes/ep-3636-qa-id-like-to-build-a-video-game-in-public",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "excerpt": "Our listener today has an idea to design and code a mobile game in public, using a platform like Twitch. How can she attract followers? Side Hustle School features a new episode EVERY DAY, featuring detailed case studies of people who earn …",
-      "audioUrl": "https://sphinx.acast.com/p/open/s/69ea8529d2febdbec932a7b2/e/6b1365d64bdd874553ed57ce/media.mp3",
-      "durationSec": 353,
-      "imageUrl": "https://assets.pippa.io/shows/69ea8529d2febdbec932a7b2/show-cover.jpg"
-    },
-    {
       "id": "startupideas:https://episode.flightcast.com/01M9TF7NH8G2MXMTP2SM7756Y1.mp3",
       "sourceId": "startupideas",
       "sourceName": "The Startup Ideas Podcast",
@@ -6286,8 +6274,8 @@
       },
       {
         "id": "bbg-econ",
-        "count": 10,
-        "parsed": 10
+        "count": 9,
+        "parsed": 9
       },
       {
         "id": "economist",
@@ -6312,7 +6300,7 @@
       {
         "id": "hn",
         "count": 10,
-        "parsed": 11
+        "parsed": 14
       },
       {
         "id": "tldr",
@@ -6377,7 +6365,7 @@
       {
         "id": "sbs-head",
         "count": 10,
-        "parsed": 16
+        "parsed": 15
       },
       {
         "id": "khan",
@@ -6432,7 +6420,7 @@
       {
         "id": "sidehustle",
         "count": 10,
-        "parsed": 3702
+        "parsed": 3703
       },
       {
         "id": "sidehustleshow",
