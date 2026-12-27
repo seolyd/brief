@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:05:50.134Z",
+  "generatedAt": "2026-12-27T17:08:39.308Z",
   "domains": [
     {
       "id": "local",
@@ -154,6 +154,18 @@
       "excerpt": "아파트 관리비가 단지별 세대수에 따라 달라지는 것으로 나타났다. 전체 고지서 액수는 난방구조 등의 영향으로 대단지가 더 컸지만 공용관리비는 소규모 단지에서 더 컸다. 27일 공동주택 관리기업 코리아에스테이트서비스(KES)가 국토교통부 공동주택관리정보시스템(K-apt) 자료를 분석한 데 따르면 세대당 공용관리비는 300세대 미만 단지가 11만1940원인데 비해 1000세대 이상 단지는 9만4734원으로 15.4% 쌌다. 이외 3…"
     },
     {
+      "id": "kmib:https://www.kmib.co.kr/article/20261227501327",
+      "sourceId": "kmib",
+      "sourceName": "국민일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "엇박자 부동산 시장⋯ 상반기 변곡 시그널",
+      "url": "https://www.kmib.co.kr/article/20261227501327",
+      "publishedAt": "2026-12-28T13:12:04.000Z",
+      "excerpt": "강남권 아파트 가격 하락이 서울 일부 지역에 확산되고 있다. 한국부동산원에 따르면 지난 14일 기준 서울 아파트 매매가격은 전주보다 0.10% 내려 3주 연속 하락했다. 반면 노원구 등 일부 외곽은 상승세를 유지하고 있고, 서울 아파트 전세가격은 97주 연속 올랐다. 지역과 거래 유형에 따른 혼조세 가운데, 경제성장률 전망 상향과 기준금리 인상이라는 상반된 요인까지 공존해 시장의 방향성을 예단하기는 이른 시점이다. 그렇다면 내…"
+    },
+    {
       "id": "kmib:https://www.kmib.co.kr/article/20261227501258",
       "sourceId": "kmib",
       "sourceName": "국민일보",
@@ -190,28 +202,16 @@
       "excerpt": "국내 자동차 시장에서 일본 브랜드의 희비가 갈리고 있다. 하이브리드차를 앞세운 토요타·렉서스가 회복세를 보이는 반면 혼다는 22년 만에 신차 판매를 중단한다. 한때 수입차 시장 점유율 1위에 올랐던 일본차 가운데 토요타그룹 브랜드만 남게 된다. 27일 한국수입자동차협회에 따르면 토요타의 올해 1~11월 신규 등록 대수는 1만530대로 전년 동기(8751대)보다 20.3% 증가했다. 연간 판매량이 1만대를 넘어선 것은 일본 제품…"
     },
     {
-      "id": "kmib:https://www.kmib.co.kr/article/20261227501234",
+      "id": "kmib:https://www.kmib.co.kr/article/20261227501248",
       "sourceId": "kmib",
       "sourceName": "국민일보",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "[한마당] 생체모방의 진화",
-      "url": "https://www.kmib.co.kr/article/20261227501234",
-      "publishedAt": "2026-12-28T11:10:00.000Z",
-      "excerpt": "1941년 스위스의 발명가 조르주 드 메스트랄은 산책을 마치고 돌아온 뒤 옷에 달라붙은 한 열매를 유심히 살펴봤다. 현미경으로 관찰하니 열매의 미세한 갈고리들이 옷감에 얽혀 있었다. 여기서 착안해 개발한 것이 찍찍이로 불리는 벨크로다. 일본 고속열차 신칸센은 터널을 빠져나올 때 발생하는 폭발음이 문제였는데, 물보라를 거의 일으키지 않는 물총새의 부리 형태를 열차 앞부분에 적용해 소음과 공기저항을 줄였다. 독일 루프트한자는 상어…"
-    },
-    {
-      "id": "kmib:https://www.kmib.co.kr/article/20261227501232",
-      "sourceId": "kmib",
-      "sourceName": "국민일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[글로벌 포커스] 정상회담과 한·미동맹의 과제",
-      "url": "https://www.kmib.co.kr/article/20261227501232",
-      "publishedAt": "2026-12-28T11:09:56.000Z",
-      "excerpt": "지난 18일 미국 플로리다주 마러라고에서 열린 한·미 정상회담은 주요 현안의 추진 상황을 점검하고 협력 방향을 조율하는 계기가 됐다. 양국 정상은 핵추진잠수함과 원자력 분야의 후속 협의를 가속화하고 조선 분야의 협력을 구체화하는 데 공감했다. 반면 미국은 무역 불균형과 주한미군 주둔 비용 문제를 제기했다. 한·미동맹의 협력 범위가 확대되는 가운데 양국의 전략적 이해관계를 조율하는 일이 더욱 중요해지고 있음을 보여준다. 이번 회…"
+      "title": "지역사회에 온기 지피는 ‘한국스포츠레저’",
+      "url": "https://www.kmib.co.kr/article/20261227501248",
+      "publishedAt": "2026-12-28T11:14:14.000Z",
+      "excerpt": "지난 8월 제주월드컵경기장에서 진행된 ‘스포츠드림데이’에 참가한 아이들. 한국스포츠레저 제공 한국스포츠레저는 2026년 한 해 동안 사회공헌 사업과 다양한 임직원 봉사활동을 전개했다고 27일 밝혔다. 한국스포츠레저는 서울올림픽기념국민체육진흥공단이 발행하는 체육진흥투표권 스포츠토토의 수탁사업자다. 한국스포츠레저는 올해 경기, 인천, 제주 등에서 ‘스포츠드림데이’을 진행했다. 다문화 가정 등 문화 소외 계층에게 평소 접하기 어려웠…"
     },
     {
       "id": "hani:https://www.hani.co.kr/arti/politics/politics_general/1293877.html",
@@ -222,7 +222,7 @@
       "kind": "article",
       "title": "이 대통령 “국힘, 독재 비난 전에 반성부터 하시기 바란다”",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1293877.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -234,7 +234,7 @@
       "kind": "article",
       "title": "약물중독 위험 청소년, 절반이 “자살 생각해봤다”",
       "url": "https://www.hani.co.kr/arti/society/schooling/1293876.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -246,7 +246,7 @@
       "kind": "article",
       "title": "카메룬서 프랑스 래퍼 공연 시작 전 압사 참사…“최소 21명 사망”",
       "url": "https://www.hani.co.kr/arti/international/international_general/1293875.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -258,7 +258,7 @@
       "kind": "article",
       "title": "올해 뭐 했지? 싶었는데 “알차게 살았네~”…데이터로 만난 나의 1년",
       "url": "https://www.hani.co.kr/arti/society/society_general/1293874.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -270,7 +270,7 @@
       "kind": "article",
       "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
       "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293873.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -282,7 +282,7 @@
       "kind": "article",
       "title": "이 대통령, 한은 노조위원장에 “선비 정신 발휘해 지방이전 모범 보여주길”",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1293872.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -294,7 +294,7 @@
       "kind": "article",
       "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
       "url": "https://www.hani.co.kr/arti/society/society_general/1293871.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -306,7 +306,7 @@
       "kind": "article",
       "title": "미친 척하고 또 벌어봐? [그림판]",
       "url": "https://www.hani.co.kr/arti/cartoon/hanicartoon/1293870.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -318,7 +318,7 @@
       "kind": "article",
       "title": "김민석 “조희대 탄핵은 시대적 책무”…여론전 강화하며 전열 정비",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1293869.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
     },
     {
@@ -330,8 +330,68 @@
       "kind": "article",
       "title": "[단독] 은평성모병원 간호사 ‘태움’ 사망…‘직장 괴롭힘’ 인정됐다",
       "url": "https://www.hani.co.kr/arti/society/society_general/1293868.html",
-      "publishedAt": "2026-12-27T16:05:48.846Z",
+      "publishedAt": "2026-12-27T17:08:38.252Z",
       "excerpt": ""
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261227060051108",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "휴전 끝나자 공방 격화…러 공습에 우크라 하루 12명 사망(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261227060051108",
+      "publishedAt": "2026-12-27T17:00:48.000Z",
+      "excerpt": "(이스탄불=연합뉴스) 류미나 특파원 = 러시아와 우크라이나의 첫 성탄 휴전이 끝나자마자 양측의 공방이 다시 불붙고 있다."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261227055451099",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고…21명 사망(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261227055451099",
+      "publishedAt": "2026-12-27T16:23:36.000Z",
+      "excerpt": "(요하네스버그=연합뉴스) 나확진 특파원 = 카메룬 수도 야운데에서 26일(현지시간) 밤 프랑스 래퍼 티아콜라의 콘서트를 앞두고 관객들이 입장하는..."
+    },
+    {
+      "id": "fastco:https://www.fastcompany.com/91659612/best-design-books",
+      "sourceId": "fastco",
+      "sourceName": "Fast Company",
+      "domain": "career",
+      "lang": "en",
+      "kind": "article",
+      "title": "These are the best design books of 2026",
+      "url": "https://www.fastcompany.com/91659612/best-design-books",
+      "publishedAt": "2026-12-27T16:15:03.000Z",
+      "excerpt": "The best design books of 2026 offer self-examination, like many of us tend to do at year’s end. The titles on this list, which range from design history and education to monographs and academic texts, all attempt to closely examine design’s…"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261228000300009",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "트럼프의 갑작스러운 '미주 방패' 만찬 소집…정상 3명만 참석",
+      "url": "https://www.yna.co.kr/view/AKR20261228000300009",
+      "publishedAt": "2026-12-27T16:11:50.000Z",
+      "excerpt": "(부에노스아이레스=연합뉴스) 김선정 통신원 = 도널드 트럼프 미국 대통령이 중남미 국가와의 안보협력체 '미주의 방패' 정상들과 연말 만찬을 계획..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261228000600071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "美, 쿠바 군사개입 가능성 저울질…의회서 초당적 반대 확산",
+      "url": "https://www.yna.co.kr/view/AKR20261228000600071",
+      "publishedAt": "2026-12-27T16:00:54.000Z",
+      "excerpt": "(워싱턴=연합뉴스) 이유미 특파원 = 도널드 트럼프 미국 행정부가 쿠바에 대한 군사적 압박 수위를 높이는 가운데 미 의회에서 초당적으로 쿠바 공..."
     },
     {
       "id": "tc-startups:https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
@@ -344,6 +404,18 @@
       "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
       "publishedAt": "2026-12-27T16:00:00.000Z",
       "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special."
+    },
+    {
+      "id": "inc:https://www.inc.com/paula-conway/vistajets-new-challenger-3500-brings-big-jet-luxury-to-shorter-flights/91459734",
+      "sourceId": "inc",
+      "sourceName": "Inc.",
+      "domain": "ideas",
+      "lang": "en",
+      "kind": "article",
+      "title": "VistaJet’s New Challenger 3500 Brings Big-Jet Luxury to Shorter Flights",
+      "url": "https://www.inc.com/paula-conway/vistajets-new-challenger-3500-brings-big-jet-luxury-to-shorter-flights/91459734",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "excerpt": "Smaller jet, bigger expectations."
     },
     {
       "id": "donga:https://www.donga.com/news/Inter/article/all/20261228/135273625/1",
@@ -1033,6 +1105,18 @@
       "excerpt": "Obsidian의 2026년 설문에서 응답자 절반이 노트 협업에 관심 을 보였지만, 실제로 협업하는 사람은 아직 소수 Obsidian은 2027년에 협업 기능을 도입할 계획 이며, 응답자들은 노트를 공유할 상대로 직장 동료보다 가족이나 파트너를 더 많이 꼽음 응답자 10명 중 9명이 로컬 파일과 오프라인 사용 을 가장 큰 장점으로 꼽았고, 마크다운과 개인정보 보호, 데이터 소유권이 그 뒤를 이음 Obsidian에 내장 AI 기…"
     },
     {
+      "id": "sedaily:https://www.sedaily.com/article/20131415",
+      "sourceId": "sedaily",
+      "sourceName": "서울경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“연봉 1억 직장인도 9100만원 날렸다”…외신이 조명한 한국 개미들의 ‘눈물’",
+      "url": "https://www.sedaily.com/article/20131415",
+      "publishedAt": "2026-12-27T12:32:03.000Z",
+      "excerpt": ""
+    },
+    {
       "id": "yna-local:https://www.yna.co.kr/view/AKR20261227061800053",
       "sourceId": "yna-local",
       "sourceName": "연합뉴스 전국",
@@ -1043,6 +1127,18 @@
       "url": "https://www.yna.co.kr/view/AKR20261227061800053",
       "publishedAt": "2026-12-27T12:26:54.000Z",
       "excerpt": "(포항=연합뉴스) 김선형 기자 = 경북 포항 한동대 학생들도 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결했다."
+    },
+    {
+      "id": "sedaily:https://www.sedaily.com/article/20131413",
+      "sourceId": "sedaily",
+      "sourceName": "서울경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“50만원 나왔어요” 고지서에 화들짝…돈 아끼려 누른 ‘이 버튼’에 난방비 폭탄 맞을 수도",
+      "url": "https://www.sedaily.com/article/20131413",
+      "publishedAt": "2026-12-27T12:11:31.000Z",
+      "excerpt": ""
     },
     {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20261227055951083",
@@ -1117,18 +1213,6 @@
       "excerpt": "(서울=연합뉴스) 최주성 기자 = 이재명 대통령은 27일 정부의 한국은행 세종 이전 계획에 반발하고 있는 강영대 한은 노조위원장에게 \"공공기관 ..."
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261227030351089",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "'마오쩌둥 탄생일'에 증손자 \"시진핑 지시 충실히 이행\"(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261227030351089",
-      "publishedAt": "2026-12-27T11:45:16.000Z",
-      "excerpt": "(상하이·베이징=연합뉴스) 차병섭 정성조 특파원 = 마오쩌둥(1893∼1976) 전 중국 국가주석의 탄생 133주년인 26일(현지시간) 그의 증..."
-    },
-    {
       "id": "khan:https://www.khan.co.kr/article/202612272035025/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "sourceId": "khan",
       "sourceName": "경향신문",
@@ -1201,18 +1285,6 @@
       "excerpt": "부지 면적·용도지역 살펴보니정부, 넓은 땅엔 집 짓겠다지만 지역난방공사 소유 따로 있고 KIST엔 연구시설 존치 전망 등 입지 좋은 곳들은 개발에 제한 가능한 곳도 착공까지는 장기간정부가 공공기관이 떠나는 수도권 땅에 주택을 짓겠다고 했지만, 당장 집을 지을 수 있는 땅은 많지 않은 것으로 나타났다. 소유자가 따로 있거나 기존 시설이 남는 경우들이 많기 때···"
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261227060100085",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"영국 항공편 2천편, GPS 허위정보 수신 피해…러시아발 의심\"",
-      "url": "https://www.yna.co.kr/view/AKR20261227060100085",
-      "publishedAt": "2026-12-27T11:13:39.000Z",
-      "excerpt": "(런던=연합뉴스) 김지연 특파원 = 올해 영국 민항사의 항공편 최소 2천 편이 러시아가 배후에 있는 것으로 의심되는 위치정보시스템(GPS) 신호..."
-    },
-    {
       "id": "hn:https://eprint.iacr.org/2026/3595",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -1222,31 +1294,7 @@
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
       "url": "https://eprint.iacr.org/2026/3595",
       "publishedAt": "2026-12-27T11:10:56.000Z",
-      "excerpt": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 287 # Comments: 87"
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261227060000108",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "휴전 끝나자 공방 재개…젤렌스키 \"러, 연말 전 대공습 준비\"",
-      "url": "https://www.yna.co.kr/view/AKR20261227060000108",
-      "publishedAt": "2026-12-27T11:10:32.000Z",
-      "excerpt": "(이스탄불=연합뉴스) 류미나 특파원 = 러시아와 우크라이나의 첫 성탄 휴전이 끝나자마자 양측의 공방이 다시 불붙고 있다."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20261227059800084",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "네팔 산악지대서 헬기 추락…수력발전소 공사장 직원등 4명 사망",
-      "url": "https://www.yna.co.kr/view/AKR20261227059800084",
-      "publishedAt": "2026-12-27T11:02:14.000Z",
-      "excerpt": "(하노이=연합뉴스) 박진형 특파원 = 27일(현지시간) 오전 10시 15분께 네팔 북동부 바그마티주의 산악지대인 돌라카 지역에 헬기 1대가 추락..."
+      "excerpt": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 343 # Comments: 120"
     },
     {
       "id": "thedaily:1577ba0c-2080-4d70-b6c5-2b5a84d651c2",
@@ -1274,6 +1322,18 @@
       "url": "https://www.yna.co.kr/view/AKR20261227059000063",
       "publishedAt": "2026-12-27T10:42:17.000Z",
       "excerpt": "(대전=연합뉴스) 김소연 기자 = 한국철도공사는 서울 등 수도권에 많은 눈이 내려 오는 28일 출근 시간대 수도권 전철 전동열차를 13회 추가 ..."
+    },
+    {
+      "id": "sedaily:https://www.sedaily.com/article/20131397",
+      "sourceId": "sedaily",
+      "sourceName": "서울경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“일본보다 5배 비싸, 이건 말도 안 돼”…오픈런해서 비싸게 먹는 빵 가격 손봤지만",
+      "url": "https://www.sedaily.com/article/20131397",
+      "publishedAt": "2026-12-27T10:21:28.000Z",
+      "excerpt": ""
     },
     {
       "id": "geeknews:https://news.hada.io/topic?id=39785&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
@@ -1309,7 +1369,7 @@
       "title": "Asahi Linux Progress Linux 7.4",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "publishedAt": "2026-12-27T10:13:54.000Z",
-      "excerpt": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 238 # Comments: 108"
+      "excerpt": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 281 # Comments: 120"
     },
     {
       "id": "fastco:https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
@@ -1420,18 +1480,6 @@
       "excerpt": "▲ 이연신(학교법인 경민학원 공동설립자·전 경민대학교 총장)씨 별세, 홍문종(전 국회의원·학교법인 경민학원 학원장)·인종(장로회신학대학교 명예교..."
     },
     {
-      "id": "inc:https://www.inc.com/justin-bariso/emotional-intelligence-how-to-stop-negative-thinking-control-emotions-build-stronger-relationships-rule-of-reframing/91460449",
-      "sourceId": "inc",
-      "sourceName": "Inc.",
-      "domain": "ideas",
-      "lang": "en",
-      "kind": "article",
-      "title": "Emotionally Intelligent People Use the Rule of Reframing to Stop Negative Thinking, Control Their Emotions, and Build Stronger Relationships",
-      "url": "https://www.inc.com/justin-bariso/emotional-intelligence-how-to-stop-negative-thinking-control-emotions-build-stronger-relationships-rule-of-reframing/91460449",
-      "publishedAt": "2026-12-27T09:30:00.000Z",
-      "excerpt": "When you can’t change the situation, focus on changing how you view the situation."
-    },
-    {
       "id": "hn:https://www.nippon.com/en/articles/-/58275",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -1441,7 +1489,7 @@
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "publishedAt": "2026-12-27T09:16:39.000Z",
-      "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 298 # Comments: 187"
+      "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 340 # Comments: 199"
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008911401",
@@ -1831,18 +1879,6 @@
       "excerpt": "Here are the AI companies in Asia that have attracted tons of investors and have the resources to spend on software, talent, and expansion."
     },
     {
-      "id": "sedaily:https://www.sedaily.com/article/20131304",
-      "sourceId": "sedaily",
-      "sourceName": "서울경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "‘국민배당’ 군불 때는 與… “미래기금으로 설 전 지급도 가능”",
-      "url": "https://www.sedaily.com/article/20131304",
-      "publishedAt": "2026-12-27T06:53:27.000Z",
-      "excerpt": ""
-    },
-    {
       "id": "hn:https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -1852,19 +1888,7 @@
       "title": "Dav1d 1.6.0 Concorde",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "publishedAt": "2026-12-27T06:48:48.000Z",
-      "excerpt": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 207 # Comments: 41"
-    },
-    {
-      "id": "sedaily:https://www.sedaily.com/article/20131297",
-      "sourceId": "sedaily",
-      "sourceName": "서울경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "한은, 2년 뒤 경제전망 석 달 앞당겨 매년 8월 발표",
-      "url": "https://www.sedaily.com/article/20131297",
-      "publishedAt": "2026-12-27T06:16:10.000Z",
-      "excerpt": ""
+      "excerpt": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 222 # Comments: 43"
     },
     {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261227039100053",
@@ -1937,18 +1961,6 @@
       "url": "https://www.techinasia.com/news/coinbase-hackers-stole-corporate-cash-user-funds",
       "publishedAt": "2026-12-27T05:48:12.000Z",
       "excerpt": "Chief security officer Jeff Lunglhofer said in a post on X that Coinbase was pursuing those responsible and working to recover the money."
-    },
-    {
-      "id": "sedaily:https://www.sedaily.com/article/20131291",
-      "sourceId": "sedaily",
-      "sourceName": "서울경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“큰맘 먹고 2주에 471만원 냈는데”…산후조리원 가격 격차 ‘이 정도’였다",
-      "url": "https://www.sedaily.com/article/20131291",
-      "publishedAt": "2026-12-27T05:45:03.000Z",
-      "excerpt": ""
     },
     {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261227037300053",
@@ -2176,7 +2188,7 @@
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
       "url": "https://ukpirateradio.co.uk/",
       "publishedAt": "2026-12-26T20:44:20.000Z",
-      "excerpt": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 215 # Comments: 72"
+      "excerpt": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 222 # Comments: 75"
     },
     {
       "id": "hn:https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
@@ -2188,7 +2200,7 @@
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "publishedAt": "2026-12-26T20:01:22.000Z",
-      "excerpt": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 462 # Comments: 34"
+      "excerpt": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 481 # Comments: 37"
     },
     {
       "id": "producthunt:https://www.producthunt.com/products/learning-loop-lab",
@@ -2236,7 +2248,7 @@
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1120 # Comments: 440"
+      "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1130 # Comments: 441"
     },
     {
       "id": "tc-startups:https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
@@ -2425,18 +2437,6 @@
       "excerpt": "Google Maps is great for getting you from point A to point B, but the most memorable part of a proper road trip is rarely just the destination. Today, I want to introduce you to a really neat resource that works alongside Maps (or whatever …"
     },
     {
-      "id": "fastco:https://www.fastcompany.com/91662596/how-to-stop-being-an-npc-at-work",
-      "sourceId": "fastco",
-      "sourceName": "Fast Company",
-      "domain": "career",
-      "lang": "en",
-      "kind": "article",
-      "title": "How to stop being an NPC at work",
-      "url": "https://www.fastcompany.com/91662596/how-to-stop-being-an-npc-at-work",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "excerpt": "Do you ever feel stuck on autopilot at work? Like you’re living Groundhog Day and someone somewhere up above is calling the shots? You might be an office NPC. The video game term for a “non-playable character” (NPC) has entered the cultural…"
-    },
-    {
       "id": "techinasia:https://www.techinasia.com/active-investors-israels-startups",
       "sourceId": "techinasia",
       "sourceName": "Tech in Asia",
@@ -2545,7 +2545,7 @@
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
       "publishedAt": "2026-12-26T00:31:37.000Z",
-      "excerpt": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 349 # Comments: 82"
+      "excerpt": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 355 # Comments: 83"
     },
     {
       "id": "tc-startups:https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
@@ -3195,6 +3195,18 @@
       "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a536a017-8cfe-4f6f-981e-890e7e863d0c/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&amp;awEpisodeId=a536a017-8cfe-4f6f-981e-890e7e863d0c&amp;feed=54nAGcIl",
       "durationSec": 1815,
       "imageUrl": "https://image.simplecastcdn.com/images/47d1ad32-d8ab-4906-9066-3b0c53f2d529/761c8801-a6a9-4a10-af98-e6998efbae07/3000x3000/24thedaily_applespotify.jpg?aid=rss_feed"
+    },
+    {
+      "id": "hn:https://sylvestre.dev/blog/human-mouse-movement",
+      "sourceId": "hn",
+      "sourceName": "Hacker News (200점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "publishedAt": "2026-12-24T10:27:21.000Z",
+      "excerpt": "Article URL: https://sylvestre.dev/blog/human-mouse-movement Comments URL: https://news.ycombinator.com/item?id=51035710 Points: 204 # Comments: 61"
     },
     {
       "id": "sidehustleshow:https://www.sidehustlenation.com/progress-report-2026/",
@@ -6239,8 +6251,8 @@
       },
       {
         "id": "hn",
-        "count": 8,
-        "parsed": 8
+        "count": 9,
+        "parsed": 9
       },
       {
         "id": "tldr",
@@ -6259,6 +6271,11 @@
       },
       {
         "id": "mk",
+        "count": 10,
+        "parsed": 50
+      },
+      {
+        "id": "sedaily",
         "count": 10,
         "parsed": 50
       },
@@ -6363,13 +6380,6 @@
         "parsed": 778
       }
     ],
-    "failed": [
-      {
-        "id": "sedaily",
-        "name": "서울경제 경제",
-        "url": "https://www.sedaily.com/rss/economy",
-        "error": "HTTP 403"
-      }
-    ]
+    "failed": []
   }
 }
