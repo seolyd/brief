@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:19:47.425Z",
+  "generatedAt": "2027-01-01T18:35:28.798Z",
   "domains": [
     {
       "id": "local",
@@ -222,7 +222,7 @@
       "kind": "article",
       "title": "이란 “다음 주 파키스탄 등 중재국과 회담”…미-이란 협상 재개?",
       "url": "https://www.hani.co.kr/arti/international/international_general/1294703.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -234,7 +234,7 @@
       "kind": "article",
       "title": "카스트로 “모든 장애물 극복할 것”…미 공습 뒤 첫 입장 표명",
       "url": "https://www.hani.co.kr/arti/international/international_general/1294702.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -246,7 +246,7 @@
       "kind": "article",
       "title": "한준호 학력이 ‘서울대 철학과’?…행안부 “임시파일 노출”",
       "url": "https://www.hani.co.kr/arti/area/capital/1294701.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -258,7 +258,7 @@
       "kind": "article",
       "title": "테슬라, 새해 첫날 차값 최대 170만원↑…기본형은 동결",
       "url": "https://www.hani.co.kr/arti/economy/economy_general/1294700.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -270,7 +270,7 @@
       "kind": "article",
       "title": "[단독] SUV도 뚫는 ‘활’…“소지 제한보다 공공장소 사용 규제를”",
       "url": "https://www.hani.co.kr/arti/society/society_general/1294699.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -282,7 +282,7 @@
       "kind": "article",
       "title": "강신철, 국방장관 최초 전투기 지휘비행…KF-21 탔다",
       "url": "https://www.hani.co.kr/arti/politics/defense/1294698.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -294,7 +294,7 @@
       "kind": "article",
       "title": "[사설] 새해 벽두 미 보호무역 공세, ‘대미 흑자’ 이면의 실상 적극 알려야",
       "url": "https://www.hani.co.kr/arti/opinion/editorial/1294697.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -306,7 +306,7 @@
       "kind": "article",
       "title": "[사설] ‘통합’ 다짐한 대통령, 대화·타협 정치 길 터야",
       "url": "https://www.hani.co.kr/arti/opinion/editorial/1294696.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -318,7 +318,7 @@
       "kind": "article",
       "title": "올해 노란봉투법 ‘교섭 자격’ 넘어 ‘교섭 의제’ 다툰다",
       "url": "https://www.hani.co.kr/arti/society/labor/1294695.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
     },
     {
@@ -330,8 +330,104 @@
       "kind": "article",
       "title": "김장훈 “기름 닦으러 제주 갑시다! 점심 200인분 쏠게요”",
       "url": "https://www.hani.co.kr/arti/society/society_general/1294694.html",
-      "publishedAt": "2027-01-01T17:19:45.172Z",
+      "publishedAt": "2027-01-01T18:35:26.108Z",
       "excerpt": ""
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102003000071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "트럼프, 이스라엘 총리와 이란 문제 논의…새해 첫날 안보회의",
+      "url": "https://www.yna.co.kr/view/AKR20270102003000071",
+      "publishedAt": "2027-01-01T18:27:17.000Z",
+      "excerpt": "(워싱턴=연합뉴스) 이유미 특파원 = 도널드 트럼프 미국 대통령이 이란에 대한 군사작전 재개 여부를 검토하는 가운데 가디 아이젠코트 이스라엘 총..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102002700085",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "소형 보트로 영국해협 건넌 이주민 6년만에 최소",
+      "url": "https://www.yna.co.kr/view/AKR20270102002700085",
+      "publishedAt": "2027-01-01T17:49:16.000Z",
+      "excerpt": "(런던=연합뉴스) 김지연 특파원 = 소형 보트로 영국해협을 건너 프랑스에서 영국으로 무단 입국하는 이주민 수가 2020년 이후 가장 적은 수로 ..."
+    },
+    {
+      "id": "axios:https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
+      "publishedAt": "2027-01-01T17:41:06.000Z",
+      "excerpt": "President Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday and discussed Iran , according to two U.S. officials and another source with knowledge of the call. Why it matters: The call took place amid intensifying discussions b…"
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=40151&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "노트북에 장기 SSH 개인 키를 두지 않는 법",
+      "url": "https://news.hada.io/topic?id=40151&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2027-01-01T17:39:48.000Z",
+      "excerpt": "Pocket Signer 는 아이폰을 개인용 SSH 인증기관(CA)으로 쓰는 오픈소스 SSH 에이전트와 iOS 앱 노트북이 메모리에 만든 임시 키 쌍의 공개 키에 대해 Face ID로 인증서 발급을 한 번 승인하면 기본 12시간 동안 아이폰과 통신하거나 추가로 승인할 필요 없이 SSH로 접속할 수 있음 노트북이 침해됐을 가능성에 대비해 아이폰이 서명할 원본 데이터를 직접 해석하고, 노트북이 보낸 설명과 구분해 표시함 지원 기기…"
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=40150&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "실리콘밸리의 AI 집착은 종교를 쏙 빼닮았다 (2024)",
+      "url": "https://news.hada.io/topic?id=40150&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2027-01-01T17:36:49.000Z",
+      "excerpt": "종교라는 말조차 꺼리는 실리콘밸리에서도 AI의 미래를 두고 전지전능한 신과 영원한 형벌, 죽은 자의 부활 을 이야기함 구글 출신 엔지니어는 AI를 신으로 숭배하는 교회 를 세우고, 가장 똑똑한 인간보다 10억 배 똑똑한 존재를 신 말고 뭐라 부르겠느냐고 되물음 합리성을 토론하는 LessWrong에서는 미래의 초지능이 자신의 탄생을 돕지 않은 사람을 영원히 벌한다는 사고실험이 토론 금지 대상 이 됨 한 모르몬교 트랜스휴머니스트는…"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102002300087",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "쿠바 폭격시설 공개…\"드론제조 시설 있었지만 순전히 방어용\"",
+      "url": "https://www.yna.co.kr/view/AKR20270102002300087",
+      "publishedAt": "2027-01-01T17:36:32.000Z",
+      "excerpt": "(멕시코시티=연합뉴스) 송광호 특파원 = 지난해 말 미군의 공습으로 파괴된 쿠바 수도 아바나의 군산복합시설에 드론 제조 시설이 있었던 것으로 확..."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=40149&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Show GN: TapirUpscale - AI 이미지 및 동영상 업스케일링 도구",
+      "url": "https://news.hada.io/topic?id=40149&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2027-01-01T17:23:18.000Z",
+      "excerpt": "안녕하세요. 베트남에서 개발하고 있는 개발자입니다. 지난 두 달 가까이 AI 기반 이미지 및 동영상 업스케일링 도구인 TapirUpscale을 개발하고 있습니다. 현재 지원하는 기능은 다음과 같습니다. 이미지 및 동영상 2배, 4배 업스케일링 일반 영상, 애니메이션, 이미지에 적합한 다양한 AI 모델 동영상 전체를 처리하기 전에 모델별 결과 미리보기 및 비교 회원가입 없이 무료 사용 가능, 워터마크 없음 개발하면서 가장 어려웠…"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102002100071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "美정보당국 \"쿠바, 중국에 의존해 드론 개발…美군사행동 대비\"",
+      "url": "https://www.yna.co.kr/view/AKR20270102002100071",
+      "publishedAt": "2027-01-01T17:20:56.000Z",
+      "excerpt": "(워싱턴=연합뉴스) 이유미 특파원 = 미국 정보당국이 쿠바가 중국 등의 지원을 받아 군사용 드론 역량을 강화해왔다는 정보 평가를 미 의회에 제출..."
     },
     {
       "id": "wowtale:https://wowtale.net/2027/01/02/270562/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%2584%25a4%25ec%259d%25b4%25eb%25b2%2584-%25eb%25ac%25bc%25eb%25a5%2598-%25ec%259e%2590%25ed%259a%258c%25ec%2582%25ac-%25eb%258b%25b9%25ec%259d%25bc%25eb%25b0%25b0%25ec%2586%25a1-%25eb%2594%259c%25eb%25a6%25ac%25eb%25b2%2584%25ec%258a%25a4-%25ec%259d%25b8%25ec%2588%2598",
@@ -344,6 +440,18 @@
       "url": "https://wowtale.net/2027/01/02/270562/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=%25eb%2584%25a4%25ec%259d%25b4%25eb%25b2%2584-%25eb%25ac%25bc%25eb%25a5%2598-%25ec%259e%2590%25ed%259a%258c%25ec%2582%25ac-%25eb%258b%25b9%25ec%259d%25bc%25eb%25b0%25b0%25ec%2586%25a1-%25eb%2594%259c%25eb%25a6%25ac%25eb%25b2%2584%25ec%258a%25a4-%25ec%259d%25b8%25ec%2588%2598",
       "publishedAt": "2027-01-01T17:16:52.000Z",
       "excerpt": "네이버 물류 자회사 네이버로직스가 라스트마일 기업 딜리버스를 인수해 최대주주가 됐다. 오늘·새벽배송 권역을 서울 전역으로 넓힌다."
+    },
+    {
+      "id": "geeknews:https://news.hada.io/topic?id=40148&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "domain": "tech",
+      "lang": "ko",
+      "kind": "article",
+      "title": "Show GN: 레노버 노트북 키보드라이트 자동 끄기",
+      "url": "https://news.hada.io/topic?id=40148&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+      "publishedAt": "2027-01-01T17:13:43.000Z",
+      "excerpt": "Lenovo Thinkpad 16을 쓰고 있습니다. PC 부팅시 자동으로 키 백라이트가 켜지는데 이걸 off할 방법이 근본적으로 없어서 매번 fn + 스페이스바 를 하루에 한 번씩 누르고 시작했습니다. 컴퓨터 부팅 이후 Windows 로그인 이전에, 켜졌던 백라이트를 자동으로 끄는 간단한 프로그램을 만들었습니다. 다른 Lenovo 노트북들도 같은 문제를 갖고 있는 것으로 알고 있습니다. 다른 노트북에서도 작동할 것으로 기대되나…"
     },
     {
       "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102001800071",
@@ -622,28 +730,16 @@
       "excerpt": "(워싱턴=연합뉴스) 백나리 특파원 = 도널드 트럼프 미국 대통령은 압도적 초강대국으로서의 미국의 지위를 확고히 하겠다는 신년 메시지를 냈다."
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270101070800108",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "러·우크라 새해 휴전에도 민간인 사망…대규모 공습은 없어",
-      "url": "https://www.yna.co.kr/view/AKR20270101070800108",
-      "publishedAt": "2027-01-01T15:07:09.000Z",
-      "excerpt": "(이스탄불=연합뉴스) 류미나 특파원 = 러시아와 우크라이나의 새해 휴전이 대체로 유지되고 있다고 1일(현지시간) 로이터·AFP통신 등이 보도했다..."
-    },
-    {
       "id": "hn:https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
       "domain": "tech",
       "lang": "en",
       "kind": "article",
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "publishedAt": "2027-01-01T15:04:49.000Z",
-      "excerpt": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 212 # Comments: 124"
+      "excerpt": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 315 # Comments: 243"
     },
     {
       "id": "rideshareguy:https://therideshareguy.com/what-are-uber-drivers-really-making/",
@@ -680,18 +776,6 @@
       "url": "https://news.hada.io/topic?id=40142&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
       "publishedAt": "2027-01-01T14:59:50.000Z",
       "excerpt": "제주도와 해외를 여행하며 쌓인 위치 기반 사진들을 외부 클라우드 앨범에 종속되지 않고 개인 블로그에서 오래 탐색하고 싶어서, GitHub Pages 정적 사이트 위에 3D 지구본 기반 사진 지도를 구현했습니다. (한국어/영어 지원) 프레임워크·백엔드 없는 정적 구조 : Vanilla ES Modules + MapLibre GL JS( globe 투영)만으로 구성했습니다. 단계별 위성·벡터 베이스맵 전환 : 위성 보기는 초기 로…"
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270101061651082",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "유럽서 새해맞이 폭죽 쏘다 최소 4명 사망(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20270101061651082",
-      "publishedAt": "2027-01-01T14:53:28.000Z",
-      "excerpt": "(베를린=연합뉴스) 김계연 특파원 = 유럽 곳곳에서 새해 첫날 폭죽놀이를 하다가 최소 4명이 숨진 것으로 집계됐다."
     },
     {
       "id": "khan:https://www.khan.co.kr/article/202701012316001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
@@ -770,18 +854,6 @@
       "excerpt": "테슬라가 휴머노이드 로봇 Optimus Gen 3의 야외 드리블과 수비 장면을 담은 시연 영상 공개 테슬라에 따르면 영상 속 로봇은 원격 조종 없이 완전 자율로 동작 하며, 탑재 카메라와 자체 AI 연산 장치로 움직임을 제어함 축구를 통해 로봇이 시각 정보를 실시간으로 동작에 반영해 빠르게 반응하는 능력 을 시험함 평탄하고 통제된 실내에서 시작해 경사와 요철이 있고 때로는 진흙이 생기는 야외로 시험 환경을 넓힘 물건을 집는 데…"
     },
     {
-      "id": "geeknews:https://news.hada.io/topic?id=40140&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Show GN: AI Heatmap - Claude Code·Codex 사용량을 GitHub 잔디처럼 보여 주는 도구",
-      "url": "https://news.hada.io/topic?id=40140&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2027-01-01T13:29:11.000Z",
-      "excerpt": "Claude Code와 Codex를 하루에 얼마나 썼는지 하루 한 칸으로 보여 주는 오픈소스(MIT)입니다. ccusage로 사용량을 볼 수는 있지만, 여러 컴퓨터에서 쓴 양을 합쳐서 1년 흐름을 한눈에 보고 싶었습니다. GitHub 잔디처럼 매일 저절로 채워지면 좋겠다고 생각해서 만들었습니다. 명령 한 줄로 설치: npx --yes --allow-git=root github:seunggabi/ai-heatmap hook in…"
-    },
-    {
       "id": "khan:https://www.khan.co.kr/article/202701012222001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "sourceId": "khan",
       "sourceName": "경향신문",
@@ -806,18 +878,6 @@
       "excerpt": "레오 14세 교황이 1일(현지시간) 바티칸 성 베드로 대성전에서 천주의 성모 마리아 대축일 미사를 집전하고 있다. EPA연합뉴스레오 14세 교황이 새해 첫날 권력 숭배와 기술 발전에 대한 맹신을 경계해야 한다고 경고했다.1일(현지시간) AP·로이터통신 등에 따르면 교황은 이날 바티칸 성 베드로 대성전에서 제60차 세계 평화의 날 미사를 집전하며 “오늘날 전···"
     },
     {
-      "id": "geeknews:https://news.hada.io/topic?id=40139&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Show GN: typing.sound - 브라우저에서 키보드 타건음을 녹음하고 링크로 공유하는 도구",
-      "url": "https://news.hada.io/topic?id=40139&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2027-01-01T13:12:16.000Z",
-      "excerpt": "키보드 타건음을 공유할 때 소리만 들려주고 싶은데도 영상을 찍거나 녹음 파일을 따로 보내는 게 번거로워, 브라우저에서 바로 쓰는 작은 웹 서비스를 만들었습니다. 설치나 회원가입 없이 바로 이용할 수 있습니다. 최대 30초 동안 타건음 녹음 예시 문장 따라 치기 또는 자유 입력 키보드·스위치 정보 함께 기록 생성된 링크로 공유 (7일간 재생 가능) 이런 상황에 쓰기 좋습니다. 당근마켓·중고나라에서 키보드를 판매할 때 구매자에게 …"
-    },
-    {
       "id": "yna-local:https://www.yna.co.kr/view/AKR20270101044851053",
       "sourceId": "yna-local",
       "sourceName": "연합뉴스 전국",
@@ -828,18 +888,6 @@
       "url": "https://www.yna.co.kr/view/AKR20270101044851053",
       "publishedAt": "2027-01-01T13:09:37.000Z",
       "excerpt": "(대구·칠곡=연합뉴스) 김용민 기자 = 새해 첫날부터 대구와 경북에 정전이 잇따라 강추위 속에 주민들이 큰 불편을 겪었다."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270101069500108",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "새해 첫날 가자지구 공습에 15명 사망…아이젠코트 취임 후 최다",
-      "url": "https://www.yna.co.kr/view/AKR20270101069500108",
-      "publishedAt": "2027-01-01T13:08:18.000Z",
-      "excerpt": "(이스탄불=연합뉴스) 류미나 특파원 = 새해 첫날인 1일(현지시간) 가자지구에서 이스라엘군의 공습과 총격으로 어린이 2명을 포함해 15명이 숨졌..."
     },
     {
       "id": "inc:https://www.inc.com/scott-hutcheson/home-depots-leadership-shake-up-offers-a-powerful-lesson-in-succession-planning/91459407",
@@ -854,18 +902,6 @@
       "excerpt": "One promotion fills a vacancy. But how many new ones does it create?"
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270101069200108",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "교황, 새해 첫날 미사서 \"권력 숭배로는 구원 못 얻어\"",
-      "url": "https://www.yna.co.kr/view/AKR20270101069200108",
-      "publishedAt": "2027-01-01T12:56:10.000Z",
-      "excerpt": "(이스탄불=연합뉴스) 류미나 특파원 = 레오 14세 교황이 새해 첫날 권력 숭배와 기술 발전에 대한 맹신을 경계해야 한다고 경고했다."
-    },
-    {
       "id": "economist:https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none",
       "sourceId": "economist",
       "sourceName": "The Economist — The world this week",
@@ -878,18 +914,6 @@
       "excerpt": "An exclusive look at how we designed our cover"
     },
     {
-      "id": "geeknews:https://news.hada.io/topic?id=40138&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "Show GN: DeskPing – 설치 없이 PC 웹에서 6대 모바일 AI 비서를 한 사무실처럼 쓰는 워크스페이스",
-      "url": "https://news.hada.io/topic?id=40138&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2027-01-01T12:48:59.000Z",
-      "excerpt": "모바일 전용·중심 AI 비서들(Pickle, Keyring, MOMO, Vooy, Muse, Cue)을 업무에 쓰다 보니, 막상 책상에 앉아 긴 프롬프트를 쓰거나 스크린샷(Ctrl+V)·문서를 여러 개 첨부하고 결과를 표로 비교할 때 불편함이 컸습니다. 이 문제를 풀기 위해 설치 없는 웹 워크스페이스 DeskPing(https://deskpingapp.com)을 만들고 운영 중입니다. 만들면서 가장 신경 쓴 기술 포인트는 '무…"
-    },
-    {
       "id": "hn:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -899,7 +923,7 @@
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "publishedAt": "2027-01-01T12:46:10.000Z",
-      "excerpt": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 485 # Comments: 105"
+      "excerpt": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 611 # Comments: 131"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20133458",
@@ -912,18 +936,6 @@
       "url": "https://www.sedaily.com/article/20133458",
       "publishedAt": "2027-01-01T12:45:34.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "geeknews:https://news.hada.io/topic?id=40137&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "domain": "tech",
-      "lang": "ko",
-      "kind": "article",
-      "title": "역사학의 ‘밀레니엄 문제’를 함께 고르는 프로젝트",
-      "url": "https://news.hada.io/topic?id=40137&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-      "publishedAt": "2027-01-01T12:32:30.000Z",
-      "excerpt": "Open Problems in History는 역사학자, 기록관리 전문가, 과학자, 아마추어 연구자가 AI와 함께 풀 만한 역사 난제 를 모으는 실험적 사이트 수학의 밀레니엄 문제에서 착안했지만, 해법뿐 아니라 어떤 질문을 난제로 꼽을지 부터 누구나 제안하고 토론할 수 있음 초기 목록은 GPT-6와 Claude Opus 5.5로 AI가 실질적으로 기여할 수 있는 역사 문제를 탐색해 구성함 AI는 여러 언어로 쓰인 필사본까지 사…"
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919666",
@@ -1601,7 +1613,7 @@
       "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
       "publishedAt": "2027-01-01T08:13:18.000Z",
-      "excerpt": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 252 # Comments: 83"
+      "excerpt": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 272 # Comments: 95"
     },
     {
       "id": "venturesquare:https://www.venturesquare.net/1141358/",
@@ -1677,18 +1689,6 @@
       "url": "https://www.yna.co.kr/view/AKR20270101028851001",
       "publishedAt": "2027-01-01T07:21:20.000Z",
       "excerpt": "(서울·남양주=연합뉴스) 김연정 조다운 이율립 기자 = 국민의힘 장동혁 대표 등 지도부는 1일 중앙당 신년 인사회 대신 배식 봉사와 조희대 대법..."
-    },
-    {
-      "id": "hn:https://github.com/openai/codex/issues/71902",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "publishedAt": "2027-01-01T07:21:10.000Z",
-      "excerpt": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 926 # Comments: 232"
     },
     {
       "id": "yna-pol:https://www.yna.co.kr/view/AKR20270101052900054",
@@ -1772,7 +1772,7 @@
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
       "publishedAt": "2027-01-01T05:54:22.000Z",
-      "excerpt": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 463 # Comments: 153"
+      "excerpt": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 516 # Comments: 169"
     },
     {
       "id": "wowtale:https://wowtale.net/2027/01/01/270557/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-%25ea%25b0%2580%25ec%2588%2598%25eb%25a7%258c-%25eb%25aa%25a8%25ec%259d%2580-%25ec%259d%258c%25ec%2595%2585-%25ec%2584%259c%25eb%25b9%2584%25ec%258a%25a4-%25eb%25b3%25b4%25ed%258b%2580%25eb%25ae%25a4%25ec%25a7%2581-%25ec%25b6%259c%25ec%258b%259c",
@@ -2222,18 +2222,6 @@
       "excerpt": "Let your agents talk to each other Discussion | Link"
     },
     {
-      "id": "hn:https://news.ycombinator.com/item?id=51139671",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "publishedAt": "2026-12-31T22:33:02.000Z",
-      "excerpt": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing …"
-    },
-    {
       "id": "axios:https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
       "sourceId": "axios",
       "sourceName": "Axios",
@@ -2399,7 +2387,7 @@
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
       "url": "https://thelastshelf.org/",
       "publishedAt": "2026-12-31T19:19:02.000Z",
-      "excerpt": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 914 # Comments: 196"
+      "excerpt": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 953 # Comments: 211"
     },
     {
       "id": "producthunt:https://www.producthunt.com/products/spotyum",
@@ -2426,18 +2414,6 @@
       "excerpt": "A Mac notes app where your agent answers in the note Discussion | Link"
     },
     {
-      "id": "hn:https://www.henrikkarlsson.xyz/p/boredom",
-      "sourceId": "hn",
-      "sourceName": "Hacker News (200점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "publishedAt": "2026-12-31T18:36:08.000Z",
-      "excerpt": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 216 # Comments: 43"
-    },
-    {
       "id": "hn:https://river.ai/river-1-base",
       "sourceId": "hn",
       "sourceName": "Hacker News (200점 이상)",
@@ -2447,7 +2423,7 @@
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "publishedAt": "2026-12-31T18:35:42.000Z",
-      "excerpt": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 995 # Comments: 252"
+      "excerpt": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1023 # Comments: 256"
     },
     {
       "id": "axios:https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
@@ -2508,18 +2484,6 @@
       "url": "https://www.fastcompany.com/91664706/gen-alpha-has-a-bizarre-reason-to-be-especially-excited-about-new-years-eve-this-year",
       "publishedAt": "2026-12-31T17:49:29.000Z",
       "excerpt": "Gen Alpha’s favorite joke is getting its moment in the spotlight this New Year’s Eve. As the calendar rolls over from 2026 to 2027, pay close attention to those final digits. When 26 becomes 27, 6 becomes 7, and the 6-7 meme will become una…"
-    },
-    {
-      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2026-12-31/us-to-kick-off-new-year-with-a-shrinking-population-census-says",
-      "sourceId": "bbg-econ",
-      "sourceName": "Bloomberg Economics",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "US to Kick Off New Year With a Shrinking Population, Census Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-kick-off-new-year-with-a-shrinking-population-census-says",
-      "publishedAt": "2026-12-31T17:48:48.000Z",
-      "excerpt": "The Census Bureau’s US population clock is set to start ticking backwards heading into 2027, a rare event stemming from a decline in international immigration."
     },
     {
       "id": "producthunt:https://www.producthunt.com/products/grumbo",
@@ -2792,18 +2756,6 @@
       "excerpt": "Data: FBI ; Note: The 2021 estimate isn't comparable to estimates from other years because of reporting limitations; Chart: Russell Contreras/Axios One of the most hopeful revelations of 2026: Young Americans are coming of age amid the lowe…"
     },
     {
-      "id": "axios:https://www.axios.com/2026/12/31/american-optimism-2027-polling",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
-      "url": "https://www.axios.com/2026/12/31/american-optimism-2027-polling",
-      "publishedAt": "2026-12-31T10:30:05.000Z",
-      "excerpt": "Data: AP-NORC ; Chart: Avery Lotz/Axios For the first time since promising COVID vaccine results emerged in 2020, most U.S. adults think they'll have a better new year than this one, per recent AP-NORC polling . Why it matters: After a year…"
-    },
-    {
       "id": "sidehustleshow:https://www.sidehustlenation.com/best-side-hustles-2026/",
       "sourceId": "sidehustleshow",
       "sourceName": "The Side Hustle Show",
@@ -2919,7 +2871,7 @@
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "url": "https://github.com/sunmodza/picgrep",
       "publishedAt": "2026-12-31T07:55:34.000Z",
-      "excerpt": "Article URL: https://github.com/sunmodza/picgrep Comments URL: https://news.ycombinator.com/item?id=51129845 Points: 220 # Comments: 42"
+      "excerpt": "Article URL: https://github.com/sunmodza/picgrep Comments URL: https://news.ycombinator.com/item?id=51129845 Points: 221 # Comments: 42"
     },
     {
       "id": "venturesquare:https://www.venturesquare.net/1141377/",
@@ -4872,18 +4824,6 @@
       "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F71%2Fc6%2F1d3f93474f479c4fb12521b94b25%2F00e1b75a-9d32-461f-97da-a15e2e9f2cea.jpg"
     },
     {
-      "id": "hn-show:https://github.com/italianconcerto/roguelm",
-      "sourceId": "hn-show",
-      "sourceName": "Show HN (100점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "publishedAt": "2026-12-25T17:48:18.000Z",
-      "excerpt": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 101 # Comments: 16"
-    },
-    {
       "id": "hardfork:14968483-5ab5-48a9-b429-0f820180fdb4",
       "sourceId": "hardfork",
       "sourceName": "Hard Fork",
@@ -6058,7 +5998,7 @@
       },
       {
         "id": "hn-show",
-        "count": 9,
+        "count": 8,
         "parsed": 20
       },
       {
@@ -6148,8 +6088,8 @@
       },
       {
         "id": "bbg-econ",
-        "count": 8,
-        "parsed": 8
+        "count": 7,
+        "parsed": 7
       },
       {
         "id": "economist",
@@ -6173,8 +6113,8 @@
       },
       {
         "id": "hn",
-        "count": 10,
-        "parsed": 10
+        "count": 7,
+        "parsed": 7
       },
       {
         "id": "tldr",
