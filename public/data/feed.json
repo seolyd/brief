@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:00:29.324Z",
+  "generatedAt": "2027-01-02T02:57:40.922Z",
   "domains": [
     {
       "id": "local",
@@ -214,15 +214,63 @@
       "excerpt": "김정은 북한 국무위원장이 지난 30일 당 중앙지도기관 간부들과 함께 중요 군수공장을 현지지도하고 있다. 조선중앙통신은 1일 이같은 사실을 보도했다. 연합뉴스 북한이 대륙간탄도미사일(ICBM) 전력화부터 탄도미사일 요격 능력, 신형 대형함정 건조까지 잇달아 공개하며 군사력 과시에 나섰다. 김정은 북한 국무위원장은 군수공장과 조선소를 연이어 찾아 공격·방어·해상 전력을 직접 점검했다. 핵·미사일에 집중됐던 군사력을 방공망과 해상 …"
     },
     {
+      "id": "hani:https://www.hani.co.kr/arti/international/arabafrica/1294731.html",
+      "sourceId": "hani",
+      "sourceName": "한겨레",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "“미, 이란에 ‘모든 폭탄의 어머니’ 투하…전략적 목표 달성은 의문”",
+      "url": "https://www.hani.co.kr/arti/international/arabafrica/1294731.html",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
+      "excerpt": ""
+    },
+    {
+      "id": "hani:https://www.hani.co.kr/arti/international/arabafrica/1294730.html",
+      "sourceId": "hani",
+      "sourceName": "한겨레",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[속보] 트럼프 “이란 최고지도자·혁수대 수장 겨냥…두 사람 사망 가능성 50~70%”",
+      "url": "https://www.hani.co.kr/arti/international/arabafrica/1294730.html",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
+      "excerpt": ""
+    },
+    {
+      "id": "hani:https://www.hani.co.kr/arti/international/arabafrica/1294729.html",
+      "sourceId": "hani",
+      "sourceName": "한겨레",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "이스라엘 총리 “앞으로 며칠 힘들 것…작전 길어질수도”",
+      "url": "https://www.hani.co.kr/arti/international/arabafrica/1294729.html",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
+      "excerpt": ""
+    },
+    {
+      "id": "hani:https://www.hani.co.kr/arti/international/international_general/1294728.html",
+      "sourceId": "hani",
+      "sourceName": "한겨레",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "이란 “국경 초월하는 전쟁으로 보복”…이스라엘에 미사일 30발",
+      "url": "https://www.hani.co.kr/arti/international/international_general/1294728.html",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
+      "excerpt": ""
+    },
+    {
       "id": "hani:https://www.hani.co.kr/arti/economy/marketing/1294727.html",
       "sourceId": "hani",
       "sourceName": "한겨레",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "정부, 미·이란 충돌 재개에 비상회의…해제 하루 만에 휘발유 최고가격제 논의",
+      "title": "정부, 미·이란 충돌 재개에 비상회의…휘발유 최고가격제 해제 하루 만에 논의",
       "url": "https://www.hani.co.kr/arti/economy/marketing/1294727.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
       "excerpt": ""
     },
     {
@@ -234,7 +282,7 @@
       "kind": "article",
       "title": "[속보] 트럼프, 한국시각 2일 밤 11시 기자회견…이란 공격 성과 공개",
       "url": "https://www.hani.co.kr/arti/international/america/1294726.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
       "excerpt": ""
     },
     {
@@ -246,7 +294,7 @@
       "kind": "article",
       "title": "쿠바 “공중드론 30대, 숯불난로 4000개”…미 공습 생산시설 공개",
       "url": "https://www.hani.co.kr/arti/international/america/1294725.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
       "excerpt": ""
     },
     {
@@ -258,7 +306,7 @@
       "kind": "article",
       "title": "항상 내 편인 AI에 속지 않는 기술 [.txt]",
       "url": "https://www.hani.co.kr/arti/culture/book/1294724.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
       "excerpt": ""
     },
     {
@@ -270,7 +318,7 @@
       "kind": "article",
       "title": "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나",
       "url": "https://www.hani.co.kr/arti/international/america/1294723.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
       "excerpt": ""
     },
     {
@@ -282,56 +330,440 @@
       "kind": "article",
       "title": "이란, 5개국 중재회담 발표한 날…트럼프 이란 공격 재개",
       "url": "https://www.hani.co.kr/arti/international/international_general/1294722.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
+      "publishedAt": "2027-01-02T02:57:38.938Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/international/international_general/1294721.html",
-      "sourceId": "hani",
-      "sourceName": "한겨레",
+      "id": "khan:https://www.khan.co.kr/article/202701021154001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "[속보] 이란 “압도적·결정적 대응 시작”…이스라엘·중동 미군기지에 반격",
-      "url": "https://www.hani.co.kr/arti/international/international_general/1294721.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
+      "title": "빈살만, 공습 1시간 전 트럼프 만류…미·이스라엘, 이란 공격 강행",
+      "url": "https://www.khan.co.kr/article/202701021154001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2027-01-02T02:54:00.000Z",
+      "excerpt": "1일(현지시간) 미 해군이 제공한 니미츠급 항공모함 USS 시어도어 루스벨트함의 비행갑판에서 이륙하는 미 해군 F-35C 라이트닝 II 전투기 사진. AFP연합뉴스미국·이스라엘이 1일(현지시간) 이란에 대한 대규모 공습을 재개하기 직전 사우디아라비아와 영국 등이 도널드 트럼프 미국 대통령과 통화하며 군사행동을 만류했던 것으로 전해졌다.모하메드 빈살만 사우디···"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102037351071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[美 이란공격 재개] 트럼프 \"이란 최고지도자·혁수대 수장 회의 추정 장소 공습\"",
+      "url": "https://www.yna.co.kr/view/AKR20270102037351071",
+      "publishedAt": "2027-01-02T02:52:42.000Z",
+      "excerpt": "(워싱턴=연합뉴스) 백나리 특파원 = 도널드 트럼프 미국 대통령은 1일(현지시간) 이란 최고지도자와 이슬람혁명수비대(IRGC) 총사령관의 회의장..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102035700071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[美 이란공격 재개] 무력으로 이란 굴복 노리는 트럼프…확전 부메랑 되나",
+      "url": "https://www.yna.co.kr/view/AKR20270102035700071",
+      "publishedAt": "2027-01-02T02:52:17.000Z",
+      "excerpt": "(워싱턴=연합뉴스) 이유미 특파원 = 도널드 트럼프 미국 대통령이 새해 첫날인 1일(현지시간) 이란에 대한 대규모 군사 공격을 재개하면서 수개월..."
+    },
+    {
+      "id": "axios:https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Israel tells U.S. Khamenei was in building it \"flattened\"",
+      "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+      "publishedAt": "2027-01-02T02:51:19.000Z",
+      "excerpt": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in the northeastern Iranian city of Mashhad, according to three sources briefed on the issue. A senior Israeli official said Israel informed the U.S. after the strike t…"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102036800072",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[美 이란공격 재개] 트럼프, 새해벽두 전쟁 불길…쿠바 나흘만에 이란 때렸다",
+      "url": "https://www.yna.co.kr/view/AKR20270102036800072",
+      "publishedAt": "2027-01-02T02:49:05.000Z",
+      "excerpt": "(뉴욕=연합뉴스) 임수정 특파원 = 도널드 트럼프 미국 대통령이 쿠바를 공습한 지 불과 나흘 만에 이란에 대규모 군사 공격을 재개했다."
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20270102038900054",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "도박으로 수억원 탕진 50대, 피시방서 방화미수 검거",
+      "url": "https://www.yna.co.kr/view/AKR20270102038900054",
+      "publishedAt": "2027-01-02T02:48:59.000Z",
+      "excerpt": "(전남광주=연합뉴스) 정다움 기자 = 광주 북부경찰서는 2일 도박을 하다가 돈을 잃자 불을 지르려 한 혐의(방화미수)로 A(50대)씨를 붙잡아 ..."
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202701021148001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[미, 이란 공습 재개]외교부, 오늘 오후 재외국민보호 대책회의 개최",
+      "url": "https://www.khan.co.kr/article/202701021148001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2027-01-02T02:48:00.000Z",
+      "excerpt": "2일(현지시간) 이스라엘 북부 사페드 인근에서 이란이 발사한 미사일을 요격하려는 아이언돔 미사일 방어체계가 가동되고 있다. EPA연합뉴스외교부는 미국이 이란 공격을 재개하자 2일 오후 임웅순 장관 주재로 재외국민보호 대책회의를 열 것이라고 밝혔다.외교부는 대책회의를 통해 이란과 이스라엘 등 중동 지역 교민의 상황, 현지 공관들의 대비 실태, 유사시 대피 경···"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Politics/article/all/20270102/135305120/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "정부, 오늘 오후 美 이란 공습 관련 재외국민 보호 대책회의",
+      "url": "https://www.donga.com/news/Politics/article/all/20270102/135305120/1",
+      "publishedAt": "2027-01-02T02:44:57.000Z",
+      "excerpt": "정부가 미국과 이스라엘의 이란 공습으로 중동 지역 긴장이 고조된 것과 관련해 재외국민 보호 대책회의를 연다.외교부는 2일 오후 서울 종로구 외교부 청사에서 임웅순 외교부 장관 주재로 재외국민 보호 대책회의를 개최한다고 밝혔다. 이날 회의에서는 미국과 이스라엘의 대이란 공습 이후 중동 정세를 점검하고, 현지에 체류 중인 우리 국민의 안전 상황을 확인할 것으로 예상된다. 아울러 사태 확산 가능성에 대비해 중동 지역 재외국민의 안전…"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Entertainment/article/all/20270102/135305117/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "민희진, 여전히 뉴진스에게 “우리 멤버들”…“다시 활동했으면 좋겠어”",
+      "url": "https://www.donga.com/news/Entertainment/article/all/20270102/135305117/1",
+      "publishedAt": "2027-01-02T02:44:35.000Z",
+      "excerpt": "민희진 전 어도어 대표이자 현 오케이레코즈 대표가 그룹 뉴진스의 복귀를 언급했다.지난 1일 유튜브 채널 ‘도시여자대피소’에는 ‘도시 여자들이 선정한 2026년 최고의 여자상’이라는 제목의 영상이 게시됐다. 영상 속에는 민희진 대표가 출연해 고아성, 김민경, 찰스엔터와 이야기를 나누는 모습이 담겼다.이날 ‘2026년 최고의 여자’라는 주제로 이야기를 하던 중 민 대표는 ‘뉴진스’를 언급했다.민 대표는 “활동을 되게 오래 안 했는…"
+    },
+    {
+      "id": "axios:https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+      "url": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+      "publishedAt": "2027-01-02T02:44:31.000Z",
+      "excerpt": "The U.S. military used the GBU-43 Massive Ordnance Air Blast bomb in its renewed strikes on Iran, two U.S. officials told Axios. Why it matters: It's the first time the military used the bomb — referred to as \"Mother of All Bombs,\" or MOAB …"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Society/article/all/20270102/135305108/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "‘특수강간’ 고교생 퇴학시켰더니…법원이 ‘퇴학 취소’ 판결",
+      "url": "https://www.donga.com/news/Society/article/all/20270102/135305108/1",
+      "publishedAt": "2027-01-02T02:43:00.000Z",
+      "excerpt": "특수강간 혐의로 수사를 받는 고등학생을 학교가 퇴학시키자 법원이 이를 취소시켰다. 성폭력은 형사처벌이나 소년보호처분을 정한 법이 따로 있기 때문에 학교폭력예방법으로는 징계할 수 없다는 것이다. 법리적으로는 법원의 논리가 맞을 수 있지만, 이 학생을 그대로 학교에 두는 게 나을지를 놓고 논란이 커질 전망이다.2일 법조계에 따르면 울산지법 제1행정부(부장판사 송재윤)는 최근 특수강간 혐의 등으로 수사를 받다 퇴학 처분을 받은 고등…"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102038100079",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[美 이란공격 재개] 이란 매체 \"사이드 잘릴리 전 핵협상 대표, 공습에 사망\"",
+      "url": "https://www.yna.co.kr/view/AKR20270102038100079",
+      "publishedAt": "2027-01-02T02:41:45.000Z",
+      "excerpt": "(카이로=연합뉴스) 김상훈 특파원 = 미국과 이스라엘의 이란 공격 재개로 사이드 잘릴리 전 이란 핵협상 대표가 사망했다고 이란 국영 IRIB 방..."
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20270102038300007",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "KB 박지수, 부상으로 여자농구 올스타전 불참…박소희 대체 선발",
+      "url": "https://www.yna.co.kr/view/AKR20270102038300007",
+      "publishedAt": "2027-01-02T02:41:25.000Z",
+      "excerpt": "(서울=연합뉴스) 최송아 기자 = 여자프로농구 청주 KB의 '기둥' 박지수가 부상으로 올스타전에 불참한다."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102022752099",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[美 이란공격 재개] 이란, 이스라엘·UAE 등에 미사일 반격…중동 확전(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20270102022752099",
+      "publishedAt": "2027-01-02T02:40:39.000Z",
+      "excerpt": "(카이로·요하네스버그·이스탄불=연합뉴스) 김상훈 나확진 류미나 특파원 = 이란군이 미국과 이스라엘의 자국 공격을 공식 확인하고 이스라엘과 미군기..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102037500073",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "日, '어린이 입맛' 줄고 쓴맛 즐겨…맞벌이 증가·코로나 영향",
+      "url": "https://www.yna.co.kr/view/AKR20270102037500073",
+      "publishedAt": "2027-01-02T02:39:42.000Z",
+      "excerpt": "(도쿄=연합뉴스) 조성미 특파원 = 일본인들 사이에서 달거나 짠맛을 좋아하는 비율은 줄어든 반면 쓴맛 선호도는 상승한 것으로 나타났다. 이는 어..."
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20270102037800054",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "전남광주시, 지역사랑상품권 3조1천억 규모로 확대",
+      "url": "https://www.yna.co.kr/view/AKR20270102037800054",
+      "publishedAt": "2027-01-02T02:36:00.000Z",
+      "excerpt": "(전남광주=연합뉴스) 장덕종 기자 = 전남광주통합특별시는 올해 지역사랑상품권 발행을 3조1천억원 규모로 확대한다고 2일 밝혔다."
+    },
+    {
+      "id": "axios:https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+      "url": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+      "publishedAt": "2027-01-02T02:32:33.000Z",
+      "excerpt": "America's Gulf allies scrambled to defend themselves and salvage diplomatic efforts Friday after President Trump and Israel launched a renewed offensive against Iran despite last-minute appeals from foreign leaders. Why it matters: Trump is…"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102037200009",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "러·우크라 새해 휴전 종료…상대방 수천차례 휴전 위반 주장",
+      "url": "https://www.yna.co.kr/view/AKR20270102037200009",
+      "publishedAt": "2027-01-02T02:32:20.000Z",
+      "excerpt": "(서울=연합뉴스) 고일환 기자 = 러시아와 우크라이나의 새해맞이 휴전이 종료됐다고 1일(현지시간) 로이터 통신과 AFP 통신이 보도했다."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102037300071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[속보] 트럼프 \"이란 최고지도자·혁수대 수장 회의 추정 장소 공습\"",
+      "url": "https://www.yna.co.kr/view/AKR20270102037300071",
+      "publishedAt": "2027-01-02T02:31:04.000Z",
+      "excerpt": "("
+    },
+    {
+      "id": "khan:https://www.khan.co.kr/article/202701021131001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[미, 이란 공습 재개]이란 지하 핵시설 ‘곡괭이산’도 겨냥···트럼프 “공격 오래 계속될 것”",
+      "url": "https://www.khan.co.kr/article/202701021131001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2027-01-02T02:31:00.000Z",
+      "excerpt": "도널드 트럼프 미국 대통령은 1일(현지시간) 이란에 대한 공습이 계속될 것이라면서 ‘곡괭이산’으로 불리는 이란 지하 핵시설도 타격 대상이 될 가능성이 매우 크다고 미국 언론에 밝혔다.로이터통신에 따르면 트럼프 대통령은 폭스뉴스에 “필요한 모든 조치를 해서라도 (작전이) 오래 계속될 것”이라고 말했다. 미군은 이날 이스라엘과 함께 이란에 대한 대규모 공습을 ···"
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919872",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "강추위 속 온수관 파열…KTX 선로 무단 진입 남성 중상",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919872",
+      "publishedAt": "2027-01-02T02:30:00.000Z",
+      "excerpt": "새해 첫날인 어제, 경기 고양시에서 온수관이 파열돼 1천600세대의 난방과 온수가 끊겼습니다. 20대 남성이 달리던 KTX 열차와 충돌해 중상을…"
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008920018",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "40대 미혼율 22.1%…혼자 늙어가는 시대",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920018",
+      "publishedAt": "2027-01-02T02:30:00.000Z",
+      "excerpt": "40·50대 미혼 중년 급증한 번도 결혼하지 않은 채 살아온 4050 미혼 남녀가 늘고 있다. 2025년 기준 40대 미혼율은 22.1%로 5명 중 1명을 넘어섰고, 50대 역시 미혼율이 11.1%에 달한다."
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919866",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "새해 첫 주말 매서운 한파…서해안 대설특보",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919866",
+      "publishedAt": "2027-01-02T02:30:00.000Z",
+      "excerpt": "새해 첫날부터 몰아친 한파는 주말 내내 이어지겠습니다. 내일 오후부터는 전국에 눈 소식도 예보됐는데요. 기상센터 연결해서 날씨 상황 자세히 알아…"
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919882",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "\"우리 동네 슈퍼 어디 갔지?\"…15년 새 무슨 일이",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919882",
+      "publishedAt": "2027-01-02T02:30:00.000Z",
+      "excerpt": "요즘 동네에서 문구점이나 동네 슈퍼, 찾아보기 쉽지 않죠. 빠르게 변화하는 환경 속에 어떤 가게가 늘고 또 줄었을까요?비디오머그, 심영구 기자가 분석해 봤습니다."
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919867",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "'비상사태 선포·현금 인출 쇄도'…AI 해킹 공포",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919867",
+      "publishedAt": "2027-01-02T02:30:00.000Z",
+      "excerpt": "인공지능 해킹 공포가 북미에서 빠르게 번지고 있습니다. 캐나다에서는 금융시스템이 마비될 수 있다는 불안감에 현금 인출까지 이어졌습니다.김민정 기…"
+    },
+    {
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919723",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "\"남는 건 20만 원, 굶는 게 일상\"…고독사 4천 명 넘었다",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919723",
+      "publishedAt": "2027-01-02T02:30:00.000Z",
+      "excerpt": "우리나라는 1인당 국민소득이 3만 6천 달러를 넘어설 만큼 경제적 풍요를 이뤘지만, 우리 주변엔 여전히 사회적 고립과 빈곤 속에서 힘겨운 삶을 이어 나가는 사람들이 있습니다."
+    },
+    {
+      "id": "axios:https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+      "sourceId": "axios",
+      "sourceName": "Axios",
+      "domain": "global",
+      "lang": "en",
+      "kind": "article",
+      "title": "Trump threatens Iran obliteration as war reignites",
+      "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+      "publishedAt": "2027-01-02T02:25:48.000Z",
+      "excerpt": "President Trump confirmed in a Truth Social post that the U.S. struck Iran in a \"missile, aerial, and drone attack,\" warning that the U.S. will obliterate energy and infrastructure if Tehran retaliates. The big picture: After telling Axios …"
+    },
+    {
+      "id": "donga:https://www.donga.com/news/Society/article/all/20270102/135305080/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "친구들과 새해 해돋이 보러간 고교생, 하산길에 50m 추락…발 헛디딘 듯",
+      "url": "https://www.donga.com/news/Society/article/all/20270102/135305080/1",
+      "publishedAt": "2027-01-02T02:23:00.000Z",
+      "excerpt": "새해 첫날 친구들과 해맞이 산행에 나선 고등학생이 하산 도중 추락해 숨졌다. 잠시 일행과 떨어진 사이 발을 헛디딘 것으로 추정된다.2일 경찰과 소방당국에 따르면 전날 오전 7시 44분경 경기 남양주시 화도읍 천마산에서 “친구가 하산 중 사라졌다”는 신고가 119에 접수됐다.현장에 출동한 구조대는 수색에 나서 신고 2시간여 만인 오전 9시 59분경 등산로 인근 암벽지대 사면에서 쓰러져 있는 이 학생을 발견했다. 등산로에서 약 5…"
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102036600071",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[美 이란공격 재개] 트럼프 \"공격 계속…곡괭이산 타격 가능성 매우 커\"",
+      "url": "https://www.yna.co.kr/view/AKR20270102036600071",
+      "publishedAt": "2027-01-02T02:21:59.000Z",
+      "excerpt": "(워싱턴=연합뉴스) 백나리 특파원 = 도널드 트럼프 미국 대통령은 1일(현지시간) 이란에 대한 공습이 계속될 것이라면서 '곡괭이산'으로 불리는 ..."
+    },
+    {
+      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102035800009",
+      "sourceId": "yna-intl",
+      "sourceName": "연합뉴스 국제",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "시진핑 \"부패는 당의 최대 위험\"…5중전회 연설문 공개",
+      "url": "https://www.yna.co.kr/view/AKR20270102035800009",
+      "publishedAt": "2027-01-02T02:21:50.000Z",
+      "excerpt": "(서울=연합뉴스) 이상현 기자 = 시진핑 중국 국가주석이 작년 10월 열린 중국공산당 제20기 중앙위원회 제5차 전체회의(20기 5중전회) 연설..."
+    },
+    {
+      "id": "yna-pol:https://www.yna.co.kr/view/AKR20270102036100504",
+      "sourceId": "yna-pol",
+      "sourceName": "연합뉴스 정치",
+      "domain": "news",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[美 이란공격 재개] 외교부, 재외국민보호 대책회의로 상황점검",
+      "url": "https://www.yna.co.kr/view/AKR20270102036100504",
+      "publishedAt": "2027-01-02T02:17:09.000Z",
+      "excerpt": "(서울=연합뉴스) 김지헌 기자 = 외교부는 미국의 이란 공습과 관련해 2일 오후 임웅순 장관 주재로 재외국민보호 대책회의를 열 것이라고 밝혔다."
+    },
+    {
+      "id": "sedaily:https://www.sedaily.com/article/20133491",
+      "sourceId": "sedaily",
+      "sourceName": "서울경제 경제",
+      "domain": "korea",
+      "lang": "ko",
+      "kind": "article",
+      "title": "美·이스라엘, 이란 공습 재개…정부, 원유 수급 비상회의 소집",
+      "url": "https://www.sedaily.com/article/20133491",
+      "publishedAt": "2027-01-02T02:15:38.000Z",
       "excerpt": ""
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/society/society_general/1294720.html",
-      "sourceId": "hani",
-      "sourceName": "한겨레",
+      "id": "donga:https://www.donga.com/news/Politics/article/all/20270102/135305015/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "새해 연휴 이틀째, 강추위 계속…설악산 한낮에도 영하 13도",
-      "url": "https://www.hani.co.kr/arti/society/society_general/1294720.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
-      "excerpt": ""
+      "title": "금수산 참배식의 김주애, 홀로 하얀 치마정장에 ‘센터’…존재감 과시",
+      "url": "https://www.donga.com/news/Politics/article/all/20270102/135305015/1",
+      "publishedAt": "2027-01-02T02:13:00.000Z",
+      "excerpt": "김정은 북한 국무위원장이 새해 첫날인 1일 김일성 주석과 김정일 국방위원장의 시신이 안치된 금수산태양궁전을 참배했다. 딸 김주애는 지난해에 이어 올해도 참배 대열 한가운데에 서며 존재감을 드러냈다.조선중앙통신은 김 위원장이 당과 정부의 지도간부를 비롯한 당 중앙지도기관 성원들과 함께 금수산태양궁전을 찾았다고 2일 보도했다. 통신은 김 위원장이 “위대한 수령님(김일성)과 위대한 장군님(김정일)의 입상을 우러러 숭고한 경의를 표시…"
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/culture/book/1294719.html",
-      "sourceId": "hani",
-      "sourceName": "한겨레",
+      "id": "khan:https://www.khan.co.kr/article/202701021102001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "sourceId": "khan",
+      "sourceName": "경향신문",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "“AI로 썼냐더군요”…한 달 새 책 3권 낸 심아정, 그가 연결한 세계 [.txt]",
-      "url": "https://www.hani.co.kr/arti/culture/book/1294719.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
-      "excerpt": ""
+      "title": "[속보] “미국, 이란에 ‘모든 폭탄의 어머니(MOAB)’ 투하”…비핵무기 중 최강 평가",
+      "url": "https://www.khan.co.kr/article/202701021102001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
+      "publishedAt": "2027-01-02T02:02:00.000Z",
+      "excerpt": "2일(현지시간) 이스라엘 북부 사페드 인근에서 이란이 발사한 미사일을 요격하려는 아이언돔 미사일 방어체계가 가동되고 있다. EPA연합뉴스미국이 이란에 대한 대규모 공습을 재개하면서 비핵무기 중 가장 강력한 것으로 평가받는 GBU-43/B 대형 공중폭발탄(MOAB)을 사용한 것으로 전해졌다.현지매체 악시오스는 1일(현지시간) 복수의 미 당국자를 인용해 이 같···"
     },
     {
-      "id": "hani:https://www.hani.co.kr/arti/culture/book/1294718.html",
-      "sourceId": "hani",
-      "sourceName": "한겨레",
+      "id": "donga:https://www.donga.com/news/Inter/article/all/20270102/135305062/1",
+      "sourceId": "donga",
+      "sourceName": "동아일보",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "나만의 ‘마트료시카’를 만드는 일 [.txt]",
-      "url": "https://www.hani.co.kr/arti/culture/book/1294718.html",
-      "publishedAt": "2027-01-02T02:00:24.787Z",
-      "excerpt": ""
+      "title": "이스라엘 총리 “이란, 외교적 노력 안 통해…주변 세력 개입 말라”",
+      "url": "https://www.donga.com/news/Inter/article/all/20270102/135305062/1",
+      "publishedAt": "2027-01-02T02:01:00.000Z",
+      "excerpt": "가디 아이젠코트 이스라엘 신임 총리가 미국과 함께 이란에 대한 공습을 재개한 뒤 “(이란의) 핵 위협이 우리 머리 위에 드리워지지 않는 중동의 새로운 현실을 만들어 낼 때가 왔다”고 밝혔다. 그는 “이 노력은 오래 걸릴 수 있지만 우리는 확고한 결의를 갖고 있다”며 작전이 길어질 수 있을 가능성도 내비쳤다.2일(현지 시간) 아이젠코트 총리는 대국민 연설에서 “조금 전 이스라엘은 미국과 함께 이란 정권의 핵 및 군사 역량에 중대…"
+    },
+    {
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20270102034800034",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
+      "lang": "ko",
+      "kind": "article",
+      "title": "[부고] 홍대식(서강대 법학전문대학원 원장)씨 모친상",
+      "url": "https://www.yna.co.kr/view/AKR20270102034800034",
+      "publishedAt": "2027-01-02T02:00:31.000Z",
+      "excerpt": "▲ 김민자(향년 85세)씨 별세, 홍대식(서강대 법학전문대학원 원장)씨 모친상 = 1일, 서울아산병원장례식장 22호, 발인 4일 오전 7시40분..."
     },
     {
       "id": "khan:https://www.khan.co.kr/article/202701021100001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
@@ -346,28 +778,28 @@
       "excerpt": "프리픽한파가 이어지면 이불 속에서도 좀처럼 몸이 데워지지 않는다. 그런데 이불을 어떻게 덮느냐에 따라 밤잠의 질이 달라질 수 있다. 최근 사회관계망서비스(SNS)에는 이불과 담요를 덮는 순서만 바꿔도 보온 효과를 높일 수 있다는 생활 요령이 공유되고 있다. 오리털 이불 위에 담요를 덮으라는 것이다. 정말 이렇게 하면 더 따뜻해질까.다운 이불과 담요를 함께 ···"
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102034300071",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
+      "id": "yna-local:https://www.yna.co.kr/view/AKR20261231113751051",
+      "sourceId": "yna-local",
+      "sourceName": "연합뉴스 전국",
+      "domain": "local",
       "lang": "ko",
       "kind": "article",
-      "title": "[속보] 트럼프 \"이란 공격 끝나려면 멀었다…필요시 B-2 투입\"",
-      "url": "https://www.yna.co.kr/view/AKR20270102034300071",
-      "publishedAt": "2027-01-02T01:56:43.000Z",
-      "excerpt": "("
+      "title": "부산공동어시장 정미년 새해 첫 경매…\"어업인 안전에 최선\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261231113751051",
+      "publishedAt": "2027-01-02T01:58:42.000Z",
+      "excerpt": "(서울·부산=연합뉴스) 홍국기 박성제 기자 = 국내 최대 규모의 산지 어시장인 부산공동어시장에서 2일 정미년 새해 첫 경매가 열렸다."
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102034200071",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
+      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008920151",
+      "sourceId": "sbs-head",
+      "sourceName": "SBS 주요뉴스",
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "[속보] 트럼프 \"이란 곡괭이산 타격 가능성 매우 크다\"",
-      "url": "https://www.yna.co.kr/view/AKR20270102034200071",
-      "publishedAt": "2027-01-02T01:55:41.000Z",
-      "excerpt": "("
+      "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920151",
+      "publishedAt": "2027-01-02T01:55:00.000Z",
+      "excerpt": "오늘 새벽 1시 58분쯤 인천시 영종구 운서동 한 복합리조트 내 전시문화시설 1층에서 불이 났습니다.이 불로 인한 인명피해는 없었습니다.신고를 …"
     },
     {
       "id": "yna-local:https://www.yna.co.kr/view/AKR20270102033800054",
@@ -388,7 +820,7 @@
       "domain": "news",
       "lang": "ko",
       "kind": "article",
-      "title": "美, 이란 최고지도자 ‘벙커’ & 고위 관료들 ‘자택’ 폭격",
+      "title": "모즈타바 벙커-부통령 집 ‘조준 공습’…이란 지도부 궤멸 노렸다",
       "url": "https://www.donga.com/news/Inter/article/all/20270102/135305049/1",
       "publishedAt": "2027-01-02T01:52:00.000Z",
       "excerpt": "미국과 이스라엘이 1일(현지 시간) 재개한 이란 공습에서 모즈타바 하메네이 이란 최고지도자의 벙커와 부통령, 장관 등 고위 인사들의 자택이 표적이 됐다고 미국 뉴욕타임스(NYT)가 보도했다. 이란 지도부를 대대적으로 제거하기 위한 공습이었다는 것이다. NYT는 이란 고위 관리 2명과 이란 혁명수비대(IRGC) 관계자 1명을 인용해 “최고지도자의 벙커가 공격을 받았다”고 전했다. 벙커가 있는 곳은 이란 제2의 도시인 북동부 마슈…"
@@ -430,66 +862,6 @@
       "excerpt": "사우디아라비아의 실권자인 무함마드 빈 살만 왕세자가 미국의 이란 공습 재개를 몇 시간 앞두고 도널드 트럼프 대통령을 만류한 것으로 전해졌다. 공습 대신 이란과 대화에 나서 달라고 촉구했지만, 트럼프 대통령은 결국 군사 행동을 택했다.뉴욕타임즈(NYT) 등 미 언론은 1일(현지 시간) 대화 내용을 아는 인사를 인용해 빈 살만 왕세자가 이날 오후 트럼프 대통령과의 전화 통화에서 대규모 공습을 재개하지 말라고 설득했다고 보도했다. …"
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102031500075",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[美 이란공격 재개] \"대통령 암살공작·펜타닐 화학무기\"…트럼프가 내세운 명분",
-      "url": "https://www.yna.co.kr/view/AKR20270102031500075",
-      "publishedAt": "2027-01-02T01:44:00.000Z",
-      "excerpt": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 도널드 트럼프 미국 행정부가 새해 첫날인 1일(현지시간) 이란 재공습을 단행한 뒤 그 명분으로 이란이..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102032400099",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[美 이란공격 재개] 이란 혁명수비대, 반격 작전 '명백한 승리'로 명명",
-      "url": "https://www.yna.co.kr/view/AKR20270102032400099",
-      "publishedAt": "2027-01-02T01:43:54.000Z",
-      "excerpt": "(요하네스버그=연합뉴스) 나확진 특파원 = 이란 이슬람혁명수비대(IRGC)는 2일(현지시간) 미국과 이스라엘의 공격에 대응한 반격 작전을 '명백..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102032500071",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[美 이란공격 재개] '모든 폭탄의 어머니' 초대형 비핵폭탄 투하",
-      "url": "https://www.yna.co.kr/view/AKR20270102032500071",
-      "publishedAt": "2027-01-02T01:42:18.000Z",
-      "excerpt": "(워싱턴=연합뉴스) 백나리 특파원 = 미군이 1일(현지시간) 이란에 대한 대대적 공습을 감행하면서 '모든 폭탄의 어머니'로 불리는 초대형 비핵폭..."
-    },
-    {
-      "id": "axios:https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "U.S. drops \"Mother of All Bombs\" on Iran, official says",
-      "url": "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
-      "publishedAt": "2027-01-02T01:38:19.000Z",
-      "excerpt": "The U.S. military used the GBU-43 Massive Ordnance Air Blast bomb in its renewed strikes on Iran, two U.S. officials told Axios. Why it matters: It's the first time the military used the bomb — referred to as \"Mother of All Bombs,\" or MOAB …"
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102031200073",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"日 무역수지 6년연속 적자…올해 경상수지 최대 흑자 전망\"",
-      "url": "https://www.yna.co.kr/view/AKR20270102031200073",
-      "publishedAt": "2027-01-02T01:37:23.000Z",
-      "excerpt": "(도쿄=연합뉴스) 조성미 특파원 = 일본무역회 회장인 오카후지 마사히로 이토추상사 최고경영자(CEO)가 일본이 상품을 팔아 수익을 내는 나라에서..."
-    },
-    {
       "id": "khan:https://www.khan.co.kr/article/202701021036001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "sourceId": "khan",
       "sourceName": "경향신문",
@@ -500,18 +872,6 @@
       "url": "https://www.khan.co.kr/article/202701021036001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
       "publishedAt": "2027-01-02T01:36:00.000Z",
       "excerpt": "2일(현지시간) 미국과 이스라엘 공습에 반격하는 이란 미사일이 이스라엘 서안지구 라말라에서 바라본 상공을 날아가고 있다. 로이터연합뉴스미국과 이스라엘이 1일(현지시간) 게시한 이란에 대한 대규모 공습은 도널드 트럼프 미국 대통령이 이란에 대한 추가 공습이 임박하지 않았다고 밝힌 지 하루도 지나지 않아 이뤄졌다.트럼프 대통령은 지난달 31일 플로리다주 마러라···"
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102032300108",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[속보] \"쿠웨이트서 사이렌 울려\"",
-      "url": "https://www.yna.co.kr/view/AKR20270102032300108",
-      "publishedAt": "2027-01-02T01:34:35.000Z",
-      "excerpt": "("
     },
     {
       "id": "khan:https://www.khan.co.kr/article/202701021034001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
@@ -548,18 +908,6 @@
       "url": "https://www.donga.com/news/Inter/article/all/20270102/135305023/1",
       "publishedAt": "2027-01-02T01:33:24.000Z",
       "excerpt": "도널드 트럼프 미국 행정부와 함께 이란 공습을 시작한 가디 아이젠코트 이스라엘 총리가 이란 핵 위협 저지 명분을 강조하는 성명을 발표했다.타임스오브이스라엘(TOI)에 따르면 아이젠코트 총리는 2일(현지 시간) 대국민 영상 연설을 통해 “이란 정권은 이스라엘과 미국, 자유세계에 위협이 될 수 있는 핵무기 및 대량살상무기 역량을 확보하기 위한 노력을 가속화했다”며 “이제 중동에 새로운 현실을 만들어야 할 때”라고 밝혔다.아이젠코트…"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919882",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"우리 동네 슈퍼 어디 갔지?\"…15년 새 무슨 일이",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919882",
-      "publishedAt": "2027-01-02T01:32:00.000Z",
-      "excerpt": "요즘 동네에서 문구점이나 동네 슈퍼, 찾아보기 쉽지 않죠. 빠르게 변화하는 환경 속에 어떤 가게가 늘고 또 줄었을까요?비디오머그, 심영구 기자가 분석해 봤습니다."
     },
     {
       "id": "geeknews:https://news.hada.io/topic?id=40171&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
@@ -634,30 +982,6 @@
       "excerpt": "국민의힘은 2일 이재명 대통령의 2027년 신년사를 두고 “국민의 분노를 폭발시킨 대법원장 탄핵소추와 헌정질서 위기에는 침묵했다”고 비판했다.박성훈 국민의힘 수석대변인은 이날 ‘5000자의 신년사, 정작 헌정질서 위기에 대한 대통령의 답변은 어디에도 없었습니다’라는 제목의 논평을 통해 이같이 밝혔다. 박 수석대변인은 “경제적 양극화는 국가적 재난이라면서 자···"
     },
     {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102029800108",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[美 이란공격 재개] UAE·요르단, 잇따라 방공망 가동…두바이선 폭발음",
-      "url": "https://www.yna.co.kr/view/AKR20270102029800108",
-      "publishedAt": "2027-01-02T01:20:18.000Z",
-      "excerpt": "(이스탄불=연합뉴스) 류미나 특파원 = 미국과 이스라엘이 2일(현지시간) 이란을 공격한 직후 아랍에미리트(UAE)와 요르단이 잇따라 방공망을 가..."
-    },
-    {
-      "id": "yna-intl:https://www.yna.co.kr/view/AKR20270102027600108",
-      "sourceId": "yna-intl",
-      "sourceName": "연합뉴스 국제",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[美 이란공격 재개] 이스라엘 총리 \"앞으로 며칠 힘든 시기…작전 길어질수도\"",
-      "url": "https://www.yna.co.kr/view/AKR20270102027600108",
-      "publishedAt": "2027-01-02T01:18:24.000Z",
-      "excerpt": "(이스탄불=연합뉴스) 류미나 특파원 = 가디 아이젠코트 이스라엘 총리는 2일(현지시간) 미국과 함께 이란을 공격했다고 밝혔다."
-    },
-    {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008920046",
       "sourceId": "sbs-head",
       "sourceName": "SBS 주요뉴스",
@@ -668,66 +992,6 @@
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920046",
       "publishedAt": "2027-01-02T01:17:00.000Z",
       "excerpt": "미국과 이스라엘이 현지 시간으로 새해 첫날부터 이란에 대한 대규모 공습에 돌입했습니다. 미국이 군사 행동에 나선 것은 쿠바를 공격한 지 불과 나흘 만입니다."
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919872",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "강추위 속 온수관 파열…KTX 선로 무단 진입 남성 중상",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919872",
-      "publishedAt": "2027-01-02T01:17:00.000Z",
-      "excerpt": "새해 첫날인 어제, 경기 고양시에서 온수관이 파열돼 1천600세대의 난방과 온수가 끊겼습니다. 20대 남성이 달리던 KTX 열차와 충돌해 중상을…"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008920018",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "40대 미혼율 22.1%…혼자 늙어가는 시대",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920018",
-      "publishedAt": "2027-01-02T01:17:00.000Z",
-      "excerpt": "40·50대 미혼 중년 급증한 번도 결혼하지 않은 채 살아온 4050 미혼 남녀가 늘고 있다. 2025년 기준 40대 미혼율은 22.1%로 5명 중 1명을 넘어섰고, 50대 역시 미혼율이 11.1%에 달한다."
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919866",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "새해 첫 주말 매서운 한파…서해안 대설특보",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919866",
-      "publishedAt": "2027-01-02T01:17:00.000Z",
-      "excerpt": "새해 첫날부터 몰아친 한파는 주말 내내 이어지겠습니다. 내일 오후부터는 전국에 눈 소식도 예보됐는데요. 기상센터 연결해서 날씨 상황 자세히 알아…"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919867",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "'비상사태 선포·현금 인출 쇄도'…AI 해킹 공포",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919867",
-      "publishedAt": "2027-01-02T01:17:00.000Z",
-      "excerpt": "인공지능 해킹 공포가 북미에서 빠르게 번지고 있습니다. 캐나다에서는 금융시스템이 마비될 수 있다는 불안감에 현금 인출까지 이어졌습니다.김민정 기…"
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919723",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"남는 건 20만 원, 굶는 게 일상\"…고독사 4천 명 넘었다",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919723",
-      "publishedAt": "2027-01-02T01:17:00.000Z",
-      "excerpt": "우리나라는 1인당 국민소득이 3만 6천 달러를 넘어설 만큼 경제적 풍요를 이뤘지만, 우리 주변엔 여전히 사회적 고립과 빈곤 속에서 힘겨운 삶을 이어 나가는 사람들이 있습니다."
     },
     {
       "id": "khan:https://www.khan.co.kr/article/202701021015001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
@@ -778,54 +1042,6 @@
       "excerpt": "미국과 이스라엘이 1일(현지시간) 재개한 이란 합동 공습이 일회성에 그치지 않고 수일간 이어질 것이라는 관측이 나왔다. 작전 기간이 3~7일에 이를 수 있다는 것이다.CNN은 이날 사안에 정통한 소식통 5명을 인용해 이번 합동 공습이 3일에서 7일 간 지속되는 작전이 될 것으로 예상된다고 보도했다. 월스트리트저널(WSJ)도 미국 당국자를 인용해 “도널드 트럼프 미국 대통령이 작전 목표를 달성했다고 판단할 때까지 공습이 계속될 …"
     },
     {
-      "id": "donga:https://www.donga.com/news/Society/article/all/20270102/135305008/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "93차례 극단선택 허위신고, 경찰 폭행까지…30대 여성 징역형 집유",
-      "url": "https://www.donga.com/news/Society/article/all/20270102/135305008/1",
-      "publishedAt": "2027-01-02T01:05:52.000Z",
-      "excerpt": "극단적 선택을 할 것처럼 93차례 허위 신고하고 출동한 경찰관까지 폭행한 30대 여성이 징역형의 집행유예를 선고받았다.청주지법 형사3단독(판사 지윤섭)은 공무집행방해·위계공무집행방해 혐의로 기소된 A 씨(30·여)에게 징역 1년에 집행유예 2년을 선고했다고 2일 밝혔다. 보호관찰도 명했다.A 씨는 지난해 4월 23일부터 8월 7일까지 93차례에 걸쳐 극단적 선택을 할 것처럼 허위 신고해 경찰과 소방공무원의 정당한 직무집행을 방…"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Economy/article/all/20270102/135305003/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "산업부, 美·이스라엘 이란 공습 재개에 “비상시 가용 가능한 모든 수단 준비”",
-      "url": "https://www.donga.com/news/Economy/article/all/20270102/135305003/1",
-      "publishedAt": "2027-01-02T01:05:05.000Z",
-      "excerpt": "미국과 이스라엘이 이란에 대한 공습을 재개하면서 정부가 국내 원유 수급에 미칠 영향을 점검하기 위해 비상회의를 소집했다.산업통상부는 2일 오후 박동일 산업부 차관 주재로 원유 비상수급 점검회의를 개최할 예정이라고 밝혔다.중동 지역의 군사적 긴장이 다시 고조되면서 국제유가 변동성이 커지고 중동산 원유 도입에 차질이 발생할 가능성에 대비하려는 조치다.이날 회의에서는 중동 정세 변화에 따른 국내 원유 수급 상황과 향후 대응 방안 등…"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Politics/article/all/20270102/135305000/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "탄핵소추단, 조희대 가처분 신청 움직임에 “파면 가능성만 높일 것”",
-      "url": "https://www.donga.com/news/Politics/article/all/20270102/135305000/1",
-      "publishedAt": "2027-01-02T01:04:02.000Z",
-      "excerpt": "국회 조희대 대법원장 탄핵소추위원단은 2일 조 대법원장이 직무정지 효력정지 가처분 신청을 제기할 움직임을 보이는 것에 대해 “파면 가능성만 높일 것”이라고 밝혔다. 탄핵소추위원단은 이날 입장문을 통해 “조희대 대법원장 측 법률대리인단이 조 대법원장의 직무 복귀를 위해 헌법재판소에 ‘가처분 신청’을 제기할 의도를 숨기지 않고 있다”며 이같이 전했다. 위원단은 “헌법은 탄핵 소추된 자의 직무 정지를 직접 규정하고 있다”며 “헌법을…"
-    },
-    {
-      "id": "axios:https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "Trump threatens Iran obliteration as war reignites",
-      "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
-      "publishedAt": "2027-01-02T01:00:48.000Z",
-      "excerpt": "President Trump confirmed in a Truth Social post that the U.S. struck Iran in a New Year's Day \"missile, aerial, and drone attack,\" warning that the U.S. will obliterate energy and infrastructure if Tehran retaliates. The big picture: After…"
-    },
-    {
       "id": "yna-local:https://www.yna.co.kr/view/AKR20261231133800064",
       "sourceId": "yna-local",
       "sourceName": "연합뉴스 전국",
@@ -862,30 +1078,6 @@
       "excerpt": "2일(현지시간) 이란에서 발사된 미사일 공격 이후 예루살렘 구시가지 상공에서 요격 시도가 이뤄지고 있다. 이날 미국과 이스라엘은 이란 주요도시들을 대상으로 대규모 공습을 개시했다. 로이터연합뉴스가디 아이젠코트 이스라엘 총리는 1일(현시지간) ‘진실의 동맹’ 작전을 통해 미·이스라엘이 이란에 대해 대규모 공습을 실시했다고 밝혔다.아이젠코트 총리는 이날 소셜미···"
     },
     {
-      "id": "khan:https://www.khan.co.kr/article/202701021000001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“부드러운 곡선, 빈티지 가구 다시 뜬다”…2027년 가구 트렌드 ‘편안함’ 대세",
-      "url": "https://www.khan.co.kr/article/202701021000001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2027-01-02T01:00:00.000Z",
-      "excerpt": "2027년 가구 인테리어의 핵심 키워드는 편안함과 개성, 자연스러운 소재감이 될 전망이다. 획일적인 디자인이나 유행을 좇기보다 오래 사용할 수 있는 가구를 선택하고, 집을 휴식과 안정을 위한 공간으로 꾸미려는 흐름이 두드러진다.유행을 좇아 집 안을 채우던 시대가 저물고 있다. 2027년 가구 시장의 화두는 편안함과 개성, 그리고 시간이 쌓일수록 깊어지는 소···"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/It/article/all/20261231/135299804/2",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "“그저 피곤한 줄 알았는데”…김인석, 29세에 발견한 암 [건강팩트체크]",
-      "url": "https://www.donga.com/news/It/article/all/20261231/135299804/2",
-      "publishedAt": "2027-01-02T01:00:00.000Z",
-      "excerpt": "개그맨 김인석이 29세에 갑상선암 진단을 받고 갑상선을 모두 제거하는 수술을 받았던 사실을 털어놨다. 수술 후 3~4개월간 목소리가 제대로 나오지 않아 방송 활동에도 어려움을 겪었다고 밝혔다.김인석은 30일 방송된 KBS 1TV ‘아침마당’에 출연해 과거 갑상선암 투병 경험을 공개했다. 한창 방송 활동으로 바쁘게 지내던 29세 때 몸이 자꾸 피곤하고 이상해 건강검진을 받았다가 갑상선암 진단을 받았다고 설명했다.갑상선 전절제 수…"
-    },
-    {
       "id": "axios:https://www.axios.com/2027/01/01/congress-rules-house-jeffries-speaker-vacate",
       "sourceId": "axios",
       "sourceName": "Axios",
@@ -896,54 +1088,6 @@
       "url": "https://www.axios.com/2027/01/01/congress-rules-house-jeffries-speaker-vacate",
       "publishedAt": "2027-01-02T00:57:05.000Z",
       "excerpt": "House Democrats plan to return their chamber to pre-2023 rules that would make it significantly more difficult to oust Rep. Hakeem Jeffries (D-N.Y.) as speaker. Why it matters: The rule change would prevent a repeat of former Speaker Kevin …"
-    },
-    {
-      "id": "khan:https://www.khan.co.kr/article/202701020955001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[속보] 이란군, 미국 공격 재개에 “압도적·결정적 대응 시작”",
-      "url": "https://www.khan.co.kr/article/202701020955001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2027-01-02T00:55:00.000Z",
-      "excerpt": "2일(현지시간) 이란 테헤란에서 미국과 이스라엘의 공습에 항의하는 시위 참가자가 모즈타바 하메네이 이란 최고지도자의 사진을 들고 있다. 로이터연합뉴스이란군이 미국과 이스라엘의 자국 공격을 공식 확인하면서 강력한 대응에 나섰다고 밝혔다.2일(현지시간) 로이터 통신 등에 따르면 이란군을 통합 지휘하는 하탐알안비야 중앙사령부는 이날 미국과 이스라엘이 이란 지역을···"
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20270102027100061",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "한밤중 평택 3층짜리 상가주택서 불…1명 부상·6명 대피",
-      "url": "https://www.yna.co.kr/view/AKR20270102027100061",
-      "publishedAt": "2027-01-02T00:51:24.000Z",
-      "excerpt": "(평택=연합뉴스) 김솔 기자 = 2일 오전 2시 42분께 경기 평택시 평택동의 한 3층짜리 상가 주택 2층에 있는 유흥음식점에서 불이 났다."
-    },
-    {
-      "id": "khan:https://www.khan.co.kr/article/202701020950001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "[속보] 이스라엘 총리 “미국, 이란과의 외교 협상 한계에 이르렀다고 판단”",
-      "url": "https://www.khan.co.kr/article/202701020950001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2027-01-02T00:50:00.000Z",
-      "excerpt": "가디 아이젠코트 이스라엘 총리. AP연합뉴스가디 아이젠코트 이스라엘 총리는 2일(현지시간) 미국이 이스라엘과의 합동 공습에 앞서 이란과 외교 협상을 더 이어갈 실익이 없다고 판단했다고 밝혔다.AFP통신 보도에 따르면 아이젠코트 총리는 이날 영상 메시지에서 “수개월간 협상한 끝에 미국은 이란 정권과의 외교적 협상이 현 단계에서 한계에 이르렀다는 결론을 내렸다···"
-    },
-    {
-      "id": "khan:https://www.khan.co.kr/article/202701020942001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "sourceId": "khan",
-      "sourceName": "경향신문",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "새해 첫 주말 강추위에 서해안 많은 눈…일요일 밤 수도권 최대 7㎝",
-      "url": "https://www.khan.co.kr/article/202701020942001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=total_news",
-      "publishedAt": "2027-01-02T00:42:00.000Z",
-      "excerpt": "대설주의보가 발효됐던 지난 1일 오전 전남광주 남구 월산동에서 시민들이 하얗게 눈이 쌓인 도로 위를 걷고 있다. 연합뉴스새해 첫 주말인 2~3일 강추위가 이어지면서 전국 곳곳에 눈이 내릴 것으로 보인다. 2일에는 서해안과 호남에, 3일 밤에는 수도권에 많은 눈이 예보됐다.기상청은 2일 낮 최고기온이 영하 6도에서 영상 5도 사이에 머물러 평년(1~9도)을···"
     },
     {
       "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008919708",
@@ -994,42 +1138,6 @@
       "excerpt": "앱마다 Chromium을 함께 배포하는 대신 Lynx로 화면을 그리고 Node.js로 데스크톱 기능을 구현 하는 오픈소스 프레임워크 중국판 TikTok인 Douyin의 Windows 앱에서 Electron과 비교한 결과, 실행 후 첫 영상이 재생되기까지 걸린 시간이 6.4초에서 3.6초로 44% 단축 됨 별도의 Hello World 테스트에서 Electron 대비 런타임 다운로드 크기는 78~82%, 유휴 메모리 사용량은 40…"
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261231138500064",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "충북도, '농식품·관광 연계' K-미식 체험벨트 조성 추진",
-      "url": "https://www.yna.co.kr/view/AKR20261231138500064",
-      "publishedAt": "2027-01-02T00:30:01.000Z",
-      "excerpt": "(청주=연합뉴스) 전창해 기자 = 충북도는 지역의 우수 농식품과 관광을 연계해 체험상품을 발굴하는 'K-미식 체험벨트 조성사업'을 추진한다고 2..."
-    },
-    {
-      "id": "sbs-head:https://news.sbs.co.kr/news/endPage.do?news_id=N1008920088",
-      "sourceId": "sbs-head",
-      "sourceName": "SBS 주요뉴스",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "김정은, 새해 첫날 금수산태양궁전 참배…주애, 2년 연속 중앙에",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920088",
-      "publishedAt": "2027-01-02T00:30:00.000Z",
-      "excerpt": "▲ 김정은, 딸 주애와 새해 첫날 금수산태양궁전 참배김정은 북한 국무위원장이 2027년 새해를 맞아 선대 지도자들의 시신이 안치된 금…"
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Inter/article/all/20270102/135304956/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "반격 나선 이란 “압도적이고 결정적인 대응“…주변 중동국에 미사일 쏴",
-      "url": "https://www.donga.com/news/Inter/article/all/20270102/135304956/1",
-      "publishedAt": "2027-01-02T00:23:00.000Z",
-      "excerpt": "이란군이 2일(현지 시간) 미국과 이스라엘의 공격에 대해 “압도적이고 결정적인 대응”을 시작하겠다고 밝혔다. 이란군 최고 합동사령부는 이날 성명을 내고 이같이 밝히며 “침략자들은 혹독한 대가를 치르게 될 것”이라고 경고했다.영국 BBC와 이란 국영방송 IRIB에 따르면 이란군 하탐 알안비야 중앙본부 대변인은 성명에서 이같이 밝혔다. 이와 함께 이란은 반격에 나섰다. 로이터통신에 따르면 이스라엘군은 이란에서 이스라엘을 향해 발사…"
-    },
-    {
       "id": "geeknews:https://news.hada.io/topic?id=40167&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
       "sourceId": "geeknews",
       "sourceName": "GeekNews",
@@ -1042,30 +1150,6 @@
       "excerpt": "NVIDIA가 공개한 40억 파라미터 언어 모델로, 하나의 모델에서 요청마다 연산량과 정확도의 균형을 조절 가능 간단한 질문은 적은 연산으로 처리하고, 수학이나 코딩처럼 복잡한 문제에는 더 많은 연산을 할당하는 방식 다음 토큰을 생성하기 전에 같은 신경망의 일부를 1~4회 반복 실행 하며, 모델 크기를 늘리지 않고도 추론 능력을 높일 수 있음 반복 횟수가 많은 모델의 추론 결과를 적게 반복하는 모델이 학습하는 자기 증류(Dep…"
     },
     {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261231076500054",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "전남광주 통합지원금 '나눠먹기' 우려 속 시군 유치 경쟁",
-      "url": "https://www.yna.co.kr/view/AKR20261231076500054",
-      "publishedAt": "2027-01-02T00:20:01.000Z",
-      "excerpt": "(전남광주=연합뉴스) 박철홍 기자 = 전남광주 행정통합의 시너지 창출을 위해 마련된 최대 20조원의 정부 지원금이 시군별 숙원사업 해결을 위한 ..."
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261231139600062",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "춘천 '화동 2571'에 상설 야외공연장 조성…먹거리·공연 한곳에",
-      "url": "https://www.yna.co.kr/view/AKR20261231139600062",
-      "publishedAt": "2027-01-02T00:20:01.000Z",
-      "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시 의암호 수변에 자리한 먹거리 복합문화공간 '화동 2571'에 상설 야외공연장이 들어선다."
-    },
-    {
       "id": "axios:https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
       "sourceId": "axios",
       "sourceName": "Axios",
@@ -1075,7 +1159,7 @@
       "title": "Democrats, poised for new power, slam fresh Iran strikes",
       "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
       "publishedAt": "2027-01-02T00:18:21.000Z",
-      "excerpt": "On the heels of fresh U.S. strikes in Iran , Democrats are planning to begin their reign with legislation to halt the conflict, incoming House Speaker Hakeem Jeffries (D-N.Y.) pledged Friday. The big picture: The escalation in a war that de…"
+      "excerpt": "On the heels of fresh U.S. strikes in Iran , Democrats are planning to open their majority with legislation to halt the conflict, incoming House Speaker Hakeem Jeffries (D-N.Y.) pledged Friday. The big picture: The escalation in a war that …"
     },
     {
       "id": "geeknews:https://news.hada.io/topic?id=40166&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
@@ -1088,30 +1172,6 @@
       "url": "https://news.hada.io/topic?id=40166&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
       "publishedAt": "2027-01-02T00:10:02.000Z",
       "excerpt": "동아리 부스나 모임에서 쓸 영수증 사진기가 100만 원이나 하길래, 당근에서 3만 원에 구입한 엡손 감열식 영수증 프린터 로 직접 제작한 과정 일반 드라이버로 출력하니 사진이 모자이크처럼 나와, 검은 점의 분포로 명암을 표현하는 디더링(Dithering) 알고리즘을 비교하고 ESC/POS 명령으로 512도트의 점 배열을 직접 제어 애플의 인물 사진 처리 방식까지 참고해 Depth Anything 3와 BiRefNet으로 배경 …"
-    },
-    {
-      "id": "yna-local:https://www.yna.co.kr/view/AKR20261231043600057",
-      "sourceId": "yna-local",
-      "sourceName": "연합뉴스 전국",
-      "domain": "local",
-      "lang": "ko",
-      "kind": "article",
-      "title": "\"겨울방학때 놀며 배워요\"…울주선바위도서관, 특강·독서교실",
-      "url": "https://www.yna.co.kr/view/AKR20261231043600057",
-      "publishedAt": "2027-01-02T00:10:00.000Z",
-      "excerpt": "(울산=연합뉴스) 장영은 기자 = 울산 울주선바위도서관은 오는 12일부터 2월 27일까지 겨울방학특강 및 겨울독서교실을 운영한다고 2일 밝혔다."
-    },
-    {
-      "id": "donga:https://www.donga.com/news/Society/article/all/20270102/135304950/1",
-      "sourceId": "donga",
-      "sourceName": "동아일보",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "매달 100만 원 나오자 노동이 멈췄다… 시골서 본 ‘기본소득’의 그늘",
-      "url": "https://www.donga.com/news/Society/article/all/20270102/135304950/1",
-      "publishedAt": "2027-01-02T00:04:00.000Z",
-      "excerpt": "얼마 전 고향에 다녀왔다. 집이 50채 정도 있는 작은 시골 마을로, 면사무소까지 차로 10분, 가장 가까운 도시까지는 30분가량 걸리는 곳이다. 시골집과 산소 등을 관리하려고 간 길이라 마을 주민들에게 수리 방법에 대한 의견을 구했다. 그런데 주민들이 요즘 일할 사람을 구하기가 굉장히 어렵다고 했다. 동네에는 인력이 없어 시내에서 데려와야 한다는 것이다. 인력난이 얼마나 심각한지, 일손을 구하지 못해 주변 식당들까지 문을 닫…"
     },
     {
       "id": "yna-econ:https://www.yna.co.kr/view/AKR20261231122600054",
@@ -1220,18 +1280,6 @@
       "url": "https://news.hada.io/topic?id=40163&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
       "publishedAt": "2027-01-01T23:33:03.000Z",
       "excerpt": "정수론을 연구하는 한 대학원생은 학위논문에서 증명하려던 명제가 AI가 내놓은 결과의 간단한 따름정리 일 가능성이 크다고 봄 대학원생이 몇 년씩 매달릴 만한 수학 문제라면 이제 거의 무엇이든 AI가 하루 만에 풀 수 있을 것 같다는 판단 AI가 먼저 증명한 결과를 대학이 채용 때 어떻게 평가할지, 수학자들이 앞으로도 연구비를 받을 수 있을지 불투명함 당분간 수학계에서는 “검증은 됐지만 증명은 안 됐다” 는 관점에서 AI가 내놓은…"
-    },
-    {
-      "id": "axios:https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
-      "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-      "publishedAt": "2027-01-01T23:06:22.000Z",
-      "excerpt": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in the northeastern Iranian city of Mashhad, according to three sources briefed on the issue. Why it matters: The assassination attempt is a major escalation in the Ira…"
     },
     {
       "id": "yna-pol:https://www.yna.co.kr/view/AKR20261231116600052",
@@ -1498,7 +1546,7 @@
       "title": "TRELLIS.3",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "publishedAt": "2027-01-01T17:06:58.000Z",
-      "excerpt": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 687 # Comments: 231"
+      "excerpt": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 702 # Comments: 236"
     },
     {
       "id": "hn:https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
@@ -1510,7 +1558,7 @@
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "publishedAt": "2027-01-01T16:38:30.000Z",
-      "excerpt": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 262 # Comments: 95"
+      "excerpt": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 266 # Comments: 95"
     },
     {
       "id": "axios:https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
@@ -1534,7 +1582,7 @@
       "title": "Chongqing on Cyberpunk 35mm",
       "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
       "publishedAt": "2027-01-01T16:32:13.000Z",
-      "excerpt": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 207 # Comments: 54"
+      "excerpt": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 211 # Comments: 56"
     },
     {
       "id": "bbg-econ:https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
@@ -1570,7 +1618,7 @@
       "title": "What if the bottleneck is software demand, not supply?",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "publishedAt": "2027-01-01T15:43:02.000Z",
-      "excerpt": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 476 # Comments: 455"
+      "excerpt": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 492 # Comments: 466"
     },
     {
       "id": "hn:https://timjansen.id/p/feed/post/21",
@@ -1582,7 +1630,7 @@
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
       "publishedAt": "2027-01-01T15:42:20.000Z",
-      "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 296 # Comments: 183"
+      "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 304 # Comments: 191"
     },
     {
       "id": "rideshareguy:https://therideshareguy.com/what-are-uber-drivers-really-making/",
@@ -1673,6 +1721,18 @@
       "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/39846662-79ea-11eb-9b06-a75ddc4bddcc/image/39f8195a6d8978d0a7bd9c7d7b3fba2d.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
+      "id": "hn-show:https://ooopsie.dev/",
+      "sourceId": "hn-show",
+      "sourceName": "Show HN (100점 이상)",
+      "domain": "tech",
+      "lang": "en",
+      "kind": "article",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "publishedAt": "2027-01-01T13:29:19.000Z",
+      "excerpt": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written w…"
+    },
+    {
       "id": "sonkyung:https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20270101.mp3",
       "sourceId": "sonkyung",
       "sourceName": "손에 잡히는 경제 (MBC)",
@@ -1697,7 +1757,7 @@
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "publishedAt": "2027-01-01T13:04:49.000Z",
-      "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 416 # Comments: 878"
+      "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 429 # Comments: 906"
     },
     {
       "id": "inc:https://www.inc.com/scott-hutcheson/home-depots-leadership-shake-up-offers-a-powerful-lesson-in-succession-planning/91459407",
@@ -1733,7 +1793,7 @@
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "publishedAt": "2027-01-01T12:46:10.000Z",
-      "excerpt": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 887 # Comments: 199"
+      "excerpt": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 896 # Comments: 200"
     },
     {
       "id": "sedaily:https://www.sedaily.com/article/20133458",
@@ -1746,18 +1806,6 @@
       "url": "https://www.sedaily.com/article/20133458",
       "publishedAt": "2027-01-01T12:45:34.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "axios:https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
-      "sourceId": "axios",
-      "sourceName": "Axios",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "Sick people face stress test from Medicaid work rules",
-      "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
-      "publishedAt": "2027-01-01T12:20:07.000Z",
-      "excerpt": "People with serious medical conditions could get tripped up by the new Medicaid work requirements that take effect on Friday and lose coverage, with state programs winging it through legal uncertainty and a lack of detailed federal guidance…"
     },
     {
       "id": "entrepreneur:https://www.entrepreneur.com/building-a-business/this-family-started-posting-comedy-videos-on-tiktok-during-the-pandemic-now-they-run-a-family-owned-7-figure-business",
@@ -1880,7 +1928,7 @@
       "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
       "url": "https://github.com/ianchitdas/Cadence",
       "publishedAt": "2027-01-01T10:46:35.000Z",
-      "excerpt": "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 105 # Comments: 30"
+      "excerpt": "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 110 # Comments: 31"
     },
     {
       "id": "inc:https://www.inc.com/jessica-stillman/humans-have-struggled-to-sleep-for-3000-years-historians-say-thats-actually-good-news/91459063",
@@ -1980,18 +2028,6 @@
       "url": "https://www.mk.co.kr/news/economy/12247849",
       "publishedAt": "2027-01-01T08:36:18.000Z",
       "excerpt": "지난해 우리나라 연간 수출액이 1조2000억달러에 육박하며 사상 처음으로 1조달러 시대를 열었다. 2025년 수출 7000억달러 고지를 밟은 지 불과 1년 만에 거둔 성과다. .."
-    },
-    {
-      "id": "yna-pol:https://www.yna.co.kr/view/AKR20270101055800001",
-      "sourceId": "yna-pol",
-      "sourceName": "연합뉴스 정치",
-      "domain": "news",
-      "lang": "ko",
-      "kind": "article",
-      "title": "文, 김민석에 \"당내 분란에 경제 성과 묻혀 안타깝다…단결해야\"",
-      "url": "https://www.yna.co.kr/view/AKR20270101055800001",
-      "publishedAt": "2027-01-01T08:34:07.000Z",
-      "excerpt": "(양산·서울=연합뉴스) 김정진 강태우 기자 = 더불어민주당 김민석 대표가 이른바 4통(김대중·노무현·문재인·이재명) 통합 행보로 새해를 시작했다..."
     },
     {
       "id": "mk:https://www.mk.co.kr/news/economy/12247820",
@@ -2273,18 +2309,6 @@
       "excerpt": "India’s economy is strong enough to withstand December’s jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown."
     },
     {
-      "id": "bbg-econ:https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages",
-      "sourceId": "bbg-econ",
-      "sourceName": "Bloomberg Economics",
-      "domain": "global",
-      "lang": "en",
-      "kind": "article",
-      "title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages",
-      "publishedAt": "2027-01-01T02:53:17.000Z",
-      "excerpt": "Japan’s Prime Minister Sanae Takaichi pledged Friday to spur economic growth through proactive fiscal spending, seeking to create a virtuous cycle of stronger investment, corporate growth and rising wages."
-    },
-    {
       "id": "sedaily:https://www.sedaily.com/article/20133377",
       "sourceId": "sedaily",
       "sourceName": "서울경제 경제",
@@ -2492,18 +2516,6 @@
       "excerpt": "인공지능 소프트웨어 전문기업 주식회사 예진(대표 고종현)이 1만9,800원의 단건 결제로 자체 개발 로컬 AI 모델과 80여 종의 실무 유틸리티를 평생 이용할 수 있는 캠페인을 시작한다.예진은 2027년 1월 1일부터 6월 30일까지 6개월간 ‘모두의 평생 AI’ 캠페인을 진행한다고 31일 밝혔다. 이번 캠페인은 월정액 구독 방식 대신 1회 결제로 AI 서비스와 업무용 소프트웨어를 지속적으로 이용할 수 있도록 기획됐다.캠페인 …"
     },
     {
-      "id": "sedaily:https://www.sedaily.com/article/20133304",
-      "sourceId": "sedaily",
-      "sourceName": "서울경제 경제",
-      "domain": "korea",
-      "lang": "ko",
-      "kind": "article",
-      "title": "김성환 “지구 온도 3℃ 상승 멀지않아…재생에너지와 원전 조화”",
-      "url": "https://www.sedaily.com/article/20133304",
-      "publishedAt": "2026-12-31T21:00:05.000Z",
-      "excerpt": ""
-    },
-    {
       "id": "startupn:https://www.startupn.kr/news/articleView.html?idxno=61231",
       "sourceId": "startupn",
       "sourceName": "스타트업엔",
@@ -2597,7 +2609,7 @@
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "publishedAt": "2026-12-31T18:35:42.000Z",
-      "excerpt": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1083 # Comments: 263"
+      "excerpt": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1086 # Comments: 264"
     },
     {
       "id": "fastco:https://www.fastcompany.com/91664704/a-new-law-could-change-what-hospitals-have-to-tell-you-before-you-get-a-massive-medical-bill",
@@ -2961,7 +2973,7 @@
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "url": "https://github.com/sunmodza/picgrep",
       "publishedAt": "2026-12-31T07:55:34.000Z",
-      "excerpt": "Article URL: https://github.com/sunmodza/picgrep Comments URL: https://news.ycombinator.com/item?id=51129845 Points: 224 # Comments: 43"
+      "excerpt": "Article URL: https://github.com/sunmodza/picgrep Comments URL: https://news.ycombinator.com/item?id=51129845 Points: 226 # Comments: 43"
     },
     {
       "id": "venturesquare:https://www.venturesquare.net/1141377/",
@@ -4743,7 +4755,7 @@
       "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
       "url": "https://github.com/kklemon/gpucc",
       "publishedAt": "2026-12-27T22:56:12.000Z",
-      "excerpt": "Article URL: https://github.com/kklemon/gpucc Comments URL: https://news.ycombinator.com/item?id=51079151 Points: 141 # Comments: 71"
+      "excerpt": "Article URL: https://github.com/kklemon/gpucc Comments URL: https://news.ycombinator.com/item?id=51079151 Points: 142 # Comments: 72"
     },
     {
       "id": "starterstory:https://episode.flightcast.com/u6y3bs6f1qqn36it4c2fpibf.mp3",
@@ -4831,18 +4843,6 @@
       "audioUrl": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/6aabd359-9414-4cf7-9846-7de81c78ebc6/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&amp;awEpisodeId=6aabd359-9414-4cf7-9846-7de81c78ebc6&amp;feed=54nAGcIl",
       "durationSec": 3851,
       "imageUrl": "https://image.simplecastcdn.com/images/082bdd7f-2cfd-41ac-b245-e50a79e0e871/6441854f-d9c0-42bc-a8c4-de92389e4e4c/3000x3000/theinterview_applespotify.jpg?aid=rss_feed"
-    },
-    {
-      "id": "hn-show:https://github.com/MaxGramser/homeassistant_espscreen",
-      "sourceId": "hn-show",
-      "sourceName": "Show HN (100점 이상)",
-      "domain": "tech",
-      "lang": "en",
-      "kind": "article",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "publishedAt": "2026-12-26T10:26:18.000Z",
-      "excerpt": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 263 # Comments: 69"
     },
     {
       "id": "sidehustle:https://shows.acast.com/side-hustle-school/episodes/ep-3647-qa-which-online-resources-are-worth-paying-for",
@@ -6033,6 +6033,11 @@
         "parsed": 50
       },
       {
+        "id": "hn-show",
+        "count": 10,
+        "parsed": 20
+      },
+      {
         "id": "tc-startups",
         "count": 10,
         "parsed": 20
@@ -6119,8 +6124,8 @@
       },
       {
         "id": "bbg-econ",
-        "count": 6,
-        "parsed": 6
+        "count": 5,
+        "parsed": 5
       },
       {
         "id": "economist",
@@ -6210,7 +6215,7 @@
       {
         "id": "sbs-head",
         "count": 10,
-        "parsed": 18
+        "parsed": 19
       },
       {
         "id": "khan",
@@ -6274,12 +6279,6 @@
       }
     ],
     "failed": [
-      {
-        "id": "hn-show",
-        "name": "Show HN (100점 이상)",
-        "url": "https://hnrss.org/show?points=100",
-        "error": "fetch failed"
-      },
       {
         "id": "besuccess",
         "name": "비석세스",
